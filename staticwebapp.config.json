@@ -1,0 +1,38 @@
+{
+ "globalHeaders": {
+  "X-Content-Type-Options": "nosniff",
+  "X-Frame-Options": "DENY",
+  "Referrer-Policy": "no-referrer",
+  "X-Robots-Tag": "noindex",
+  "Permissions-Policy": "geolocation=(self), camera=(self), microphone=()"
+ },
+ "routes": [
+  {
+   "route": "/driver/sw.js",
+   "headers": {
+    "Cache-Control": "no-cache"
+   }
+  },
+  {
+   "route": "/driver/ping.txt",
+   "headers": {
+    "Cache-Control": "no-store"
+   }
+  },
+  {
+   "route": "/row/sw.js",
+   "headers": {
+    "Cache-Control": "no-cache"
+   }
+  },
+  {
+   "route": "/row/ping.txt",
+   "headers": {
+    "Cache-Control": "no-store"
+   }
+  }
+ ],
+ "mimeTypes": {
+  ".webmanifest": "application/manifest+json"
+ }
+}

@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#003a6d"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://defaultc03b7ea5365c4a0fb767955babc649.11.environment.api.powerplatform.com; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="SPH ตรวจรถ"><meta name="apple-mobile-web-app-status-bar-style" content="default"><script>window.SPH_PWA=true</script>
+<title>SPH Vehicle Inspection</title>
+<style>
+/* ธีมเดียวกับ SPH Production Dashboard */
+:root{--card:#fff;--soft:#f1f6fa;--bg:#f1f6fa;--ink:#17324d;--mut:#52677b;--line:#d3e0ea;--head:#071d50;--navy:#003b70;--pri:#0065aa;--prih:#00508a;--nav:174px;
+--ok:#15703a;--okb:#e3f5ea;--bad:#b3261e;--badb:#fdeceb;--wait:#8a5300;--waitb:#fff3d6;--na:#52677b;--nab:#e8eff5;color-scheme:light;--logo:url(data:image/webp;base64,UklGRjIOAABXRUJQVlA4WAoAAAAgAAAA7wAATgAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggRAwAALA7AJ0BKvAATwA+MRiJQ6IhoRIqbgQgAwSgDS3Hl8r5p9ffrv4n/bDqZCrdgP6X7nfeH6m/yh7AH6Tf5nqR+YT9of2z9nr1AegR+lnqgf5n2Dv6F/xfYL/ar0wf2t+C39uv/D/wPgK/Z3qAOqf4m9qH9O/GDzf/Efj36D+O/7df4PnndAf130I/iX1o+u/kn/Zf2v9jPwN9PPqBfi38l/sP5If1z9vuPbzb9d/xA+AL1i+V/1z+w/sp/cv269hn+c/I73V+t3+A9wD+K/yH+z/l1+//u1+C1QE/lH9i/2/96/G/6Wv5b/jf3f90v8N7a/zT+1f8//Cf339evsH/lP9E/0n9u/dn/Qf//w9fuB7K/7LmaNUERVoNaE6A3QKIKaBbFhTq17JiqknQB28VZ9ss+142gruHVHVsw/X4qJJptJtIHxGJsgqMr1N7ugXGwjhGkc88RcnTrKvdN5N1AZQumeT4GKO9+WKq6TiBQJTC5SYzrWXiYMpWaJKo2pnfNHRY64wv2Y6XYKCoBn94E5yqR01AMzBFPlkiIpO2Z7kVFmk5qW8GFjsagnilC91NZvqFfEtUY7WcznRlR1AV8qGmCgK7J8sC1g16ux2OZcJjY0fu4LvTSaidrCOAPKgf6t3Ho2aUAAD+/t2CZXcAvJWIv9/QQDNrOOOhq04Et/JHHJ74f7s2Atq3sn/PQxIXYRzi0b+mdOlq5jWFLX7fqUI/UODYx1GSc7G8qOtIVCO/xbmf/hLYCkVQDttgEnJyRFwc7hwOATCVYfFmPi1P7RlKFY5ZU70Ez4wAdckoHWP7NDbxZqFp9PxUmw4BkGsW+F41qgUyZ0/HumAmtpDo768uYzd+HhSSOGAn79uMpWaRmOUAFZz/qWh7s6s9y1HM9NY/TXRPFMbu3/hR+eeBAtqfvd5jC8VrfRGWlCtvW4srou+mkjOm1twtfV2EZ+uaNxMEzrwrIaqlZZzOa7aNEt1Nldv+Ah1OdN6mXZW6lcc/SI6K0Oir5pOuYXo5M9hdobl20ZyeIX/aMoWq8xSumuU5EM0SGMkIvUO45rNITDuAOUTDw3V35WyFTwtTC3kVSLyxwmyHsx59O578H/WxiNPdQS+XabYp5/ENmL/pfDohBRV+NOQAodTDytAYD49c8zEnehUP8BcjnSTwGp9wvh3RP2gpPGMP7ytRGM1JcrXIz+s6x/zv5xNgv4bxlGyj1vGZLXzglk4To9g/pZ5RmLLW75TE+uvCTb6Vd9fYGXMQgVL0HErxPObsS7w/1pNw+sMsnh9XO+WJ01oqFMQE4ZwenqaU6yyDOUDbxYJyi+qGDpp3BBnlR9+Jd989SSHfUMJhRo46wlHLdaXja2za1SGrWkJQxGxBAQF5P65tQgT402L2lXncqbpCa/GkGsGystxw1OWhGjtbhPxTuZWvt7KSe0GjSrPkxJCOC0FfbH8ifVfDzAxTYGBYe6j/TPhuMhQUo996Qi6XYMRZx4hpZyEEJer/mEI5Z190nsNYQAF6JwKE8HzFPjEY4Kx7tPEkC6wBkCyMr6UD0iOLjNRZS6ZG4TNsDUGuwuUb0TsoXo70qI1Y3DAziZ5pqMsoYeMmULrAJ5Y0BYXjqt3WdHrtfVdWgVgq2gU+UG3zr4LsnhyQG3csO8tSY+c7klRT4M69Drd5qRqjvQBhqquT7MjsChEatLPCg0PiJTeE/3q5t0j5fIB7WYZ3pcheLKTBUb1YS44YnJgeQKT3PMPaDKcsVbckelJeS308w8ivWKMbMavw9x6xHE4dK1Kg9NseAsi1Q1LSL/H+X5KxZosLbmvMr0OcojEH/qFruRv2kXVqAPpjyrnOv3gZZh3DQ1CjhBI36tZmnNwgZ8JHvwpfkbZH1v86zflPi8wMIHKEXqhDmicySy+2sqzujno+92Kn37RVgV3XiTkcugcd/+U130YKQfytTewrL/Z5vb81akGoQLPjnSx15ZInMMK2nJ+EbCpVYBheaejfe5j9QJ7z8hHh4QRZPkv5hTfHM76YCZbqkR1uK37CcZpQJgXOeW2SuSi673uPOBfp38GTPS+tD5AsNXEkXC7A6CdEClJj4mLrdRR9FPb1zUPPrWkWo/PKw90neh8bv1k0tz/XxcaJoPnuhaHTMyC3EElfBrPm8R0rxS1jGGij3zdW6akdbNTFlW9okvFQU9xE4T2v/DQ8MiVgY0QSbhQ8Rz6gD00Lt608He/DFrO8lPKDzqh0jHHUxF4u4hstFhuEsv1T1sWT5yaYXyPdIU6DshIPcZ85jUvmkr42+iFN+EKjEUewceSNu2PeIv/PxZOvRoiAxtoYHeLYpra0sEOeHGFo5aDCVIC7Ts+UJl8pTFS2waXQBAbv0mbPUqcJHvsqaPo8xnpOmUuMWqvPjmFTF1XzBLmPdqFXgFzOvvciHGGdchzWzEMHy7ZkzaGzK67+jKnYWsuFTQq2ulUh1Xl80vUyBJ//jrOnkFl8BKtW31A6p+QKrED4tgP4lBAxjBtbBZllGuhaH2E78+5DOJl644N2ESWYPjdUC5SB5RZB3hFUajh6BKLaBoDu4O1j0d3JWz8/g3USYcOtqBZSaVq+3BCi5d3/PujmmBNf1D/mdv3ocF2jA4ZcHIb0gDG8oNa6yGdkjx09dGeRbs5daeqssEpaUvJ00HwNlExMb+pTWHaG4hYd3GdJ3Q8WW1/5p6W5D9XU2HSYV3JczMpdRpsGcIG77dkT+Io6ImG2dCGQ6OB3Y5oQxMSZTaSOdhjb0iaMVkwDm5DK2he+vLQkzIQFgrSQOKmFX4KjYOteWTIqUh/bHpCqKpjhBF2gMia+9CCrbZVyEZszchmq5GYqadpkUQDcxzGa1Fyzdqw303zxSVaPs3ecuvue6as0knVWtRKZMQri6kEHGbbwP8ajldsHc0ncyHNMb//tpYSGR0LzYqtlirYZt5s41nu1JBM4CirNskztl/YFtZMuBXat3/6DR/PRmQRdCjCe3n403vOeYXB6eaPGdhh4VZPKuocZjMtqLqIb6o62JZz1QBvzyMsUMYYc/7sGV0z8qxsf8FjDzqXlhPKZoGCNPGRNqwnhN2y7SUEf6a/K0oaKXDkQpi9/+8xel41MsTL+FCghq3jtinIbzP/+UeXDlTW5i1OCffHtIh8v/Izw5MzdU7P4Zofmr4LVgQR0jaXQxv2TbbDV4XaVsyf8M+2w/pG54k5Gi7tqV4lc+/xyyZ1Mmw0yqZ+urI1py/bwaARd0sKXrDzXlqdBta4gOCR29OtY2M9HUeOGoOiRF04+zESgo4ZwJwAto8CRDa35P8vzAsDK/SDHctMPx3gA0b8zN6TZ4dWmjQN6sHDU1MLK1FHhnRzax+Mk6P7HeGidtj9T6PctfafuS//uJ47jAlUW/uF4eW06T6aS60pUQqcn36ZWEKLAXQiHUIh62ZnO1v9OYvyMTELRisC9Rouw2NqWprQ/FtQyhAYDtlO2lN6V2nVgvqWqvzwaWf4Gh7iicTlpwVKjjuAleVL1FDT3+I95h+Ftb30JO52Kb4Xhe8okudmRbs1lkErbQoMTQ92yrIYrdbwezRHFTqqg4c+G/K7Lzkgm0LK6hVv5rRvIfnE/5tU1pbXsCKNN0LkiMk3rant5Lv6cvhuO3YWoMpI6OwHrWY538A9xEfXzj+w/FM/NCbk1YN5Lfk60dLFwQQi4V849OXqJ7J3kbfnJLznudQPWeyWjN//xglEJifT+30bEmTrPx1SI0iHy6CNRV0nQaHs3OBm4BFQKuBcVid2Y7trZ/UM9x7FfQx4KZirI2u1lk4xNfg+3Jmvkk+Is/smdCyofrSvSaJBQ2ed3LeLp/aOZAV9dd8pWNDzpHoyWQDFteyyohBJldYkOpbVJRwZDGW2/BZ8vturVGxbtqr9sSTbni8lnsdKjUdDSF3C06XGIcPaOV9gmQISJVEvWIwenTRtOcNfUcMUIi5Omv9EqqgAA18sz2N8H1OsS7Zs7a01Axf5O7DV1jqL2GuSGJC4J4o0ld/8aHq3AoQYQNxGUh1Zor0vmbQ/UoIJ1kG7VK2BavCjMibTjyuOr9QlEuH1+TK7yoT+0Z8qH/EN6VYU9R0XH2Gj8JJXyWZcCzqaX//5cT2xm+6yKFrBYBl2Oep7WrHdD2HAeLGwoh5oCfa38grT2DYPRrIdwwpoFTybe1OuefoN9izPoAAAA)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;color:var(--ink);background:#d9eefa linear-gradient(180deg,#e9f6fe 0,#cfeaf8 100%) fixed;font:15px/1.5 "Segoe UI",Arial,"Leelawadee UI","Noto Sans Thai","Sukhumvit Set",sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+h1{font-size:28px;line-height:1.25;margin:0;color:var(--head)}h2{font-size:17px;margin:2px 0 12px;color:var(--ink)}h3{font-size:16px;margin:22px 0 8px}
+:focus-visible{outline:2px solid #0b96bc;outline-offset:2px}
+.logo{background:#fff var(--logo) center/86% auto no-repeat;border-radius:8px;flex:none}
+/* เมนูซ้าย */
+#side{position:fixed;inset:0 auto 0 0;width:var(--nav);background:linear-gradient(165deg,#003b70 0%,#003060 64%,#00264f 100%);color:#fff;padding:12px 8px;overflow-y:auto;z-index:30}
+.brand{font:700 23px/1.2 Arial,sans-serif;padding:4px 6px}.brand small{display:block;font-size:10px;letter-spacing:1px;margin-top:6px}
+.ver{font-size:11px;font-weight:600;color:#b6e4ff;padding:2px 6px 8px}
+.acct{padding:8px;background:#ffffff13;border:1px solid #ffffff30;border-radius:7px;font-size:13px;line-height:1.35;overflow-wrap:anywhere}.acct span{display:block;color:#c5e9ff;font-size:12px}
+.acct button{display:block;text-align:left;background:none;border:0;color:#fff;font-weight:600;font-size:12px;padding:8px 0 4px;cursor:pointer}.acct button:hover{text-decoration:underline}
+#nav{display:grid;gap:4px;margin-top:12px}#nav button{display:flex;align-items:center;gap:9px;width:100%;min-height:44px;padding:8px;text-align:left;background:transparent;border:1px solid transparent;border-radius:7px;color:#fff;font-size:14px;font-weight:600;cursor:pointer}
+#nav svg{width:18px;height:18px;flex:none;color:#e5f5ff}#nav button:hover{background:#145589}#nav button[aria-current=page]{background:linear-gradient(110deg,#0079c2,#0081ba);box-shadow:inset 3px 0 #7ed5ff;border-color:#58a7d4}
+#nav em{margin-left:auto;font-style:normal;font-size:12px;background:#ffffff26;border-radius:9px;padding:0 7px}
+.newf{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;min-height:44px;margin-top:12px;padding:8px;border:0;border-radius:7px;background:#fff;color:#003b70;font-weight:700;font-size:14px;text-decoration:none;cursor:pointer}.newf:hover{background:#dff1fc}.newf svg{width:17px;height:17px;flex:none}#hN .newf{display:none}
+/* หัวหน้าจอ */
+#bar{display:none}#wrap{margin-left:var(--nav);padding:8px 8px 32px}
+#hero{display:flex;align-items:center;gap:14px;min-height:80px;padding:10px 14px;margin-bottom:12px;border:1px solid #bcdcee;border-radius:10px;box-shadow:0 1px 5px #004d8a1f;
+background:linear-gradient(125deg,transparent 0 66%,#8ddcf860 66% 74%,transparent 74% 80%,#8ddcf840 80% 86%,transparent 86%),linear-gradient(100deg,#fff 0,#e9f6fd 55%,#cdebf9 100%)}
+#hero .logo{width:113px;height:46px}#hero .t{flex:1;min-width:0}#hero .e{font-size:12px;font-weight:600;color:var(--head)}#hero p{margin:2px 0 0;font-size:13px;color:#35526c}
+#hero .a{text-align:right}#sync{display:block;font-size:12px;color:#35526c;margin-top:4px}
+.btn{border:1px solid #bed5e6;background:#fff;border-radius:7px;padding:9px 16px;min-height:42px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;color:#164a83;font-weight:600}.btn:hover{background:#eef6fb}
+.btn.p{background:var(--pri);border-color:var(--pri);color:#fff}.btn.p:hover{background:var(--prih)}.btn.r{color:var(--bad);border-color:#dda5a1}.btn:disabled{opacity:.55;cursor:default}
+#bR{background:linear-gradient(#0a8fc4,#0065aa 60%,#004987);border-color:#007bb9;color:#fff;box-shadow:0 1px 4px #004d8c30;min-height:36px;padding:6px 14px;font-size:13px}#bR svg{width:16px;height:16px}
+/* การ์ดตัวเลข */
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:12px}.kpi{background:#fff;border:1px solid #c9dfec;border-left:4px solid #1b2a4a;border-radius:8px;padding:8px 12px;font-size:13px;color:var(--mut);text-align:left}
+.kpi b{display:block;font-size:24px;line-height:1.2;color:var(--ink);font-variant-numeric:tabular-nums}.kpi.x{border-left-color:var(--bad)}.kpi.x b{color:var(--bad)}.kpi.y{border-left-color:#d97706}.kpi.y b{color:var(--wait)}
+.banner{background:var(--waitb);color:var(--wait);border:1px solid #f0d79c;padding:9px 13px;border-radius:8px;margin-bottom:12px;font-size:14px}.banner.err{background:var(--badb);color:var(--bad);border-color:#f1c2be}
+.banner button{background:none;border:0;text-decoration:underline;padding:4px;cursor:pointer;color:inherit;font-weight:600}
+.row{display:grid;grid-template-columns:1fr auto;gap:3px 12px;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-left:4px solid #9dbdd3;border-radius:8px;padding:11px 13px;margin-bottom:8px;cursor:pointer}
+.row:hover{border-color:#58a7d4}.row.on{border-color:#0079c2;background:#eaf5fc}
+.plate{font-weight:700;font-size:18px;font-variant-numeric:tabular-nums;color:var(--head)}.plate i{font-style:normal;font-weight:400;font-size:14px;color:var(--mut)}
+.mut{color:var(--mut);font-size:14px}
+.tag{display:inline-block;border-radius:5px;padding:1px 8px;font-size:13px;font-weight:600;white-space:nowrap;align-self:start}
+.fair,.wait{background:var(--waitb);color:var(--wait)}.ok{background:var(--okb);color:var(--ok)}.bad{background:var(--badb);color:var(--bad)}.na,.unk{background:var(--nab);color:var(--na)}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}.filters input{grid-column:1/-1;order:-1}.filters select{width:100%!important}
+input,select,textarea{width:100%;border:1px solid #b8cbdc;background:#fff;border-radius:7px;padding:9px 11px;min-height:42px}input,select,textarea{font-size:16px}
+label{display:block;font-weight:700;font-size:14px;margin:12px 0 5px}
+.panel,.L{background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 4px #0b3a5c12}.panel{padding:15px 16px;margin-bottom:12px}
+.chk{display:grid;grid-template-columns:1fr auto;gap:12px;padding:9px 0;border-bottom:1px solid #e4edf4;font-size:14.5px}.chk:last-child{border-bottom:0}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:10px 0 0;font-size:14.5px}dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere;font-weight:600}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.verdict{border-radius:9px;padding:16px;margin:12px 0;border:1px solid var(--line)}.verdict strong{display:block;font-size:21px;line-height:1.35}
+.empty,.hint{text-align:center;padding:42px 16px;color:var(--mut)}.hint{border:2px dashed #a9cbdf;border-radius:10px;background:#ffffff80;padding:72px 20px}
+pre{background:var(--soft);border:1px solid var(--line);border-radius:7px;padding:10px;font-size:13px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0}
+.cp button{float:right;font-size:13px;border:1px solid #bed5e6;background:#fff;color:#164a83;border-radius:6px;padding:4px 10px;min-height:32px;cursor:pointer;margin:6px 6px 4px 8px;position:relative}
+details{background:#fff;border:1px solid var(--line);border-radius:9px;padding:0 16px;margin-bottom:10px}summary{padding:12px 0;font-weight:700;cursor:pointer}
+details ol{padding-left:22px;margin-top:0}li{margin-bottom:10px}code{overflow-wrap:anywhere;background:var(--soft);padding:1px 4px;border-radius:4px;font-size:13.5px}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-top:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.solo{max-width:900px}
+.gh{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0 4px;padding:6px 10px;background:var(--soft);border-left:4px solid #0079c2;border-radius:5px;font-size:15px}
+.its{list-style:none;margin:6px 0 0;padding:0}.its li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin:0;padding:7px 0;border-top:1px solid #00000014;color:var(--ink)}.its .tag{background:#fff}
+.types{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.types button{border:1px solid #bed5e6;background:#fff;color:#164a83;border-radius:6px;min-height:38px;padding:5px 11px;font-size:13.5px;font-weight:600;cursor:pointer}.types button:hover{background:#eef6fb}
+.types button[aria-pressed=true]{background:linear-gradient(140deg,#007db3,#003b70);border-color:#0077b6;color:#fff}.types span{font-weight:400;opacity:.85;margin-left:3px}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:45;background:#0b2744;color:#fff;border-left:4px solid #7ed5ff;border-radius:8px;padding:12px 18px;font-weight:600;box-shadow:0 6px 24px #0006;max-width:calc(100vw - 24px)}
+/* ภาพรวม */
+:root{--s-ok:#1f8f5f;--s-wait:#e0a030;--s-bad:#b3261e}
+.dfl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:12px}.dfl label{margin:0;display:flex;align-items:center;gap:8px}.dfl select{width:auto}.dfl .types{margin:0}
+.dk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:12px}.dk button{text-align:left;background:#fff;border:1px solid #c9dfec;border-left:5px solid #1b2a4a;border-radius:8px;padding:12px 14px;cursor:pointer;color:var(--mut);font-size:14px}.dk button:hover{border-color:#58a7d4;background:#f7fbfe}
+.dk b{display:block;font-size:34px;line-height:1.15;color:var(--ink)}.dk small{display:block;font-size:13px}.dk .ok_{border-left-color:var(--s-ok)}.dk .wait_{border-left-color:var(--s-wait)}.dk .bad_{border-left-color:var(--s-bad)}
+.dg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.dg>.w{grid-column:1/-1}.dg .panel{margin:0}
+.lgd{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px;margin:-4px 0 12px}.lgd i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px}
+.i-ok{background:var(--s-ok)}.i-wait{background:var(--s-wait)}.i-bad{background:var(--s-bad)}
+.mc{display:grid;grid-template-columns:28px 1fr;height:210px}.mc .y{position:relative;font-size:12px;color:var(--mut)}.mc .y span{position:absolute;right:7px;transform:translateY(50%)}
+.mc .pl{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));border-bottom:1px solid #9fb4c5}.mc .gl{position:absolute;left:0;right:0;border-top:1px solid #e4edf4}
+.mc .c{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;outline-offset:-2px;border-radius:4px}.mc .c:hover,.mc .c:focus-visible{background:#0079c212}
+.mc .st{width:min(24px,62%);display:flex;flex-direction:column;gap:2px}.mc .st i{display:block}.mc .st i:first-child{border-radius:4px 4px 0 0}.mc .n{font-size:12.5px;font-weight:600;margin-bottom:3px}
+.mx{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));margin-left:28px;font-size:12px;color:var(--mut);text-align:center;padding-top:5px}
+.hb{display:grid;gap:12px}.hb .r{font-size:14px}.hb .h{display:flex;justify-content:space-between;gap:10px}.hb .h span{overflow-wrap:anywhere}.hb .t{display:flex;gap:2px;height:14px;margin-top:4px}.hb .t i{display:block;min-width:3px}.hb .t i:last-child{border-radius:0 4px 4px 0}.hb .one i{background:#0079b8}
+#tip{position:fixed;z-index:40;pointer-events:none;background:#0b2744;color:#fff;border-radius:7px;padding:8px 11px;font-size:13px;line-height:1.5;white-space:pre-line;box-shadow:0 4px 16px #0005;max-width:240px}
+.dt{border:0;padding:0;margin:12px 0 0}.dt summary{padding:4px 0;font-size:13.5px;color:#164a83}.dt td:not(:first-child),.dt th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:820px){.dg{grid-template-columns:minmax(0,1fr)}.dk{grid-template-columns:repeat(2,minmax(0,1fr))}.dk b{font-size:28px}}@media (max-width:480px){.mx{font-size:10px;letter-spacing:-.3px}}@media (max-width:360px){.mx{font-size:9px}}
+/* ฟอร์มตรวจรถ */
+.nf{display:grid;gap:10px}.fg{background:#fff;border:1px solid var(--line);border-left:5px solid #9dbdd3;border-radius:10px;overflow:hidden;scroll-margin-top:60px}.fg.g-ok{border-left-color:var(--s-ok)}.fg.g-bad{border-left-color:var(--s-bad)}.fh{display:flex;gap:10px;align-items:center;justify-content:space-between;width:100%;min-height:54px;padding:10px 14px;background:none;border:0;text-align:left;cursor:pointer;font-size:16px}.fh span{color:var(--mut);font-size:14px;white-space:nowrap}.fg.g-ok .fh span{color:var(--ok);font-weight:600}.fg.g-bad .fh span{color:var(--bad);font-weight:600}
+.fb{padding:2px 14px 16px;border-top:1px solid #e4edf4}.q{display:block;margin:0;padding:12px 0;border-bottom:1px solid #e4edf4;font-weight:400}.q:last-of-type{border-bottom:0}.ql{display:block;font-weight:600;font-size:15px;margin-bottom:7px;overflow-wrap:anywhere}.ql em{color:var(--bad);font-style:normal}
+.ops{display:flex;flex-wrap:wrap;gap:8px}.ops button{flex:1 1 auto;min-width:92px;min-height:48px;padding:8px 14px;border:1.5px solid #a9c3d6;border-radius:9px;background:#fff;font-weight:600;cursor:pointer}.ops button[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}.ops button.ok[aria-pressed=true]{background:#1c7a45;border-color:#1c7a45}.ops button.bad[aria-pressed=true]{background:var(--bad);border-color:var(--bad)}.ops button.fair[aria-pressed=true]{background:#8a5300;border-color:#8a5300}
+.fb input,.fb select,.fb textarea{min-height:48px}.fb .banner{margin-top:12px}.fb>.btn{margin-top:12px}.btn.big{width:100%;min-height:54px;font-size:17px}.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;padding-top:12px}.pc{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:10px;padding:10px}.pc b{order:-1;font-size:14px}.pc img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:7px}.pc label{margin:0;position:relative;overflow:hidden;font-size:15px}.pc input{position:absolute;inset:0;opacity:0;min-height:0;cursor:pointer}
+#bot{display:none}@media (max-width:820px){#bot:not([hidden]){display:grid;grid-auto-flow:column;grid-auto-columns:1fr;position:fixed;inset:auto 0 0;z-index:22;background:#fff;border-top:1px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}#bot button{position:relative;border:0;background:none;border-radius:9px;min-height:56px;display:grid;justify-items:center;align-content:center;gap:2px;font-size:12.5px;font-weight:600;color:var(--mut);cursor:pointer;padding:2px}#bot svg{width:23px;height:23px}#bot button[aria-current]{background:#e4f1fb;color:var(--pri)}#bot .nw svg{background:var(--pri);color:#fff;border-radius:50%;padding:3px;width:27px;height:27px}#bot em{position:absolute;top:3px;left:calc(50% + 8px);background:var(--bad);color:#fff;border-radius:9px;font:600 11px/17px system-ui;padding:0 5px}#wrap{padding-bottom:86px}#toast{bottom:80px}#hN{display:none}}
+@media print{#bot{display:none!important}}
+/* รูปประจำตัวรถ */
+.av{display:grid;place-items:center;overflow:hidden;background:#e3eef6;border:1px solid var(--line);border-radius:7px;color:#7f9db3;flex:none}.av{position:relative}.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%;display:block}.idc .av img,.verdict .av img{object-fit:contain}.av svg{width:46%;max-width:60px}
+.row{grid-template-columns:96px minmax(0,1fr);gap:12px}.row .av{width:96px;height:78px;align-self:start}.rc{display:grid;gap:1px;min-width:0}.rc .mut{font-size:13.5px;line-height:1.45}.tg{display:flex;flex-wrap:wrap;gap:5px;margin-top:3px}.tg:empty{display:none}.no{font-weight:600;color:#0b4f7c;font-variant-numeric:tabular-nums}
+.idc{display:flex;gap:16px;align-items:flex-start}.idc>div{flex:1;min-width:0}.idc .av{width:210px;height:158px}
+.verdict .av{width:100%;max-width:340px;aspect-ratio:4/3;margin-bottom:12px}
+@media (max-width:640px){.idc{display:block}.idc .av{width:100%;height:auto;aspect-ratio:16/10;margin-bottom:12px}}
+@media (max-width:360px){.row{grid-template-columns:72px minmax(0,1fr);gap:10px;padding:10px}.row .av{width:72px;height:60px}}
+/* รูป */
+#ph .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}#ph figure{margin:0}#ph .im{display:block;width:100%;aspect-ratio:4/3;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--soft);overflow:hidden;cursor:zoom-in;font-size:14px;color:var(--mut)}
+#ph .im[disabled]{cursor:default}#ph img{width:100%;height:100%;object-fit:cover;display:block}#ph figcaption{font-size:13.5px;margin-top:4px;overflow-wrap:anywhere}
+#zoom{border:0;padding:0;background:#000;max-width:100vw;max-height:100vh;width:100vw;height:100vh;height:100dvh}#zoom>div{width:100%;height:100%;overflow:auto;display:flex}#zoom img{margin:auto;max-width:100%;max-height:100%}#zoom img.big{max-width:none;max-height:none}
+#zoom .btn{position:fixed;top:12px;right:12px;z-index:1}
+/* Central Login */
+#login{position:fixed;inset:0;z-index:50;overflow:auto;display:grid;place-items:center;padding:24px 16px;background:radial-gradient(ellipse at 12% 12%,#135984 0%,#003b70 42%,#142845 100%)}
+#login>div{width:min(420px,100%);background:#fff;border-radius:19px;padding:30px;box-shadow:0 24px 90px #08192a80}#login .lb{display:flex;align-items:center;gap:14px;border-bottom:1px solid #dce6ef;padding-bottom:18px;margin-bottom:20px}
+#login .logo{width:135px;height:44px;background-size:contain}#login .lb div+div{border-left:1px solid #dce6ef;padding-left:14px;font:800 17px/1.2 Arial,sans-serif;color:var(--navy)}#login .lb small{display:block;font-size:11px;color:#057c98;letter-spacing:.7px;margin-top:5px}
+#login h1{font-size:26px;color:var(--navy);margin-bottom:4px}#login .btn{width:100%;margin-top:12px;min-height:46px}#login footer{border-top:1px solid #dce6ef;margin-top:18px;padding-top:12px;font-size:12px;color:#5a7186;text-align:center}
+#otp,#ppn{font-size:22px;letter-spacing:7px;text-align:center}.pinv{font:700 40px/1.2 Consolas,monospace;letter-spacing:8px;text-align:center;color:var(--head);margin:10px 0}.pr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:12px 0;border-bottom:1px solid #e4edf4}.pr:last-child{border-bottom:0}.pr .btn{min-height:40px;padding:6px 12px;font-size:14px}.pr>div:last-child{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}@media (max-width:640px){.pr{grid-template-columns:minmax(0,1fr)}.pr>div:last-child{justify-content:flex-start}}#lst{min-height:22px;margin:14px 0 0;font-size:14px;color:#487087}#lst.e{color:var(--bad)}
+/* คอม: รายการซ้าย รายละเอียดขวา */
+@media (min-width:1000px){
+.split{display:grid;grid-template-columns:minmax(310px,370px) minmax(0,1fr);gap:12px;align-items:start}
+.L{position:sticky;top:8px;max-height:calc(100vh - 16px);overflow:auto;padding:12px}.R{container-type:inline-size;min-width:0}
+@container (min-width:720px){.cols{columns:2;column-gap:32px}.cols .chk{break-inside:avoid;border-bottom:1px solid #e4edf4}.R .info dl{grid-template-columns:auto 1fr auto 1fr}}
+}
+/* มือถือและแท็บเล็ต: แถบบน + เมนูสามขีด */
+@media (max-width:999px){
+#bar{display:flex;align-items:center;gap:11px;position:sticky;top:0;z-index:20;background:#003b70;color:#fff;padding:5px 10px;min-height:52px}
+#bM{width:44px;height:44px;border:1px solid #ffffff40;border-radius:7px;background:#ffffff14;color:#fff;display:grid;place-items:center;padding:0;cursor:pointer;flex:none}#bM svg{width:22px;height:22px}
+#bar>div:nth-child(2){flex:1;min-width:0;font-weight:600;font-size:15px;line-height:1.3}#bar small{display:block;font-size:11px;font-weight:700;letter-spacing:.4px;color:#c5e9ff}#bar .logo{width:101px;height:36px}
+#side{width:264px;transform:translateX(-100%);visibility:hidden;transition:transform .18s,visibility .18s}#side.open{transform:none;visibility:visible;box-shadow:6px 0 30px #0008}#scrim{position:fixed;inset:0;background:#0b1f3380;z-index:25}
+#wrap{margin-left:0}#hero{min-height:0;padding:9px 12px}#hero .logo,#hero .e,#hero h1{display:none}#hero.d{display:none}#hN{flex:none}#hN .newf{display:flex;width:auto;margin:0;min-height:36px;padding:6px 12px;font-size:13px;border:1px solid #bed5e6}#hero{flex-wrap:wrap;gap:8px}#hero .t{flex:1 1 100%}#hero .a{margin-left:auto;display:flex;align-items:center;gap:8px;flex-direction:row-reverse}#sync{margin:0}.kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+}
+@media (min-width:1000px){#scrim{display:none}}
+@media (prefers-reduced-motion:reduce){#side{transition:none}}
+@media (max-width:360px){#bar .logo{width:80px}.btn{padding:9px 11px}#login>div{padding:22px}}
+/* เลือกหน้าจอ: อัตโนมัติ มือถือ คอม */
+.vw{margin-top:14px;padding:0 2px;font-size:12px;color:#c5e9ff}.vw>div{display:grid;grid-template-columns:1.35fr 1fr .8fr;gap:2px;margin-top:5px;padding:2px;border-radius:7px;background:#ffffff1a}.vw button{min-height:36px;padding:2px;border:0;border-radius:5px;background:none;color:#fff;font-size:12px;font-weight:600;cursor:pointer}.vw button:hover{background:#ffffff1f}.vw button[aria-pressed=true]{background:#fff;color:#003b70}
+/* App Center: small link at the bottom of the menu */
+#side{display:flex;flex-direction:column}#side>*{flex:none}.ctr{display:flex;align-items:center;min-height:36px;margin-top:auto;padding:4px 8px;border-radius:7px;color:#bcd5e9;font-size:12px;font-weight:500;text-decoration:none}.ctr:hover{background:#ffffff12;color:#fff}.vw{margin-bottom:14px}
+html[data-view=m] body{max-width:480px;margin:0 auto}html[data-view=m] #side{left:max(0px,calc(50% - 240px));transition:none}html[data-view=m] #bot{left:50%;right:auto;width:min(480px,100%);transform:translateX(-50%)}
+html[data-view=d] body{min-width:1100px}
+/* V11.2 */
+#sync.run{color:var(--pri);font-weight:600}.news{background:#0b4f80;color:#fff;border-radius:8px;padding:11px 15px;margin-bottom:12px;overflow-wrap:anywhere}.news b{color:#ffd24a;margin-right:10px}
+#sync.oldd{color:#9a5b00;font-weight:600}
+/* iPhone: ช่องกรอกเล็กกว่า 16px ทำให้ Safari ขยายหน้าเอง */
+@supports (-webkit-touch-callout:none){input:not(#otp,#ppn),select,textarea{font-size:16px!important}}
+@supports (padding:max(0px)){body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}}
+</style>
+<script>/* ===== ติดตั้งบนหน้าจอหลัก (PWA) =====
+   หน้าเว็บนี้ไม่มีลิงก์ของ flow อยู่ข้างใน ลิงก์มากับลิงก์ติดตั้งที่ผู้ดูแลส่งให้ และเก็บในเครื่องของผู้ใช้เท่านั้น */
+(()=>{"use strict";
+const KEY="SPH2_FLOW_VEHICLE",KEY2="SPH2_AUTH_URL",NAME="SPH ตรวจรถ",HOST="defaultc03b7ea5365c4a0fb767955babc649.11.environment.api.powerplatform.com",ICON="icon-192.png";
+const ls={get:k=>{try{return localStorage.getItem(k)||""}catch{return""}},set:(k,v)=>{try{localStorage.setItem(k,v);return localStorage.getItem(k)===v}catch{return false}}};
+/* รับเฉพาะ flow ของบริษัท กันลิงก์ปลอมที่หลอกเอา PIN */
+const good=u=>{try{const q=new URL(u);return q.protocol==="https:"&&q.hostname===HOST&&q.searchParams.get("sig")&&/\/workflows\/[0-9a-f]{32}\/triggers\//i.test(q.pathname)?q.href:""}catch{return""}};
+const read=s=>{s=String(s||"").trim().replace(/^['"]|['",]+$/g,"");const m=/[#&]k=([A-Za-z0-9_-]+)/.exec(s);if(m)try{return good(atob(m[1].replace(/-/g,"+").replace(/_/g,"/")))}catch{return""}return good(s)};
+/* ลิงก์ที่สอง (ระบบ login ของพนักงาน) ส่งมาแค่ส่วนที่ต่างจากลิงก์แรก เพื่อให้ QR เล็กพอสแกนได้ */
+const read2=s=>{const u=KEY2&&read(s),m=/[#&]s=(\d{1,4})\.([0-9a-f]{32})\.([A-Za-z0-9_-]{10,})/.exec(String(s||""));return u&&m?good(u.replace(/\/cu\/\d+\//,`/cu/${m[1]}/`).replace(/\/workflows\/[0-9a-f]{32}\//i,`/workflows/${m[2]}/`).replace(/([?&]sig=)[^&#]+/,"$1"+m[3])):""};
+const tail=u=>{const m=/\/cu\/(\d+)\/workflows\/([0-9a-f]{32})\/.*[?&]sig=([A-Za-z0-9_-]+)/i.exec(u||"");return m?`&s=${m[1]}.${m[2]}.${m[3]}`:""};
+const ua=navigator.userAgent,iPad=/Macintosh/.test(ua)&&navigator.maxTouchPoints>1,ios=/iPhone|iPad|iPod/.test(ua)||iPad,own=navigator.standalone===true||matchMedia("(display-mode: standalone)").matches,line=/ Line\//i.test(ua),inapp=line||/FBAN|FBAV|Instagram|MicroMessenger|Teams/i.test(ua);
+const given=read(location.hash),had=/[#&]k=/.test(location.hash),now=good(ls.get(KEY)),given2=read2(location.hash),now2=KEY2?good(ls.get(KEY2)):"";
+/* ลิงก์ในที่อยู่ต้องคงไว้ตอนเปิดใน Safari เพราะไอคอนบนหน้าจอหลักจะจำที่อยู่นี้ไป และที่เก็บของแอปกับของ Safari แยกกัน */
+const swap=!!(given&&now&&given!==now||given2&&now2&&given2!==now2);
+if(given&&!now)ls.set(KEY,given);if(given2&&!swap)ls.set(KEY2,given2);
+const css=document.createElement("style");css.textContent=`#pwa{position:fixed;inset:0;z-index:2147483000;overflow:auto;background:#eef4f9;color:#0c2340;font:17px/1.55 "Noto Sans Thai","Sarabun","Leelawadee UI",Thonburi,system-ui,sans-serif;padding:calc(24px + env(safe-area-inset-top)) 18px calc(28px + env(safe-area-inset-bottom))}#pwa>div{max-width:440px;margin:0 auto;display:grid;gap:14px}#pwa img{width:76px;height:76px;border-radius:17px;justify-self:center}#pwa h1{font-size:1.35rem;line-height:1.35;margin:0;text-align:center}#pwa p{margin:0}#pwa ol{margin:0;padding:0;list-style:none;counter-reset:n;background:#fff;border:1px solid #d5e0ea;border-radius:14px}#pwa li{counter-increment:n;display:grid;grid-template-columns:34px 1fr;gap:12px;padding:13px 15px;align-items:center}#pwa li+li{border-top:1px solid #d5e0ea}#pwa li:before{content:counter(n);width:34px;height:34px;border-radius:50%;background:#0067a8;color:#fff;display:grid;place-items:center;font-weight:700}#pwa svg{width:22px;height:22px;vertical-align:-5px;fill:none;stroke:#0067a8;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#pwa button{font:inherit;font-weight:700;min-height:54px;border-radius:12px;border:0;background:#0067a8;color:#fff;width:100%;padding:8px 14px}#pwa button.l{background:none;color:#0067a8}#pwa textarea{font:inherit;width:100%;min-height:96px;border:1.5px solid #a9bccd;border-radius:11px;padding:10px 13px;background:#fff;color:inherit;box-sizing:border-box}#pwa .e{color:#b3261e;font-weight:600;min-height:1.5em}#pwa .s{color:#51647a;font-size:.93rem}#pwa :focus-visible{outline:3px solid #ffb300;outline-offset:2px}.gate{padding-top:calc(26px + env(safe-area-inset-top))!important}[data-a=unset]{display:none!important}`;document.head.append(css);
+let box;const show=h=>{box?.remove();box=document.createElement("div");box.id="pwa";box.setAttribute("role","dialog");box.setAttribute("aria-label",NAME);box.innerHTML=`<div><img src="${ICON}" alt=""><h1></h1>${h}</div>`;box.querySelector("h1").textContent=NAME;document.body.append(box);return s=>box.querySelector(s)};
+const close=()=>{box?.remove();box=null};
+const clean=()=>{if(had)history.replaceState(null,"",location.pathname+location.search)};
+const SH='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M7 11H5v10h14V11h-2"/></svg>';
+function vPaste(m=""){const q=show(`<p style="text-align:center"><b>ตั้งค่าครั้งแรก</b></p><p>คัดลอกลิงก์ติดตั้งที่ผู้ดูแลส่งให้ แล้วกดวางที่นี่ ทำครั้งเดียว</p><button id="pwp">วางลิงก์ที่คัดลอกมา</button><textarea id="pwt" aria-label="ลิงก์ติดตั้ง" placeholder="หรือแตะค้างตรงนี้แล้วเลือก วาง" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea><p class="e" id="pwe" role="alert"></p>`);q("#pwe").textContent=m;
+ const use=v=>{const u=read(v);if(!u){q("#pwe").textContent=String(v||"").trim()?"ลิงก์นี้ใช้ไม่ได้ คัดลอกลิงก์ติดตั้งทั้งบรรทัด หรือขอลิงก์ใหม่จากผู้ดูแล":"ยังไม่มีข้อความที่คัดลอกไว้";return}if(!ls.set(KEY,u)){q("#pwe").textContent="บันทึกในเครื่องไม่ได้ ปิดโหมดส่วนตัวแล้วเปิดใหม่";return}const w=read2(v);if(w)ls.set(KEY2,w);clean();location.reload()};
+ q("#pwp").onclick=async()=>{try{use(await navigator.clipboard.readText())}catch{q("#pwt").focus();q("#pwe").textContent="แตะค้างในช่องด้านบน แล้วเลือก วาง"}};q("#pwt").oninput=e=>{if(read(e.target.value))use(e.target.value)}}
+/* เพิ่มลิงก์ของพนักงานในเครื่องที่ติดตั้งไว้แล้ว ไม่ต้องลบแอป */
+function vAdd(why){const q=show(`<p style="text-align:center"><b>${why==="driver"?"เปลี่ยนลิงก์ติดตั้ง":"เข้าแบบพนักงาน"}</b></p><p>${why==="wrong"||why==="driver"?"ลิงก์ติดตั้งในเครื่องนี้ไม่ถูกต้อง":"ลิงก์ติดตั้งในเครื่องนี้ใช้ได้เฉพาะคนขับ"} ขอลิงก์ติดตั้งใหม่จากผู้ดูแล คัดลอก แล้ววางที่นี่</p><button id="pwp">วางลิงก์ที่คัดลอกมา</button><textarea id="pwt" aria-label="ลิงก์ติดตั้ง" placeholder="หรือแตะค้างตรงนี้แล้วเลือก วาง" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea><p class="e" id="pwe" role="alert"></p><button id="pwn" class="l">กลับ</button>`);
+ const use=v=>{const u=read(v),w=read2(v);if(why==="driver"&&u){if(u===good(ls.get(KEY))){q("#pwe").textContent="ลิงก์นี้เป็นตัวเดิมที่ใช้ไม่ได้ ให้ผู้ดูแลสร้างลิงก์ใหม่";return}if(!ls.set(KEY,u)){q("#pwe").textContent="บันทึกในเครื่องไม่ได้";return}if(w)ls.set(KEY2,w);clean();location.reload();return}if(!w){q("#pwe").textContent=u?"ลิงก์นี้ใช้ได้เฉพาะคนขับ ให้ผู้ดูแลสร้างใหม่โดยใส่ลิงก์ทั้งสองช่อง":"ลิงก์นี้ใช้ไม่ได้ คัดลอกลิงก์ติดตั้งทั้งบรรทัด";return}if(!ls.set(KEY2,w)){q("#pwe").textContent="บันทึกในเครื่องไม่ได้";return}ls.set(KEY,u);clean();location.reload()};
+ q("#pwp").onclick=async()=>{try{use(await navigator.clipboard.readText())}catch{q("#pwt").focus();q("#pwe").textContent="แตะค้างในช่องด้านบน แล้วเลือก วาง"}};q("#pwt").oninput=e=>{if(e.target.value.length>60)use(e.target.value)};q("#pwn").onclick=close}
+if(KEY2)window.pwaAdd=vAdd;
+function vInstall(){const q=show(inapp?`<p style="text-align:center"><b>เปิดใน Safari ก่อน</b></p><ol><li><span>กดเมนูของแอปนี้ แล้วเลือก <b>เปิดใน Safari</b> หรือ <b>เปิดในเบราว์เซอร์</b></span></li><li><span>ทำตามขั้นตอนที่ขึ้นใน Safari</span></li></ol><p class="s">ถ้าไม่มีเมนูนี้ กดปุ่มด้านล่าง แล้ววางในช่องที่อยู่ของ Safari</p>`:`<p style="text-align:center"><b>ติดตั้งลงหน้าจอหลัก</b></p><ol><li><span>กด <b>คัดลอกลิงก์ติดตั้ง</b> ด้านล่าง</span></li><li><span>กดปุ่มแชร์ ${SH} ของเบราว์เซอร์ บางรุ่นอยู่ในปุ่ม <b>...</b></span></li><li><span>เลื่อนลง เลือก <b>เพิ่มไปยังหน้าจอโฮม</b> (Add to Home Screen)</span></li><li><span>กด <b>เพิ่ม</b> (Add) แล้วเปิดแอปจากไอคอนนี้ทุกครั้ง</span></li></ol><p class="s">ถ้าแอปถามหาลิงก์ติดตั้งตอนเปิดครั้งแรก กด <b>วางลิงก์ที่คัดลอกมา</b></p>`+"");
+ const add=(t,c,f)=>{const b=document.createElement("button");b.textContent=t;b.className=c;b.onclick=()=>f(b);box.firstChild.append(b)};
+ add("คัดลอกลิงก์ติดตั้ง","",async b=>{const u=location.origin+location.pathname+"?openExternalBrowser=1#k="+btoa(good(ls.get(KEY))||given).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")+(KEY2?tail(good(ls.get(KEY2))||given2):"");try{await navigator.clipboard.writeText(u);b.textContent="คัดลอกแล้ว"}catch{const t=document.createElement("textarea");t.readOnly=true;t.value=u;b.before(t);t.focus();t.select();b.textContent="แตะค้างที่ข้อความแล้วเลือก คัดลอก"}});
+ if(!inapp)add("ใช้ในเบราว์เซอร์ไปก่อน","l",()=>{try{sessionStorage.setItem("pwa_skip","1")}catch{}close()})}
+function vSwap(){const q=show(`<p style="text-align:center"><b>เปลี่ยนลิงก์ของระบบ</b></p><p>ลิงก์ติดตั้งนี้ไม่ตรงกับที่ใช้อยู่ เปลี่ยนเฉพาะเมื่อผู้ดูแลแจ้งให้เปลี่ยน ข้อมูลที่รอส่งยังอยู่ในเครื่อง</p><button id="pwy">เปลี่ยนเป็นลิงก์ใหม่</button><button id="pwn" class="l">ใช้ลิงก์เดิม</button>`);q("#pwy").onclick=()=>{ls.set(KEY,given);if(given2)ls.set(KEY2,given2);if(own||!ios)clean();location.reload()};q("#pwn").onclick=()=>{ls.set(KEY+"_no",given+given2);close();next()}}
+function next(){let skip="";try{skip=sessionStorage.getItem("pwa_skip")||""}catch{}if(!good(ls.get(KEY)))return vPaste(had&&!given?"ลิงก์ติดตั้งไม่ครบ คัดลอกใหม่ทั้งบรรทัด":"");if(ios&&!own&&!skip)vInstall()}
+document.addEventListener("DOMContentLoaded",()=>{if(swap&&ls.get(KEY+"_no")!==given+given2)vSwap();else next()});
+if(!ios&&!own&&given&&!swap)clean();
+/* เก็บตัวแอปไว้ในเครื่องเพื่อเปิดตอนไม่มีเน็ต และรับรุ่นใหม่เอง */
+if("serviceWorker"in navigator&&/^https?:$/.test(location.protocol)){const old=!!navigator.serviceWorker.controller;let told=false;navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(r=>{document.addEventListener("visibilitychange",()=>{if(!document.hidden)r.update().catch(()=>{})})}).catch(()=>{});navigator.serviceWorker.addEventListener("controllerchange",()=>{if(old&&!told){told=true;if(typeof toast==="function")toast("มีรุ่นใหม่แล้ว ปิดแอปแล้วเปิดใหม่เพื่อใช้")}});navigator.storage?.persist?.().catch(()=>{})}
+})();
+</script></head>
+<body>
+<div id="bar"><button id="bM" data-a="menu" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="side"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><div><small>SPH VEHICLE</small><span id="bt"></span></div><div class="logo" role="img" aria-label="PTTEP Sinphuhorm Asset"></div></div>
+<nav id="side" aria-label="เมนูหลัก"><div class="brand">SPH<small>VEHICLE INSPECTION</small></div><div class="ver" id="ver"></div><div class="acct"><b id="un"></b><span id="ur"></span><button data-a="logout" id="bO">↪ ออกจากระบบ</button><button data-a="wipe">ลบรูปที่เก็บในเครื่องนี้</button></div><div id="sN"></div><div id="nav"></div><div class="vw" role="group" aria-label="หน้าจอ">หน้าจอ<div><button data-a="view" data-v="" aria-pressed="true">อัตโนมัติ</button><button data-a="view" data-v="m" aria-pressed="false">มือถือ</button><button data-a="view" data-v="d" aria-pressed="false">คอม</button></div></div><a class="ctr" id="toC" href="SPH-App-Center.html">← App Center</a></nav><div id="scrim" data-a="menu" hidden></div>
+<div id="wrap"><section id="hero"><div class="logo" role="img" aria-label="PTTEP Sinphuhorm Asset"></div><div class="t"><div class="e">SPH VEHICLE | SINPHUHORM</div><h1 id="ht"></h1><p id="hs"></p></div><div id="hN"></div><div class="a"><button class="btn" data-a="reload" id="bR"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-4L4 9m0-5v5h5M4 13a8 8 0 0 0 14 4l2-2m0 5v-5h-5"/></svg>รีเฟรช</button><span id="sync"></span></div></section><main id="app"></main></div>
+<section id="login"><div><div class="lb"><div class="logo" role="img" aria-label="PTTEP Sinphuhorm Asset"></div><div>SPH<small>VEHICLE INSPECTION</small></div></div><h1>เข้าสู่ระบบ</h1><p class="mut" id="lsub" style="margin:0 0 6px">ใช้อีเมลเดียวกับ SPH App Center</p>
+<form id="fU" hidden><label for="lu">ลิงก์ HTTP URL ของ SPH_AUTH_API</label><input id="lu" type="url" autocomplete="off" required><button class="btn p">ใช้ลิงก์นี้</button></form>
+<form id="fE"><label for="lem">อีเมล</label><input id="lem" type="email" autocomplete="email" required><button class="btn p" id="bS">ส่งรหัส OTP</button></form>
+<form id="fP" hidden><label for="pph">เบอร์โทร</label><input id="pph" type="tel" inputmode="numeric" autocomplete="username" maxlength="12" placeholder="0812345678" required><label for="ppn">PIN 6 หลัก</label><input id="ppn" type="password" inputmode="numeric" autocomplete="current-password" maxlength="6" required><button class="btn p" id="bP">เข้าสู่ระบบ</button></form>
+<form id="fC" hidden><label for="pcd">รหัสตั้งค่าเครื่อง</label><textarea id="pcd" rows="3" autocomplete="off" spellcheck="false" placeholder="SPHV1…" required></textarea><button type="button" class="btn" id="bCp" hidden>วางจากที่คัดลอกไว้</button><button class="btn p" id="bCs">ใช้รหัสนี้</button></form>
+<form id="fO" hidden><p class="mut" id="lto"></p><label for="otp">รหัส 6 หลัก</label><input id="otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6" required><button class="btn p" id="bV">ยืนยัน</button>
+<button type="button" class="btn" id="bRe">ส่งรหัสใหม่</button><button type="button" class="btn" id="bC">เปลี่ยนอีเมล</button></form>
+<button type="button" class="btn" id="bT" hidden>ลองใหม่</button><button type="button" class="btn" id="bM2"></button><button type="button" class="btn" id="bD">ดูด้วยข้อมูลตัวอย่าง</button><p id="lst" role="status"></p><footer>SPH Digital Platform · Authorized personnel only<br><span id="lver"></span></footer></div></section>
+<nav id="bot" aria-label="เมนูลัด" hidden></nav>
+<div id="tip" role="tooltip" hidden></div>
+<div id="toast" role="status" hidden></div>
+<dialog id="zoom" aria-label="รูปขยาย"><button class="btn" id="zx">ปิด</button><div><img alt=""></div></dialog>
+<script>
+/* ===== เวอร์ชันของแอป: เพิ่มเลขทุกครั้งที่แก้ไฟล์ ===== */
+const APP_VERSION = "V11.8", APP_DATE = "2 ม.ค. 2570";
+/* ===== ใส่ค่าตรงนี้ครั้งเดียว แล้วแจกไฟล์ให้ทุกคน (หรือใส่ในหน้า "ตั้งค่า" เพื่อใช้เฉพาะเครื่อง) ===== */
+const CONFIG = {
+  appId: "VEHICLE",    // สิทธิ์ที่ใช้: VEHICLE:view ดู, VEHICLE:inspect ส่งผลตรวจ, VEHICLE:approve อนุมัติ, VEHICLE:settings ตั้งค่า
+  authUrl: "",         // ลิงก์ของ Flow SPH_AUTH_API ปกติเว้นว่าง แอปอ่านจาก sph-config.js ในโฟลเดอร์เดียวกัน
+  apiUrl: "",          // ลิงก์ของ Flow VEHICLEV2_API ปกติเว้นว่าง ใส่ที่ SPH App Center > Apps & roles > Vehicle Inspection
+  formUrl: "",         // ลิงก์ฟอร์ม SPH Vehicle Inspection ที่ผู้ตรวจใช้กรอก
+  validMonths: 12,     // อายุผลตรวจ (เดือน) นับจากวันอนุมัติ
+  warnDays: 30,        // เตือนล่วงหน้ากี่วันก่อนหมดอายุ
+  news: "",            // ประกาศบนสุดของทุกหน้า
+  again: 60,           // เปิดแอปซ้ำภายในกี่นาทีให้ใช้ข้อมูลเดิม (0 = อ่านใหม่ทุกครั้ง, 1440 = วันละครั้ง)
+  newsEnd: "",         // แสดงถึงวันที่ (ปปปป-ดด-วว) เว้นว่าง = จนกว่าจะลบ
+  companies: "Yimsiam: ยิ้มสยาม"  // ชื่อที่แสดง: ชื่อที่พิมพ์ต่างกัน, คั่นด้วยจุลภาค บรรทัดละบริษัท
+};
+const LIST_WEB = "https://pttep.sharepoint.com";
+const LS = "sphVehCfg";
+const store = {
+  get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},
+  set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+};
+let cfg = {};
+/* ค่าที่ Admin แก้เองได้ ลำดับ: ทดลองในเครื่องนี้ > sph-vehicle-settings.js > CONFIG
+   ไฟล์ตั้งค่าใหม่ชนะค่าที่เคยทดลองไว้ ลิงก์ login กับ flow ไม่อยู่ในไฟล์นี้ */
+const SKEYS={formUrl:"s",validMonths:"n",warnDays:"n",news:"s",newsEnd:"s",companies:"s",again:"n0"};
+const FILESET=(()=>{const o=window.SPH_VEHICLE||{},r={};for(const k in SKEYS){const v=o[k];if(SKEYS[k]==="n"?Number(v)>=1:SKEYS[k]==="n0"?v!==undefined&&v!==""&&Number(v)>=0:typeof v==="string")r[k]=SKEYS[k]!=="s"?Number(v):v}return r})();
+const BASE = "V9|"+JSON.stringify(FILESET);
+function loadCfg(){const s=store.get(LS)||{},mine=s._base===BASE;if(s._base&&!mine)store.set(LS,null);cfg={...CONFIG,...FILESET};if(mine)for(const k in SKEYS)if(s[k]!==undefined)cfg[k]=s[k]}
+loadCfg();
+const DEMO = () => S.demo;
+const S = {tab:"dash",id:null,items:[],fields:[],err:"",busy:false,q:"",st:"",look:"",at:null,type:"",dy:null,hy:"",demo:false,auth:null,f:null,choices:{},dec:null,msg:"",draft:""};
+const $ = s => document.querySelector(s);
+const esc = v => String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* ===== เปิดเร็ว: ข้อมูลล่าสุดและรูปที่เคยเปิดเก็บไว้ในเครื่องนี้ =====
+   ผูกกับการเข้าสู่ระบบครั้งนี้ ออกจากระบบแล้วลบ เกิน 3 วันไม่ใช้ */
+const CV=1,CDAYS=3,KEEP={ph:0,full:60};let cdbP=null,pre=null;const session=()=>lg(K.sid);
+const CDB='vehcache';
+/* login กลางวันละครั้ง: เก็บคำตอบของ login ไว้ในเครื่อง เปิดซ้ำวันเดียวกันใช้ของเดิมเมื่อ flow ของแอปอ่านข้อมูลได้
+   (flow ของแอปตรวจ session และสิทธิ์เองทุกครั้ง) ถ้าอ่านไม่ได้ จะถาม login กลางตามปกติ */
+const meKey='SPH2_ME_'+CDB,meDay=()=>new Date().toDateString()+'|'+session().slice(-8);
+function meDrop(){try{localStorage.removeItem(meKey)}catch{}}
+async function meKept(p){let r;try{r=JSON.parse(localStorage.getItem(meKey))}catch{}const day=meDay();if(!p||!r?.d||r.day!==day)return null;try{const x=await p;if(x&&String(x.ok)!=='false'&&meDay()===day)return r.d}catch{}meDrop();return null}
+function meKeep(d,app,need){const P=(d.perms||[]).map(String).filter(x=>x.startsWith(app+':')),adm=String(d.systemAdmin).toLowerCase()==='true';if(adm||(need?P.includes(app+':'+need):P.length))try{localStorage.setItem(meKey,JSON.stringify({day:meDay(),d:{ok:true,name:d.name,email:d.email,dept:d.dept,systemAdmin:d.systemAdmin,perms:P,scopes:d.scopes||[],apps:(d.apps||[]).filter(a=>a.Title===app).map(a=>({Title:a.Title,FlowUrl:a.FlowUrl}))}}))}catch{}else meDrop();return d}
+const cdb=()=>cdbP||=new Promise((ok,no)=>{const o=indexedDB.open(CDB,1);o.onupgradeneeded=()=>{const d=o.result;d.createObjectStore('last');for(const s of['ph','full'])d.createObjectStore(s).createIndex('at','at')};o.onerror=()=>{cdbP=null;no(o.error)};o.onsuccess=()=>{o.result.onversionchange=()=>{o.result.close();cdbP=null};ok(o.result)}});
+const cq=async(s,m,f)=>{const d=await cdb();return new Promise((ok,no)=>{const t=d.transaction(s,m),r=f(t.objectStore(s));t.oncomplete=()=>ok(r?.result);t.onerror=t.onabort=()=>no(t.error)})};
+const cGet=(s,k)=>Promise.race([cq(s,'readonly',o=>o.get(k)),new Promise(r=>setTimeout(r,1500))]).catch(()=>null);
+const cClear=()=>{pre=null;meDrop();agDrop();return Promise.all(['last','ph','full'].map(s=>cq(s,'readwrite',o=>o.clear()))).catch(()=>{})};
+/* เก็บเฉพาะของล่าสุด ไม่ให้เครื่องเต็ม */
+async function cPut(s,k,v){const me=session();if(!me)return;try{await cq(s,'readwrite',o=>o.put({...v,at:Date.now()},k));if(session()!==me)return cClear();const n=await cq(s,'readonly',o=>o.count());if(n>KEEP[s]*1.2)await cq(s,'readwrite',o=>{let x=n-KEEP[s];o.index('at').openCursor().onsuccess=e=>{const c=e.target.result;if(c&&x-->0){c.delete();c.continue()}}})}catch{}}
+const sidKey=()=>{let h=5381;for(const c of session())h=(h*33^c.charCodeAt(0))>>>0;return h.toString(36)+session().length};
+/* เปิดซ้ำภายในเวลาที่ตั้งไว้: ใช้ข้อมูลที่อ่านไว้ในเครื่อง ไม่เรียก flow
+   อ่านใหม่เมื่อ กด Refresh, มีการบันทึกจากเครื่องนี้หลังอ่าน, ขึ้นวันใหม่ หรือครบเวลา
+   agRead = เริ่มอ่านชุดใหญ่, agSaved = เก็บชุดที่อ่านแล้ว, agWrote = มีการบันทึก, agMins = เวลาจากหน้าตั้งค่า (นาที) */
+const agK='SPH2_AGAIN_vehcache',agGet=()=>{try{return JSON.parse(localStorage.getItem(agK))||{}}catch{return{}}},agPut=o=>{try{localStorage.setItem(agK,JSON.stringify({...agGet(),...o}))}catch{}};
+let agFrom=0,agAt=0;
+const agRead=()=>{agFrom=Date.now()},agWrote=()=>agPut({w:Date.now()}),agSaved=()=>agPut({r:agFrom||agGet().r||0}),agDrop=()=>agPut({r:0}),agMins=v=>agPut({m:/^\d{1,4}$/.test(String(v??'').trim())?+v:null});
+const agOk=(at,d)=>{const a=agGet(),m=a.m??d,n=Date.now();return m>0&&a.r>(a.w||0)&&at<=n&&n-at<m*6e4&&new Date(at).toDateString()===new Date().toDateString()};
+/* เวลาที่อ่านของชุดที่นำมาใช้ซ้ำ ใช้ครั้งเดียว 0 = อ่านจาก flow */
+const agTake=q=>{const a=q?agAt:0;agAt=0;return a};
+/* ---------- SPH login กลาง: session เดียวกับ App Center, FWLAP, iFleet และ ROW ---------- */
+const K={dev:"SPH2_DEVICE",sid:"SPH2_SESSION",em:"SPH2_EMAIL",url:"SPH2_AUTH_URL",api:"SPH2_FLOW_VEHICLE",pin:"SPH2_VEHICLE_PIN",ph:"SPH2_VEHICLE_PHONE"};
+const mem={};
+const lg=k=>{try{return localStorage.getItem(k)||""}catch(e){return mem[k]||""}};
+const ls=(k,v)=>{try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){v===null?delete mem[k]:mem[k]=v}};
+const yes=v=>v===true||v===1||["true","yes"].includes(String(v??"").trim().toLowerCase());
+const ci=(o,k)=>{const n=Object.keys(o||{}).find(x=>x.toLowerCase()===k.toLowerCase());return n===undefined?undefined:o[n]};
+const REASON={USER_NOT_FOUND:"ไม่พบอีเมลนี้ในระบบ ขอสิทธิ์ที่ SPH App Center ก่อน",USER_PENDING:"คำขอของคุณรอ Admin อนุมัติอยู่",USER_INACTIVE:"บัญชีนี้ถูกปิดการใช้งาน",ACCESS_DENIED:"บัญชีนี้ไม่มีสิทธิ์ทำรายการนี้",OTP_WAIT:"เพิ่งส่งรหัสไป รอ 1 นาทีก่อนขอใหม่",OTP_LOCKED:"ใส่รหัสผิดหลายครั้ง ลองใหม่ในอีก 1 ชั่วโมง",OTP_TOO_MANY:"ใส่รหัสผิดหลายครั้ง ขอรหัสใหม่",OTP_NOT_FOUND:"ขอรหัสใหม่อีกครั้ง",OTP_EXPIRED:"รหัสหมดอายุ ขอรหัสใหม่อีกครั้ง",OTP_INVALID:"รหัสไม่ถูกต้อง",DEVICE_MISMATCH:"เครื่องนี้ไม่ตรงกับที่เข้าสู่ระบบไว้ เข้าสู่ระบบใหม่",SESSION_INACTIVE:"ออกจากระบบแล้ว เข้าสู่ระบบใหม่",SESSION_EXPIRED:"ครบ 30 วันแล้ว เข้าสู่ระบบใหม่",SESSION_NOT_FOUND:"เข้าสู่ระบบเพื่อใช้งาน",AUTH_UNAVAILABLE:"ตรวจสิทธิ์ไม่ได้ชั่วคราว ลองใหม่อีกครั้ง",ALREADY:"รายการนี้มีผู้พิจารณาไปแล้ว กดรีเฟรชเพื่อดูผล",NOT_VALID:"ข้อมูลไม่ครบ ถ้าไม่อนุมัติต้องระบุเหตุผล",PIN_WRONG:"เบอร์โทรหรือ PIN ไม่ถูกต้อง ถ้าลืม PIN ให้ SSHE ออกให้ใหม่",PIN_LOCKED:"ใส่ PIN ผิดหลายครั้ง ลองใหม่ในอีก 15 นาที หรือให้ SSHE ออก PIN ใหม่",PIN_ROLE:"ยังไม่มี role Inspector ของ Vehicle Inspection ให้เพิ่มที่ SPH App Center > Apps & roles ก่อน",PIN_DATA:"เบอร์โทรต้องเป็นตัวเลข 10 หลักและขึ้นต้นด้วย 0 และต้องมีชื่อ"};
+const DEAD=/^(SESSION_|DEVICE_|USER_INACTIVE)/, authUrl=()=>CONFIG.authUrl||String(window.SPH_AUTH_URL||"").trim()||lg(K.url), apiUrl=()=>CONFIG.apiUrl||S.api||"";
+async function ask(url,action,P,sid,dev){
+  const d=await post(url,{action,Payload:P||{},SessionID:sid,DeviceID:dev,AppID:CONFIG.appId});
+  if(yes(d.ok)) return d;
+  throw Object.assign(new Error(d.reason?REASON[d.reason]||d.reason:"ระบบบันทึกหรืออ่านข้อมูลไม่สำเร็จ ให้ผู้ดูแลดู Run history ของ VEHICLEV2_API"),{code:d.reason||"",end:DEAD.test(d.reason||""),flow:true});
+}
+const auth=(action,P)=>ask(authUrl(),action,P,lg(K.sid),device());
+/* เรียก VEHICLEV2_API ถ้า session ใช้ไม่ได้แล้วให้กลับไปหน้า login */
+async function api(action,P){
+  const a=S.auth; if(!apiUrl()) throw new Error("ยังไม่ได้ใส่ลิงก์ VEHICLEV2_API ให้ผู้ดูแลใส่ที่ SPH App Center > Apps & roles > Vehicle Inspection");
+  const w=!/^(list|photos?|pinList|logout)$/.test(action);if(w)agWrote();else if(action==="list")agRead();
+  try{return await ask(apiUrl(),action,P,a.sid,a.dev)}catch(e){if(e.end&&S.auth===a){ls(K.sid,null);lock(e.message)}throw e}finally{if(w)agWrote()}
+}
+/* การเปิดแอปครั้งแรกของวันเก็บใน Activity log ของ App Center */
+const viaPin=()=>!!lg(K.pin)&&lg(K.pin)===lg(K.sid);
+async function openPin(){ // คนที่เข้าด้วย PIN ใช้แค่ลิงก์ VEHICLEV2_API
+  const u=lg(K.api);if(!u)throw Object.assign(new Error("เครื่องนี้ยังไม่ได้ตั้งค่า"),{end:true});
+  const d=await ask(u,"me",{},lg(K.sid),device()),P=(d.perms||[]).map(String);
+  if(!P.includes("VEHICLE:view"))throw Object.assign(new Error("PIN นี้ไม่มีสิทธิ์ใช้แอปตรวจรถ ติดต่อ SSHE"),{end:true});
+  S.api=u;return{email:"",name:d.name||"ผู้ตรวจ",approve:false,inspect:P.includes("VEHICLE:inspect"),admin:false,pin:true,role:"ผู้ตรวจหน้างาน (PIN)"};
+}
+async function pinHash(phone,pin){const e=new TextEncoder(),k=await crypto.subtle.importKey("raw",e.encode(pin),"PBKDF2",false,["deriveBits"]),b=await crypto.subtle.deriveBits({name:"PBKDF2",hash:"SHA-256",salt:e.encode("SPH-VEHICLE|"+phone),iterations:120000},k,256);return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
+const flowOk=u=>{try{const q=new URL(u);return q.protocol==="https:"&&!!q.searchParams.get("sig")&&/\.(powerplatform\.com|logic\.azure\.com)$/.test(q.hostname)}catch(e){return false}};
+/* รหัสตั้งค่าเครื่อง = ลิงก์ของ VEHICLEV2_API กับระบบ login วางครั้งเดียวต่อเครื่อง */
+const setupCode=()=>"SPHV1."+btoa(JSON.stringify({a:apiUrl(),l:authUrl()})).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+function readCode(t){try{const m=/SPHV1\.([\w-]+)/.exec(String(t).replace(/\s+/g,"")),o=JSON.parse(atob(m[1].replace(/-/g,"+").replace(/_/g,"/")));return flowOk(o.a)?o:null}catch(e){return null}}
+const sphVer=()=>{const m=/\d+(\.\d+)*/.exec(APP_VERSION||"");return m?"V"+m[0]:""}; // the version goes to the activity log too
+async function openSession(){
+  if(viaPin()) return openPin();
+  const k="SPH2_OPEN_"+CONFIG.appId,v=new Date().toDateString()+"|"+lg(K.sid).slice(-8)+sphVer(),n=lg(k)!==v,u=navigator.userAgent;
+  const kept=await meKept(pre?.p),o=n?null:kept,d=o||meKeep(await auth("session",n?{Open:"1",AppID:CONFIG.appId,LogText:[/Android/.test(u)?"Android":/iPhone|iPad/.test(u)?"iPhone or iPad":/Windows/.test(u)?"Windows":"Other device",/Edg/.test(u)?"Edge":/Chrome/.test(u)?"Chrome":"",sphVer()].filter(Boolean).join(", ")}:{}),'VEHICLE','view');if(n)ls(k,v);
+  const P=(d.perms||[]).map(String),adm=yes(d.systemAdmin),can=x=>adm||P.includes("VEHICLE:"+x);
+  if(!can("view")) throw Object.assign(new Error("บัญชีนี้ยังไม่มีสิทธิ์ใช้ระบบตรวจรถ ให้ผู้ดูแลเลือก role ของ Vehicle Inspection ใน SPH App Center"),{norole:true});
+  S.api=(d.apps||[]).find(a=>a.Title===CONFIG.appId)?.FlowUrl||"";
+  return {email:d.email||"",name:d.name||d.email||"User",approve:can("approve"),inspect:can("inspect"),admin:can("settings"),role:can("settings")?"Admin":can("approve")?"ผู้อนุมัติ":can("inspect")?"ผู้ตรวจรถ":"ผู้ใช้งาน"};
+}
+const same=()=>S.auth&&lg(K.sid)===S.auth.sid&&lg(K.dev)===S.auth.dev;
+function lock(msg,keep){if(!keep)cClear();pre=null;S.stale=0;S.pend=null;S.busy=false;S.dy=null;S.hy="";tip(null);S.type="";clearPhotos();avClear();if($("#zoom").open)$("#zoom").close();clearTimeout(fT);S.f=null;S.auth=null;S.items=[];S.fields=[];S.id=null;S.dec=null;S.draft="";S.msg="";S.tab="dash";S.seen="";PN.rows=null;PN.show=null;PN.err=PN.busy="";render();otpMode(false);lst(msg||"",!!msg)}
+async function ensure(){ // flow ตรวจ session ทุกครั้งที่เรียก ตรงนี้ดูแค่ว่ามีการออกหรือเปลี่ยนบัญชีจากแอปอื่น
+  if(!same()){lock("ออกจากระบบแล้ว เข้าสู่ระบบใหม่");throw new Error("Session ended")}
+}
+const canApprove=()=>S.demo||!!S.auth?.user.approve;
+const isAdmin=()=>S.demo||!!S.auth?.user.admin;
+function lst(t,e){$("#lst").textContent=t;$("#lst").className=e?"e":""}
+let pinMode=false;
+function otpMode(o){$("#fE").hidden=o||pinMode||APK&&!authUrl();$("#fO").hidden=!o;$("#otp").value="";const c=pinMode&&!lg(K.api);$("#fP").hidden=o||!pinMode||c;$("#fC").hidden=o||!pinMode||!c;if(pinMode)$("#fU").hidden=true;
+  $("#bM2").hidden=o||PWA&&!authUrl();$("#bM2").textContent=pinMode?"เข้าด้วยอีเมล":"เข้าด้วย PIN (ผู้ตรวจหน้างาน)";$("#lsub").textContent=o||!pinMode?"ใช้อีเมลเดียวกับ SPH App Center":c?"ตั้งค่าเครื่องนี้ครั้งเดียว ขอรหัสจาก SSHE":"ใช้เบอร์โทรกับ PIN ที่ SSHE ออกให้"}
+let lbusy=false,otpEm="";
+async function step(t,fn){
+  if(lbusy) return; lbusy=true;["bS","bV","bRe","bC","bT","bP","bCs","bM2"].forEach(i=>$("#"+i).disabled=true);$("#bT").hidden=true;lst(t);
+  try{await fn()}catch(e){lst(e.name==="AbortError"?"หมดเวลารอ กรุณาลองใหม่":e.name==="TypeError"?"ติดต่อระบบ login ไม่ได้ ตรวจอินเทอร์เน็ตแล้วลองใหม่":e.message,true);$("#bT").hidden=!!otpEm||!!e.end||!!e.flow&&!e.norole}
+  lbusy=false;["bS","bV","bRe","bC","bT","bP","bCs","bM2"].forEach(i=>$("#"+i).disabled=false);
+}
+function enter(u){if(S.demo)return;if(u.email&&!u.pin)ls(K.em,u.email.toLowerCase());otpEm="";S.auth={sid:lg(K.sid),dev:device(),user:u,t:Date.now()};lst("");load()}
+function device(){let d=lg(K.dev);if(!d){d=[...crypto.getRandomValues(new Uint8Array(16))].map(x=>x.toString(16).padStart(2,"0")).join("");ls(K.dev,d)}return d}
+const start=()=>step("กำลังตรวจสอบการเข้าสู่ระบบ…",async()=>{
+  $("#lem").value=$("#lem").value||lg(K.em);$("#pph").value=$("#pph").value||lg(K.ph);
+  if(viaPin()||pinMode){pinMode=true;otpMode(false);if(viaPin()&&lg(K.sid))return boot();return lst("")}
+  otpMode(false);
+  $("#fU").hidden=!APK||!!authUrl();$("#fE").hidden=APK&&!authUrl();if(APK&&!authUrl())return lst("ให้ผู้ดูแลวางลิงก์ของระบบ login ครั้งเดียว");
+  if(!authUrl()) throw new Error("ไม่พบลิงก์ login ให้วางไฟล์นี้ในโฟลเดอร์เดียวกับ sph-config.js แล้วเปิดใหม่");
+  if(lg(K.sid)) return boot();
+  lst("กรอกอีเมลเพื่อรับรหัส 6 หลัก");
+});
+const sendOtp=()=>step("กำลังส่งรหัส…",async()=>{
+  const em=($("#fO").hidden?$("#lem").value:otpEm).trim().toLowerCase();
+  if(!/^\S+@\S+\.\S+$/.test(em)) throw Object.assign(new Error("กรอกอีเมลให้ถูกต้อง"),{end:true});
+  await auth("requestOtp",{Email:em});
+  otpEm=em;ls(K.em,em);$("#lto").textContent="ส่งรหัสไปที่ "+em+" แล้ว ใช้ได้ 5 นาที";otpMode(true);$("#otp").focus();lst("");
+});
+const verify=()=>step("กำลังตรวจรหัส…",async()=>{
+  const code=$("#otp").value.trim(); if(!/^\d{6}$/.test(code)) throw new Error("กรอกรหัส 6 หลัก");
+  const d=await auth("verifyOtp",{Email:otpEm,Code:code,DeviceName:navigator.userAgent.slice(0,180)});
+  ls(K.pin,null);ls(K.sid,d.sessionId);otpEm="";otpMode(false);enter(await openSession());
+});
+$("#fU").onsubmit=e=>{e.preventDefault();const u=$("#lu").value.trim();let h="";try{const q=new URL(u);if(q.protocol==="https:"&&q.searchParams.get("sig"))h=q.hostname}catch(x){}if(!/\.(powerplatform\.com|logic\.azure\.com)$/.test(h))return lst("ลิงก์ไม่ครบ คัดลอก HTTP URL จาก trigger ของ SPH_AUTH_API ใหม่",true);ls(K.url,u);start()};
+const pinIn=()=>step("กำลังเข้าสู่ระบบ…",async()=>{
+  const ph=$("#pph").value.replace(/\D/g,""),pn=$("#ppn").value; if(!/^0\d{9}$/.test(ph))throw Object.assign(new Error("กรอกเบอร์โทร 10 หลัก"),{end:true}); if(!/^\d{6}$/.test(pn))throw Object.assign(new Error("กรอก PIN 6 หลัก"),{end:true});
+  let d;try{d=await ask(lg(K.api),"pinLogin",{Phone:ph,Hash:await pinHash(ph,pn)},"",device())}finally{$("#ppn").value=""}
+  ls(K.ph,ph);ls(K.sid,d.sessionId);ls(K.pin,d.sessionId);enter(await openSession());
+});
+$("#fP").onsubmit=e=>{e.preventDefault();pinIn()};
+$("#fC").onsubmit=e=>{e.preventDefault();const o=readCode($("#pcd").value);if(!o)return lst("รหัสไม่ครบ คัดลอกใหม่ทั้งข้อความ",true);ls(K.api,o.a);if(!authUrl()&&flowOk(o.l))ls(K.url,o.l);$("#pcd").value="";otpMode(false);lst("ตั้งค่าแล้ว เข้าด้วยเบอร์โทรกับ PIN ได้เลย")};
+$("#bCp").hidden=!window.AndroidApp?.clip;$("#bCp").onclick=()=>{$("#pcd").value=window.AndroidApp.clip()||""};
+$("#bM2").onclick=()=>{pinMode=!pinMode;if(!pinMode)ls(K.pin,null);otpMode(false);lst("");start()};
+$("#ppn").oninput=e=>e.target.value=e.target.value.replace(/\D/g,"");
+$("#fE").onsubmit=e=>{e.preventDefault();sendOtp()};$("#fO").onsubmit=e=>{e.preventDefault();verify()};
+$("#bRe").onclick=sendOtp;$("#bC").onclick=()=>{otpEm="";otpMode(false);lst("")};$("#bT").onclick=start;
+$("#bD").onclick=()=>{S.demo=true;S.tab="dash";load()};
+addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#side").classList.contains("open"))menu(false)});
+addEventListener("storage",()=>{if(S.auth&&!same())lock("ออกจากระบบแล้ว")});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&S.auth)ensure().catch(()=>{})});
+
+const K_FAST="SPH2_VEHICLE_API"; // ลิงก์ที่ได้จาก App Center ครั้งก่อน ใช้อ่านล่วงหน้าเท่านั้น
+async function lastSave(d){const a=S.auth;if(!a||S.demo)return;try{await cq("last","readwrite",o=>o.put({v:CV,at:Date.now(),k:sidKey(),u:a.user,d},"last"));agSaved();if(S.auth!==a)cClear()}catch(e){}}
+async function lastRead(){const c=await cGet("last","last");if(!c)return null;if(c.v!==CV||c.k!==sidKey()||Date.now()-c.at>CDAYS*864e5){cClear();return null}return c}
+/* เปิดแอป: แสดงข้อมูลครั้งก่อนทันที ระหว่างนั้นตรวจ login และอ่านใหม่พร้อมกัน */
+async function boot(){
+  const sid=lg(K.sid),u=viaPin()?lg(K.api):lg(K_FAST);pre=null;
+  const c=S.auth?null:await lastRead();agAt=0;
+  if(flowOk(u)&&c&&agOk(c.at,+cfg.again)){agAt=c.at;pre={u,p:Promise.resolve(c.d),sid}} // ข้อมูลที่ยังใช้ซ้ำได้
+  else if(flowOk(u)){agRead();const p=ask(u,"list",{},sid,device());p.catch(()=>{});pre={u,p,sid}}
+  const O=openSession();O.catch(()=>{});
+  if(c&&lg(K.sid)===sid&&!S.auth&&!S.demo)try{S.api=S.api||u;S.auth={sid,dev:device(),user:c.u,t:Date.now()};useData(c.d);S.stale=c.at;render();await Promise.resolve()}catch(e){S.auth=null;S.stale=0;cClear()}
+  let n;try{n=await O}catch(e){if(e.end)ls(K.sid,null);if(e.end||e.norole)cClear();if(S.auth)lock(e.message,true);throw e}
+  if(!viaPin()&&flowOk(S.api))ls(K_FAST,S.api);
+  if(S.auth&&S.auth.sid===sid){const o=S.auth.user,same=JSON.stringify(o)===JSON.stringify(n);S.auth.user=n;if(!same){if(S.tab==="new"&&!canInspect()||/^(set|pins)$/.test(S.tab)&&!isAdmin()){S.tab="dash";S.f=null}if(!typing())render()}lst("");load(true)}
+  else enter(n);
+}
+const hm=t=>{const d=new Date(t),x=d.toLocaleTimeString("th-TH",{timeZone:"Asia/Bangkok",hour:"2-digit",minute:"2-digit"});return(+bkkDay(d)===+bkkDay(new Date())?"":fd(d)+" ")+x+" น."};
+const ageTxt=()=>DEMO()?"ข้อมูลตัวอย่าง":S.stale?`ข้อมูลเมื่อ ${hm(S.stale)}${S.err?"":" กำลังอ่านใหม่"}`:S.busy?"กำลังโหลด…":S.at?"ข้อมูลเมื่อ "+hm(S.at)+(Date.now()-S.at>18e5?" เก่ากว่า 30 นาที กดรีเฟรชก่อนแก้ไข":""):"";
+const drawAge=()=>{const e=$("#sync");e.textContent=ageTxt();e.className=S.stale||S.busy?"run":S.at&&Date.now()-S.at>18e5?"oldd":""};
+const newsBar=()=>{const t=String(cfg.news||"").trim();return t&&(!cfg.newsEnd||today()<=cfg.newsEnd)?`<div class="news" role="note"><b>ประกาศ</b>${esc(t)}</div>`:""};
+/* ---------- อ่านข้อมูล: จับคู่คอลัมน์ด้วยชื่อที่แสดง จึงไม่ต้องรู้ internal name ภาษาไทย ---------- */
+const norm = s => String(s||"").replace(/\s+/g," ").trim();
+/* ชื่อคอลัมน์และข้อตรวจคิดครั้งเดียวต่อชุดคอลัมน์ ไม่ใช่ทุกรายการ */
+let FC={};const fcols=()=>{if(FC.s!==S.fields){const m=new Map();for(const f of S.fields){const t=norm(f.Title);if(!m.has(t))m.set(t,f)}
+  FC={s:S.fields,m,num:S.fields.filter(f=>/^\d+(\.\d+)+/.test(norm(f.Title))).map(f=>[norm(f.Title),f]).sort((a,b)=>a[0].localeCompare(b[0],"en",{numeric:true})),
+    ex:S.fields.filter(f=>/^(Choice|Text|Number|Note|MultiChoice)$/.test(f.TypeAsString||"")&&/^(field_|_x0e)/i.test(f.InternalName||"")&&!/^\d+(\.\d+)+/.test(norm(f.Title))&&!KNOWN.has(norm(f.Title))).map(f=>[norm(f.Title),f])}}return FC};
+const field = t => fcols().m.get(t);
+function raw(it,f){
+  if(!f) return undefined;
+  for(const k of [f.EntityPropertyName,f.InternalName,"OData_"+f.InternalName]) if(k && it[k]!==undefined) return it[k];
+}
+function text(v){
+  if(v==null) return "";
+  if(Array.isArray(v)) return v.map(text).join(", ");
+  if(typeof v==="object") return String(v.Value??v.DisplayName??v.Title??v.Email??"");
+  return String(v);
+}
+const val = (it,t) => text(raw(it,field(t))).trim();
+const KNOWN = new Set(["ทะเบียนรถ (หัว)","หมวดทะเบียนจังหวัดรถ (หัว)","ทะเบียนพ่วง (หาง)","หมวดทะเบียนจังหวัดรถพ่วง (หาง)","ชนิดสัญญาจ้าง","ประเภทรถ","บริษัทผู้รับเหมา","ชื่อผู้ขับขี่","Inspector","Verify Date","ผลการตรวจสอบหน้างาน","Status","Approval","ApprovalResult","Approved Date","ApprovalComment","ApprovalLink","Expire","รายละเอียดเพิ่มเติม","VehicleNo","หมายเลขรถ","ทะเบียนรถ","Title","Year","หน้าเล่ม","ภาษี","พรบ","ประกันภัย"]);
+/* ชุดคำถามที่ใช้เมื่อช่องอื่นตอบตามเงื่อนไขเท่านั้น (ตรงกับการซ่อนคำถามในฟอร์ม) */
+const SECTIONS = [{prefix:"40.2.",by:"ส่วนรถพ่วง",is:/^มีตรวจสอบ/,key:"40.2",info:["แบบรถ","จำนวนเพลา"],none:"ไม่มีส่วนรถพ่วง จึงไม่ต้องตรวจข้อ 40.2"}];
+const GROUPS = {"40.1":"ตัวรถ","40.2":"ส่วนรถพ่วง"};
+const DOCS = ["หน้าเล่ม","ภาษี","พรบ","ประกันภัย"];
+/* แปลคำตอบ: ok ผ่าน, fair พอใช้, bad ไม่ผ่าน, na ไม่ต้องตัดสิน, unk ให้คนอ่านเอง
+   "มี/ไม่มี" ขึ้นกับคำถาม: ไม่มีรอยรั่ว = ดี แต่ไม่มีอุปกรณ์ = ไม่ดี จึงไม่เดาถ้าไม่แน่ใจ */
+const DEFECT=/รั่ว|ซึม|แตก|ร้าว|ผิดปกติ|ชำรุด|เสียงดัง|หลวม|สนิม/;
+/* กฎเฉพาะข้อ (มาก่อนกฎทั่วไป): [ข้อ, คำตอบที่ผ่าน, คำตอบที่ไม่ผ่าน] */
+const RULES=[
+  [/^60\.4\(ข\)/,/^มากกว่า/,/^(น้อยกว่า|ต่ำกว่า|ไม่เกิน|ไม่ถึง)/], // ความลึกดอกยาง: มากกว่า 3 ม.ม. = ดี
+  [/^60\.5\(ข\)/,/^ไม่มี/,/^(มี|พบ)/],                          // กรองดักน้ำ: ไม่มีน้ำ = ดี
+  [/^60\.7\(/,/^ไม่(มี|พบ)/,/^(มี|พบ|ดัง|เสียงดัง)/],               // เสียงดังผิดปกติ: ไม่มี = ดี
+  [/^60\.(8\(|9\(ง\))/,/^(มี$|มีครบ|ครบ|ผ่าน|ดี|ปกติ|ปรกติ|ใช้ได้)/,/ไม่|ชำรุด|หมดอายุ|เสีย/] // อุปกรณ์ความปลอดภัย: ไม่มี = ไม่ผ่าน
+];
+function grade(v,q=""){
+  const s=v.trim().toLowerCase();
+  if(!s) return "unk";
+  if(/^-$|\bn\/a\b|^na$|ไม่เกี่ยวข้อง|ไม่ต้องตรวจ|^[\d.,\s]+$/.test(s)) return "na";
+  for(const [t,ok,bad] of RULES) if(t.test(q)) return ok.test(s)?"ok":bad.test(s)?"bad":"unk";
+  if(/^ไม่(มีรอย|มีการ|พบ)?(รั่ว|ซึม|แตก|ร้าว|ชำรุด|หลวม|ผิดปกติ|หมดอายุ)/.test(s)) return "ok";
+  if(/^ไม่มี/.test(s)) return DEFECT.test(q)?"ok":DOCS.includes(q)?"bad":"unk";
+  if(/^มี$/.test(s)&&DEFECT.test(q)) return "unk";
+  if(/ไม่|หมดอายุ|ชำรุด|เสีย|แก้ไข|แตก|ร้าว|รั่ว|ผิดปกติ|fail|not |^no\b|^ng\b|expired|reject|invalid/.test(s)) return "bad";
+  if(/^พอใช้/.test(s)) return "fair";
+  if(/^(ผ่าน|ปกติ|ปรกติ|มี|ใช่|ดี|สภาพดี|พอดี|แน่น|ใช้ได้|ใช้งานได้|เรียบร้อย|ถูกต้อง|ครบ|pass|ok|yes|good|valid|accept)/.test(s)) return "ok";
+  return "unk";
+}
+function status(v){
+  const s=v.toLowerCase();
+  if(!s||/pending|wait|รอ|submit|new/.test(s)) return "wait";
+  if(/ไม่|reject|cancel|ยกเลิก/.test(s)) return "bad";
+  if(/approve|อนุมัติ|pass|ผ่าน/.test(s)) return "ok";
+  return "unk";
+}
+/* Status = ผลตรวจหน้างาน, ApprovalResult = ผลอนุมัติ
+   รายการเก่าที่ยังไม่มี ApprovalResult: ถือว่าอนุมัติแล้วเมื่อมีทั้ง Approval และ Approved Date และผลตรวจไม่ใช่ไม่ผ่าน */
+function approval(res,appr,adate,failed){
+  if(res) return status(res);
+  return appr&&adate&&!failed?"ok":"wait";
+}
+function until(m){
+  if(m.sg!=="ok"||!m.adate) return null;
+  const d=bkkDay(m.adate);d.setMonth(d.getMonth()+Number(cfg.validMonths));return d;
+}
+function life(m){ // "" | near | over
+  const u=until(m); if(!u) return "";
+  const left=(u-Date.now())/864e5; return left<0?"over":left<=Number(cfg.warnDays)?"near":"";
+}
+const PROV={"กทม":"กรุงเทพมหานคร","กรุงเทพ":"กรุงเทพมหานคร","กรุงเทพฯ":"กรุงเทพมหานคร","ปทุมทานี":"ปทุมธานี","อุดร":"อุดรธานี"};
+const VKC=new WeakMap(),vkey=m=>{let k=VKC.get(m);if(k===undefined)VKC.set(m,k=vkey0(m));return k};
+const vkey0=m=>m.plate?key(m.plate+(PROV[key(m.prov)]||m.prov)):"#"+m.id; // ไม่มีทะเบียน = ไม่จับคู่กับรถคันอื่น
+function latest(){const s=new Set();return S.items.filter(m=>!s.has(vkey(m))&&s.add(vkey(m)))}
+let CUR=null;const current=m=>{if(!CUR||CUR.i!==S.items){CUR={i:S.items,m:new Map()};for(const x of S.items)if(x.sg==="ok"&&!CUR.m.has(vkey(x)))CUR.m.set(vkey(x),x)}return CUR.m.get(vkey(m))}; // ผลอนุมัติล่าสุดของรถคันนี้
+const STN={wait:"รออนุมัติ",ok:"อนุมัติแล้ว",bad:"ไม่อนุมัติ"};
+/* ทะเบียนกรอกได้หลายแบบ: 701234, 70-1234, 70 1234 ถือเป็นคันเดียวกัน และแสดงแบบเดียวกัน */
+const SEP=/[\s\-.\u2010-\u2015\u2212\u200b-\u200d\ufeff]/g;
+const fmtPlate=p=>{const t=String(p||"").replace(SEP,"");return /^\d{6}$/.test(t)?t.slice(0,2)+"-"+t.slice(2):t};
+/* ชื่อบริษัทเดียวกันที่พิมพ์ต่างกัน แก้ได้ในหน้าตั้งค่า */
+let COS=null;const COMPANY=()=>{if(COS?.s!==cfg.companies){const m={};for(const l of String(cfg.companies||"").split("\n")){const i=l.indexOf(":"),n=(i<0?l:l.slice(0,i)).trim();if(!n)continue;m[key(n)]=n;if(i>=0)for(const x of l.slice(i+1).split(","))if(x.trim())m[key(x)]=n}COS={s:cfg.companies,m}}return COS.m};
+const coName=c=>COMPANY()[key(c)]||c.replace(/\s+/g," ").trim();
+const key=p=>String(p).replace(SEP,"").toLowerCase();
+function dt(v){if(!v)return null;const d=new Date(/^\d{4}-\d\d-\d\d$/.test(v)?v+"T00:00:00+07:00":v);return isNaN(d)?null:d}
+const iso7=d=>new Date(+d+252e5).toISOString().slice(0,10); // วันที่ตามเวลาไทย ปปปป-ดด-วว
+const bkkDay=d=>dt(iso7(d)); // ต้นวันตามเวลาไทย
+const FDF=[{},{hour:"2-digit",minute:"2-digit"}].map(x=>new Intl.DateTimeFormat("th-TH",{timeZone:"Asia/Bangkok",day:"numeric",month:"short",year:"2-digit",...x}));
+const fd=(d,t)=>d?FDF[t?1:0].format(d):"–";
+function img(v){
+  if(!v) return "";
+  try{
+    const o=typeof v==="string"?(v.trim()[0]==="{"?JSON.parse(v):{url:v}):v, id=S._id;
+    let u=o.url||(o.serverRelativeUrl?(o.serverUrl||"https://pttep.sharepoint.com")+o.serverRelativeUrl:o.fileName?LIST_WEB+"/Attachments/"+id+"/"+encodeURIComponent(o.fileName):"");
+    return /^https:\/\//.test(u)?u:"";
+  }catch(e){return ""}
+}
+function model(it){
+  const id=it.ID??it.Id; S._id=id;
+  /* ฟอร์มซ่อนคำถามตามประเภทรถ: "40 Trailer" ใช้คำถามที่ขึ้นต้น 40. เท่านั้น */
+  const type=val(it,"ประเภทรถ"), num=(type.match(/^\d+/)||[""])[0];
+  const every=fcols().num.map(([t,f])=>{const v=text(raw(it,f));return{t,v,g:grade(v,t),req:f.Required===true}});
+  const matched=!!num&&every.some(c=>c.t.startsWith(num+"."));
+  const off=SECTIONS.filter(x=>x.prefix.startsWith(num+".")&&field(x.by)&&!x.is.test(val(it,x.by)));
+  const checks=every.filter(c=>c.v||(matched&&c.t.startsWith(num+".")&&!off.some(x=>c.t.startsWith(x.prefix))));
+  const docs=DOCS.filter(field).map(t=>{const v=val(it,t);return{t,v,g:grade(v,t)}});
+  /* คำถามที่ชื่อไม่ได้ขึ้นต้นด้วยเลข เช่น จำนวนเพลา */
+  const extra=fcols().ex.map(([t,f])=>{const v=text(raw(it,f)).trim();const g=grade(v,t);return{t,v,g:SECTIONS.some(x=>x.by===t)&&!/^มี/.test(v)?"na":g==="unk"&&!/^ไม่/.test(v)?"na":g}}).filter(c=>c.v); // เช่น 3 เพลา = ข้อมูลเฉยๆ
+  const site=val(it,"ผลการตรวจสอบหน้างาน"), res=val(it,"ApprovalResult"), st=val(it,"Status"), all=[...docs,...checks,...extra];
+  const m={id,no:val(it,field("VehicleNo")?"VehicleNo":"หมายเลขรถ").replace(/^string;#/,"").replace(SEP,""),plate:val(it,"ทะเบียนรถ (หัว)"),prov:val(it,"หมวดทะเบียนจังหวัดรถ (หัว)"),tail:val(it,"ทะเบียนพ่วง (หาง)"),tprov:val(it,"หมวดทะเบียนจังหวัดรถพ่วง (หาง)"),
+    contract:val(it,"ชนิดสัญญาจ้าง"),type,matched,co:coName(val(it,"บริษัทผู้รับเหมา")),coRaw:val(it,"บริษัทผู้รับเหมา"),driver:val(it,"ชื่อผู้ขับขี่"),insp:val(it,"Inspector"),
+    more:val(it,"รายละเอียดเพิ่มเติม"),date:dt(val(it,"Verify Date")),created:dt(it.Created),site,siteG:grade(site),
+    st,stG:grade(st),res,appr:val(it,"Approval"),adate:dt(val(it,"Approved Date")),note:val(it,"ApprovalComment"),
+    checks,docs,extra,att:it["{HasAttachments}"]===true,web:/^https:\/\/pttep\.sharepoint\.com\//.test(it["{Link}"]||"")?it["{Link}"]:"",
+    photos:["รูปหน้ารถ","รูปภาพ1","รูปภาพ 2"].map(t=>({t,u:img(raw(it,field(t)))})).filter(p=>p.u)};
+  m.bad=all.filter(c=>c.g==="bad"); m.unk=all.filter(c=>c.g==="unk"&&c.v);
+  m.miss=checks.filter(c=>!c.v&&c.req);
+  if(matched) off.forEach(x=>{if(!val(it,x.by))m.miss.push({t:x.by,v:"",g:"unk",req:true})}); // ไม่ได้บอกว่ามีส่วนพ่วงหรือไม่
+  /* ข้อมูลของส่วนพ่วง (แบบรถ จำนวนเพลา) แสดงรวมกับข้อ 40.2 */
+  m.sec={}; m.shown=new Set();
+  if(matched) for(const x of SECTIONS){
+    if(!field(x.by)||!x.prefix.startsWith(num+".")) continue;
+    if(off.includes(x)){if(val(it,x.by))m.shown.add(x.by);continue}
+    m.sec[x.key]=x.info.filter(field).map(t=>({t,v:val(it,t),g:val(it,t)?"na":"unk",req:field(t).Required===true}));
+    m.miss.push(...m.sec[x.key].filter(c=>!c.v&&c.req));
+    [x.by,...x.info].forEach(t=>m.shown.add(t));
+  }
+  m.offNote=off.filter(x=>val(it,x.by)).map(x=>x.none).join(" "); m.none=![...checks,...extra].some(c=>c.v);
+  m.concern=m.bad.length>0||m.siteG==="bad"||m.stG==="bad";
+  m.sg=approval(res,m.appr,m.adate,m.siteG==="bad"||m.stG==="bad");
+  if(m.sg!=="ok") m.no=""; // หมายเลขรถออกให้เฉพาะคันที่อนุมัติแล้ว
+  return m;
+}
+const stName=m=>STN[m.sg]||m.res;
+async function post(url,body){
+  const c=new AbortController(),t=setTimeout(()=>c.abort(),110000);
+  try{
+    const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),signal:c.signal});
+    let j=null;try{j=await r.json()}catch(e){}
+    if(!r.ok&&!(j&&j.reason)) throw new Error("flow ตอบกลับ HTTP "+r.status);
+    return j||{};
+  }finally{clearTimeout(t)}
+}
+const arr=x=>Array.isArray(x)?x:(x&&(x.value||(x.d&&x.d.results)))||[];
+const useData=d=>{S.fields=d.fields;S.choices=Object.fromEntries(arr(d.choices).map(c=>[norm(c.Title),arr(c.Choices).map(String)]));S.items=d.items.map(model).sort((x,y)=>y.id-x.id);S.mod=Math.max(0,...d.items.map(x=>Date.parse(x.Modified)||0))};
+async function load(quiet){ // quiet = อัปเดตเบื้องหลัง ไม่ขึ้นข้อความโหลด และไม่แสดง error
+  if(!quiet) S.err="";
+  if(DEMO()){const d=demo();S.fields=d.fields;S.choices=d.choices;S.items=d.items.map(model);S.at=new Date();return render()}
+  if(!S.auth||S.busy) return;
+  const a=S.auth; S.busy=true; if(!quiet) render();else drawAge();
+  try{
+    await ensure();
+    const q=pre&&pre.sid===a.sid&&pre.u===apiUrl()?pre.p:null,old=agTake(q);pre=null;
+    const j=q&&await q.catch(()=>null)||await api("list");
+    if(S.auth!==a) return;
+    if(!arr(j.fields).length) throw new Error("flow ไม่ได้ส่งชื่อคอลัมน์กลับมา ให้ผู้ดูแลดูขั้นตอน Get_fields ใน VEHICLEV2_API");
+    const F=arr(j.fields),miss=["ทะเบียนรถ (หัว)","ApprovalResult","Approved Date"].filter(t=>!F.some(f=>norm(f.Title)===t));
+    if(miss.length) throw new Error("ไม่พบคอลัมน์ "+miss.join(", ")+" ใน list (ดูขั้นตอนที่ 1 ในหน้าตั้งค่า)");
+    const had=new Set(S.items.map(m=>String(m.id))),raws=arr(j.items);
+    S.pend=()=>{ // ใส่ข้อมูลใหม่เมื่อผู้ใช้ไม่ได้พิมพ์หรือบันทึกอยู่
+      useData({fields:F,choices:j.choices,items:raws});S.at=old?new Date(old):new Date();S.stale=0;S.err="";
+      avPrune();
+      if(S.id!=null&&!S.items.some(m=>m.id==S.id)) S.id=null;
+      const fresh=quiet?S.items.filter(m=>!had.has(String(m.id))):[];
+      if(fresh.length) toast(fresh.length===1?`มีรถส่งผลตรวจใหม่: ${fmtPlate(fresh[0].plate)} ${fresh[0].prov}`:`มีรถส่งผลตรวจใหม่ ${fresh.length} คัน`);
+    };
+    if(!old)lastSave({fields:F,choices:arr(j.choices),items:raws});
+  }catch(e){if(S.auth!==a)return;if(!quiet||S.stale)S.err="โหลดข้อมูลไม่ได้: "+(e.name==="AbortError"?"หมดเวลารอ":e.message)}
+  finally{if(S.auth===a||!S.auth)S.busy=false}
+  if(quiet){if(S.err&&S.stale&&!typing())return render();flush();return drawAge()}
+  if(S.pend){S.pend();S.pend=null}
+  S.last=Date.now();if(S.err&&S.tab==="new")return drawAge();render();
+}
+/* ---------- อัปเดตเอง: ถามเวลาที่ list เปลี่ยนล่าสุดทุก 2 นาที เฉพาะตอนเปิดหน้าจออยู่ โหลดเต็มเมื่อมีการเปลี่ยน ---------- */
+const typing=()=>{const e=document.activeElement;return !!S.dec||(!!S.draft&&S.id!=null)||S.tab==="set"||S.tab==="new"||S.tab==="pins"||$("#zoom").open||(e&&/^(INPUT|TEXTAREA|SELECT)$/.test(e.tagName)&&$("#app").contains(e))};
+function flush(){
+  if(!S.pend||!S.auth||typing()) return;
+  const y=scrollY,op=[...document.querySelectorAll("#app details")].map(d=>d.open);
+  S.pend();S.pend=null;render();
+  document.querySelectorAll("#app details").forEach((d,i)=>{if(op[i])d.open=true});scrollTo(0,y);
+}
+async function tick(){
+  if(!S.auth||document.hidden||S.busy||S.err||!S.at&&!S.stale) return;
+  if(S.pend) return flush();
+  drawAge();
+}
+setInterval(tick,10000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)tick()});
+let toastT;function toast(t){const e=$("#toast");e.textContent=t;e.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>e.hidden=true,8000)}
+
+/* ---------- หน้าจอ ---------- */
+const tag=(g,t)=>`<span class="tag ${g}">${esc(t)}</span>`;
+function row(m){
+  const issue=m.concern?tag("bad",m.bad.length?`ไม่ผ่าน ${m.bad.length} ข้อ`:"ผลตรวจไม่ผ่าน"):m.none?tag("wait","ไม่มีผลตรวจ"):m.miss.length?tag("wait",`ขาด ${m.miss.length} ข้อ`):"";
+  const lf=life(m),u=lf&&current(m)===m?tag(lf==="over"?"bad":"wait",(lf==="over"?"หมดอายุ ":"ใกล้หมดอายุ ")+fd(until(m))):"";
+  const sub=[m.type,m.co].filter(Boolean).join(" · ");
+  return `<button class="row${wide()&&S.id==m.id?" on":""}" data-a="open" data-id="${m.id}">${av(m)}<span class="rc"><span class="plate">${esc(fmtPlate(m.plate)||"ไม่ระบุทะเบียน")} <i>${esc(m.prov)}</i></span>
+  <span class="mut">${m.no?`<span class="no">${esc(m.no)}</span><br>`:""}${sub?esc(sub)+"<br>":""}ตรวจ ${fd(m.date)} โดย ${esc(m.insp||"–")}</span><span class="tg">${S.tab==="pending"?"":tag(m.sg,stName(m))}${issue}${u}</span></span></button>`;
+}
+/* ---------- ภาพรวมรายปี (นับเป็นรายการตรวจ ตามปีของ Verify Date) ---------- */
+const ymd=m=>{const d=m.date||m.created;return d?iso7(d):""};
+const yr=m=>ymd(m).slice(0,4);
+const years=()=>[...new Set(S.items.map(yr).filter(Boolean))].sort().reverse();
+const byLabel=y=>y?`${Number(y)+543} (${y})`:"ทุกปี";
+const yOpts=sel=>`<option value="">ทุกปี</option>`+years().map(y=>`<option value="${y}"${sel===y?" selected":""}>${byLabel(y)}</option>`).join("");
+const SG=["ok","wait","bad"], sgOf=m=>SG.includes(m.sg)?m.sg:"wait";
+const cnt=a=>{const c={ok:0,wait:0,bad:0};a.forEach(m=>c[sgOf(m)]++);return c};
+const MTH=["ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."];
+const tipOf=(t,c)=>`${t}\nอนุมัติแล้ว ${c.ok}\nรออนุมัติ ${c.wait}\nไม่อนุมัติ ${c.bad}`;
+function vDash(){
+  if(!S.items.length) return `<div class="empty">ยังไม่มีข้อมูล</div>`;
+  const ys=years(); if(S.dy===null||(S.dy&&!ys.includes(S.dy))) S.dy=ys[0]||"";
+  const inY=S.items.filter(m=>!S.dy||yr(m)===S.dy), a=byType(inY), c=cnt(a), n=a.length, pc=x=>n?Math.round(x/n*100)+"%":"–";
+  const cars=new Set(a.map(vkey)).size;
+  const card=(k,t,v,sub)=>`<button class="${k}_" data-a="dgo" data-k="${k}"><b>${v}</b>${t}<small>${sub}</small></button>`;
+  const lg=`<div class="lgd">${SG.map(k=>`<span><i class="i-${k}"></i>${STN[k]}</span>`).join("")}</div>`;
+  const mm=MTH.map((_,i)=>cnt(a.filter(m=>Number(ymd(m).slice(5,7))===i+1))), tot=x=>x.ok+x.wait+x.bad, mx=Math.max(1,...mm.map(tot));
+  const step=[1,2,5,10,20,50,100,200,500,1000].find(x=>mx/x<=4)||2000, top=Math.ceil(mx/step)*step, tk=[];for(let i=0;i<=top;i+=step)tk.push(i);
+  const month=`<div class="mc"><div class="y">${tk.map(v=>`<span style="bottom:${v/top*88}%">${v}</span>`).join("")}</div><div class="pl">${tk.slice(1).map(v=>`<div class="gl" style="bottom:${v/top*88}%"></div>`).join("")}
+    ${mm.map((x,i)=>{const t=tot(x);return `<div class="c" ${t?`tabindex="0" data-tip="${esc(tipOf(MTH[i],x))}" role="img" aria-label="${esc(tipOf(MTH[i],x))}"`:""}>${t?`<span class="n">${t}</span><div class="st" style="height:${t/top*88}%">${["bad","wait","ok"].filter(k=>x[k]).map(k=>`<i class="i-${k}" style="flex:${x[k]}"></i>`).join("")}</div>`:""}</div>`}).join("")}</div></div>
+    <div class="mx">${MTH.map(t=>`<span>${t}</span>`).join("")}</div>
+    <details class="dt"><summary>ดูเป็นตาราง</summary><table><tr><th>เดือน</th><th>อนุมัติ</th><th>รอ</th><th>ไม่อนุมัติ</th><th>รวม</th></tr>${mm.map((x,i)=>tot(x)?`<tr><td>${MTH[i]}</td><td>${x.ok}</td><td>${x.wait}</td><td>${x.bad}</td><td>${tot(x)}</td></tr>`:"").join("")}</table></details>`;
+  const group=(f,max)=>{const g={};a.forEach(m=>{const k=f(m)||"ไม่ระบุ";(g[k]=g[k]||[]).push(m)});let e=Object.entries(g).map(([k,v])=>[k,cnt(v),v.length]).sort((x,y)=>y[2]-x[2]);
+    if(e.length>max){const o=e.slice(max-1);e=[...e.slice(0,max-1),[`อื่นๆ ${o.length} ราย`,o.reduce((s,x)=>({ok:s.ok+x[1].ok,wait:s.wait+x[1].wait,bad:s.bad+x[1].bad}),{ok:0,wait:0,bad:0}),o.reduce((s,x)=>s+x[2],0)]]}return e};
+  const bars=e=>{const M=Math.max(1,...e.map(x=>x[2]));return `<div class="hb">${e.map(([k,x,t])=>`<div class="r" tabindex="0" data-tip="${esc(tipOf(k,x))}" aria-label="${esc(tipOf(k,x))}" role="img"><div class="h"><span>${esc(k)}</span><b>${t}</b></div><div class="t" style="width:${t/M*100}%">${SG.filter(q=>x[q]).map(q=>`<i class="i-${q}" style="flex:${x[q]}"></i>`).join("")}</div></div>`).join("")}</div>`};
+  const names={},coKey=m=>{const k=key(m.co);if(k&&!names[k])names[k]=m.co.trim();return names[k]||""};
+  const fb={};a.forEach(m=>m.bad.forEach(b=>fb[b.t]=(fb[b.t]||0)+1));const ft=Object.entries(fb).sort((x,y)=>y[1]-x[1]).slice(0,6),fm=Math.max(1,...ft.map(x=>x[1]));
+  const cur=byType(latest()).map(current).filter(Boolean),L=k=>cur.filter(m=>life(m)===k).length;
+  return `<div class="dfl"><label>ปีที่ตรวจ <select id="dy">${yOpts(S.dy)}</select></label>${vTypes(inY)}</div>
+  <div class="dk">${card("all","ตรวจทั้งหมด",n,`รถ ${cars} คัน`)}${card("ok","อนุมัติแล้ว",c.ok,pc(c.ok))}${card("wait","รออนุมัติ",c.wait,pc(c.wait))}${card("bad","ไม่อนุมัติ",c.bad,pc(c.bad))}</div>
+  ${n?`<div class="dg"><div class="panel w"><h2>รายการตรวจรายเดือน ${S.dy?"ปี "+byLabel(S.dy):"รวมทุกปี"}</h2>${lg}${month}</div>
+  <div class="panel"><h2>ตามประเภทรถ</h2>${lg}${bars(group(m=>m.type,8))}</div>
+  <div class="panel"><h2>ตามบริษัทผู้รับเหมา</h2>${lg}${bars(group(coKey,8))}</div>
+  <div class="panel"><h2>ข้อที่ไม่ผ่านบ่อย</h2>${ft.length?`<div class="hb">${ft.map(([t,v])=>`<div class="r"><div class="h"><span>${esc(t)}</span><b>${v}</b></div><div class="t one" style="width:${v/fm*100}%"><i style="flex:1"></i></div></div>`).join("")}</div>`:'<p class="mut">ไม่มีข้อที่ไม่ผ่าน</p>'}</div>
+  <div class="panel"><h2>อายุการอนุมัติ ณ วันนี้</h2><p class="mut" style="margin-top:-6px">นับเป็นคันจากผลอนุมัติล่าสุด ไม่ขึ้นกับปีที่เลือก</p>
+  ${[["ok","ยังไม่หมดอายุ",L("")],["wait",`ใกล้หมดอายุใน ${cfg.warnDays} วัน`,L("near")],["bad","หมดอายุแล้ว",L("over")]].map(([g,t,v])=>`<div class="chk"><span>${t}</span>${tag(g,v+" คัน")}</div>`).join("")}</div></div>`:`<div class="empty">ไม่มีรายการตรวจในปีและหมวดนี้</div>`}`;
+}
+function tip(e){const t=e&&e.dataset.tip,T=$("#tip");if(!t){T.hidden=true;return}T.textContent=t;T.hidden=false;const b=e.getBoundingClientRect(),w=T.offsetWidth,h=T.offsetHeight;T.style.left=Math.max(8,Math.min(innerWidth-w-8,b.left+b.width/2-w/2))+"px";T.style.top=(b.top-h-6>8?b.top-h-6:Math.min(innerHeight-h-8,b.bottom+6))+"px"}
+for(const ev of ["pointerover","focusin","click"])document.addEventListener(ev,e=>tip(e.target.closest&&e.target.closest("[data-tip]")));
+addEventListener("scroll",()=>tip(null),{passive:true,capture:true});
+
+/* ---------- หมวดรถ ตามคอลัมน์ประเภทรถ ---------- */
+const NOTYPE="ไม่ระบุประเภท", typeOf=m=>m.type||NOTYPE;
+const typesOf=a=>[...new Set(a.map(typeOf))].sort((x,y)=>x===NOTYPE?1:y===NOTYPE?-1:x.localeCompare(y,"th",{numeric:true}));
+const byType=a=>S.type?a.filter(m=>typeOf(m)===S.type):a;
+function vTypes(a){
+  const ts=typesOf(a); if(S.type&&!ts.includes(S.type)) ts.push(S.type);
+  if(ts.length<2&&!S.type) return "";
+  const b=(k,t,n)=>`<button data-a="type" data-k="${esc(k)}" aria-pressed="${S.type===k}">${esc(t)}<span>${n}</span></button>`;
+  return `<div class="types" role="group" aria-label="หมวดรถ">${b("","ทั้งหมด",a.length)}${ts.map(t=>b(t,t,a.filter(m=>typeOf(m)===t).length)).join("")}</div>`;
+}
+function groupRows(a){
+  const ts=typesOf(a); if(S.type||ts.length<2) return a.map(row).join("");
+  return ts.map(t=>{const g=a.filter(m=>typeOf(m)===t),n=g.filter(m=>m.concern).length;
+    return `<h3 class="gh">${esc(t)} <span class="mut">${g.length} คัน</span>${n?tag("bad",`มีข้อไม่ผ่าน ${n} คัน`):""}</h3>${g.map(row).join("")}`}).join("");
+}
+function vPending(){
+  const p=S.items.filter(m=>m.sg==="wait").sort((a,b)=>a.id-b.id);
+  const v=byType(p);
+  return `<h2>รออนุมัติ ${v.length} คัน</h2>`+vTypes(p)+(groupRows(v)||`<div class="empty">ไม่มีรายการรออนุมัติ</div>`);
+}
+function histRows(){
+  const q=key(S.q),r=byType(S.items).filter(m=>(!S.hy||yr(m)===S.hy)&&(!S.st||(S.st==="exp"?life(m)&&current(m)===m:m.sg===S.st))&&(!q||key([m.no,m.plate,m.tail,m.prov,m.co,m.coRaw,m.driver,m.insp].join("|")).includes(q)));
+  return r.slice(0,200).map(row).join("")+(r.length>200?`<p class="mut">แสดง 200 จาก ${r.length} รายการ ใช้ช่องค้นหาเพื่อหารายการเก่ากว่านี้</p>`:"")||`<div class="empty">ไม่พบรายการที่ตรงกับการค้นหา</div>`;
+}
+function vHist(){
+  const cnt={};
+  S.items.forEach(m=>m.bad.forEach(b=>cnt[b.t]=(cnt[b.t]||0)+1));
+  const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,5);
+  const cur=latest().map(current).filter(Boolean),ex=cur.filter(m=>life(m)==="over").length,nr=cur.filter(m=>life(m)==="near").length;
+  return `${ex+nr?`<div class="banner">${[ex?`หมดอายุแล้ว ${ex} คัน`:"",nr?`ใกล้หมดอายุ ${nr} คัน`:""].filter(Boolean).join(" · ")} <button data-a="exp">ดูรายการ</button></div>`:""}
+  ${top.length?`<details><summary>ข้อที่ไม่ผ่านบ่อย</summary>${top.map(([t,n])=>`<div class="chk"><span>${esc(t)}</span><b>${n} ครั้ง</b></div>`).join("")}</details>`:""}
+  ${vTypes(S.items.filter(m=>!S.hy||yr(m)===S.hy))}<div class="filters"><select id="hy" aria-label="ปีที่ตรวจ" style="width:auto">${yOpts(S.hy)}</select><input id="q" aria-label="ค้นหา" placeholder="ทะเบียน หมายเลขรถ บริษัท ผู้ขับขี่" value="${esc(S.q)}"><select id="st" aria-label="สถานะ" style="width:auto"><option value="">ทุกสถานะ</option>${Object.entries(STN).map(([k,v])=>`<option value="${k}"${S.st===k?" selected":""}>${v}</option>`).join("")}<option value="exp"${S.st==="exp"?" selected":""}>ใกล้/หมดอายุ</option></select></div><div id="rows">${histRows()}</div>`;
+}
+function verdict(m){ // m = ผลตรวจล่าสุดของรถ
+  if(m.sg==="bad") return ["bad","ห้ามใช้งาน","ผลตรวจล่าสุดไม่ได้รับอนุมัติ"];
+  if(m.sg!=="ok"&&m.concern) return ["bad","ห้ามใช้งาน","ผลตรวจล่าสุดมีข้อที่ไม่ผ่าน และยังไม่ได้พิจารณา"];
+  const c=m.sg==="ok"?m:current(m), extra=c&&c!==m?" · มีผลตรวจใหม่รออนุมัติ":"";
+  if(!c) return ["wait","ยังใช้งานไม่ได้","ผลตรวจยังไม่ได้รับอนุมัติ"];
+  const u=until(c);
+  if(!u) return ["wait","ไม่ทราบวันหมดอายุ","รายการที่อนุมัติไม่มี Approved Date"+extra];
+  if(life(c)==="over") return ["bad","ผลตรวจหมดอายุ","หมดอายุเมื่อ "+fd(u)+extra];
+  return [life(c)==="near"?"wait":"ok",life(c)==="near"?"ใช้งานได้ ใกล้หมดอายุ":"ใช้งานได้","ใช้ได้ถึง "+fd(u)+extra];
+}
+function lookRes(){
+  const q=key(S.look); if(q.length<3) return `<p class="mut">พิมพ์อย่างน้อย 3 ตัว ระบบใช้ผลตรวจล่าสุดของรถแต่ละคัน</p>`;
+  const r=latest().filter(m=>key(m.plate).includes(q)||key(m.no).includes(q));
+  return r.slice(0,20).map(m=>{const [g,h,d]=verdict(m);return `<div class="verdict ${g}">${av(m)}<strong>${esc(fmtPlate(m.plate))} ${esc(m.prov)}<br>${h}</strong>${m.no?`<div>หมายเลขรถ ${esc(m.no)}</div>`:""}${esc(d)}<br><button class="btn" style="margin-top:12px" data-a="open" data-id="${m.id}">ดูผลตรวจ</button></div>`}).join("")||
+  `<div class="verdict bad"><strong>ไม่พบประวัติการตรวจ</strong>ทะเบียนนี้ยังไม่มีผลตรวจในข้อมูลที่โหลดมา</div>`;
+}
+const vLook=()=>`<input id="look" aria-label="ทะเบียนหรือหมายเลขรถ" placeholder="ทะเบียน หรือหมายเลขรถ" value="${esc(S.look)}" style="font-size:20px"><div id="lres">${lookRes()}</div>`;
+/* ---------- รูปถ่าย: flow SPH_Vehicle_Photos ส่งรายชื่อไฟล์ก่อน แล้วส่งทีละรูป ---------- */
+function photoName(n){ // Reserved_ImageAttachment_[6]_[field_5][32]_[...] -> ชื่อคอลัมน์
+  for(const [,x] of n.matchAll(/\[([^\]]+)\]/g)){const f=S.fields.find(f=>f.InternalName===x||f.EntityPropertyName===x||norm(f.Title)===x);if(f)return norm(f.Title)}
+  return /^Reserved_/.test(n)?"รูปถ่าย":n;
+}
+function clearPhotos(){(S.ph?.files||[]).forEach(f=>f.url&&!f.thumb&&URL.revokeObjectURL(f.url));S.ph=null}
+function vPhotos(m){
+  if(!m.att) return "";
+  const link=m.web?`<a class="btn" style="width:100%;margin-top:12px" href="${esc(m.web)}" target="_blank" rel="noopener">ดูรูปใน SharePoint</a>`:"";
+  const p=S.ph&&S.ph.id==m.id?S.ph:null;
+  if(!p) return `<div class="panel"><h2>รูปถ่าย</h2>${link}</div>`;
+  if(p.err) return `<div class="panel"><h2>รูปถ่าย</h2><p class="mut" style="margin:0">${esc(p.err)}</p>${link}</div>`;
+  if(!p.files) return `<div class="panel"><h2>รูปถ่าย</h2><p class="mut" style="margin:0">กำลังโหลดรูป…</p></div>`;
+  return `<div class="panel"><h2>รูปถ่าย</h2>${p.files.length?`<div class="g">${p.files.map((f,i)=>`<figure><button class="im" data-a="zoom" data-i="${i}" aria-label="ขยาย ${esc(f.t)}" ${f.url?"":"disabled"}>${f.url?`<img src="${f.url}" alt="${esc(f.t)}">`:f.err?"เปิดรูปไม่ได้":"กำลังโหลด…"}</button><figcaption>${esc(f.t)}</figcaption></figure>`).join("")}</div>`:'<p class="mut" style="margin:0">ไม่มีไฟล์แนบ</p>'}${p.files.some(f=>f.err)?link:""}</div>`;
+}
+function toBlob(b64){
+  const s=String(b64||"").replace(/\s/g,""),t=s.startsWith("/9j/")?"image/jpeg":s.startsWith("iVBOR")?"image/png":s.startsWith("UklGR")?"image/webp":s.startsWith("R0lG")?"image/gif":"";
+  if(!t) throw new Error("ไม่ใช่รูปที่เบราว์เซอร์เปิดได้");
+  const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);
+  return new Blob([u],{type:t});
+}
+async function askPhoto(id,file,more){
+  const a=S.auth,keep=file&&file!=="front",k=id+"|"+file,c=keep?await cGet("full",k):null; // ไฟล์แนบแต่ละไฟล์ไม่เปลี่ยน จึงโหลดครั้งเดียว
+  if(S.auth!==a) throw new Error("Session ended");
+  if(c&&c.data) return {data:c.data};
+  const j=await api("photos",{id:String(id),file,...more});
+  if(S.auth!==a) throw new Error("Session ended");
+  if(keep&&j.data) cPut("full",k,{data:j.data});
+  return j;
+}
+const toFiles=x=>arr(x).map(f=>({id:String(ci(f,"Id")||""),n:String(ci(f,"DisplayName")||ci(f,"Name")||"")})).filter(f=>f.id).map(f=>({...f,t:photoName(f.n)}));
+const photoList=async id=>toFiles((await askPhoto(id,"")).files);
+
+/* ---------- รูปประจำตัวรถ: ย่อจาก "รูปหน้ารถ" เก็บในเครื่อง โหลดเฉพาะคันที่เลื่อนมาเห็น ครั้งละ 2 คัน ---------- */
+const FRONT="รูปหน้ารถ", TRUCK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h12v11H2zM14 10h4l4 4v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>';
+const AV={url:new Map(),st:new Map(),q:[],n:0};
+const idb=(mode,fn)=>new Promise(ok=>{try{const o=indexedDB.open("sphVehicle",1);o.onupgradeneeded=()=>o.result.createObjectStore("front");o.onerror=()=>ok();o.onsuccess=()=>{try{const t=o.result.transaction("front",mode),q=fn(t.objectStore("front"));t.oncomplete=()=>{o.result.close();ok(q&&q.result)};t.onerror=t.onabort=()=>{o.result.close();ok()}}catch(e){ok()}}}catch(e){ok()}});
+// รายการที่ไม่มีไฟล์แนบ ใช้รูปจากการตรวจครั้งอื่นของรถคันเดียวกัน
+const avId=m=>m.att?m.id:(S.items.find(x=>x.att&&vkey(x)===vkey(m))||{}).id;
+function av(m){const i=avId(m),u=AV.url.get(String(i));return `<span class="av"${i!=null?` data-av="${esc(i)}"`:""}>${u?`<img src="${u}" alt="">`:TRUCK}</span>`}
+function avSet(id,blob){
+  const k=String(id),old=AV.url.get(k),u=URL.createObjectURL(blob);AV.url.set(k,u);AV.st.set(k,1);
+  document.querySelectorAll("[data-av]").forEach(e=>{if(e.dataset.av===k)e.innerHTML=`<img src="${u}" alt="">`});
+  if(old) URL.revokeObjectURL(old);
+}
+async function shrink(blob,max=560){
+  const b=await createImageBitmap(blob),k=Math.min(1,max/Math.max(b.width,b.height)),c=document.createElement("canvas");
+  c.width=Math.max(1,Math.round(b.width*k));c.height=Math.max(1,Math.round(b.height*k));c.getContext("2d").drawImage(b,0,0,c.width,c.height);b.close();
+  return new Promise((ok,no)=>c.toBlob(x=>x?ok(x):no(new Error("ย่อรูปไม่ได้")),"image/jpeg",.8));
+}
+async function avSave(id,blob){const a=S.auth;try{const t=await shrink(blob);if(S.auth!==a||!a)return;avSet(id,t);await idb("readwrite",o=>o.put(t,String(id)))}catch(e){}}
+async function avLoad(k){
+  const a=S.auth,c=await idb("readonly",o=>o.get(k)); if(!a||S.auth!==a) return;
+  if(c instanceof Blob) return avSet(k,c);
+  if(c&&Date.now()-c.none<6048e5) return; // เคยเช็คแล้วว่าไม่มีรูปหน้ารถ ไม่ถามซ้ำ 7 วัน
+  let fs;
+  if(!AV.old) try{ // flow รุ่นใหม่: ขอรูปหน้ารถได้ในครั้งเดียว
+    const j=await askPhoto(k,"front",{col:field(FRONT)?.InternalName||FRONT,title:FRONT});
+    if(j.data) return await avSave(k,toBlob(j.data));
+    if(j.files) fs=toFiles(j.files);
+  }catch(e){if(S.auth!==a)return}
+  if(!fs){AV.old=true;fs=await photoList(k)} // flow รุ่นเดิม: ขอรายชื่อก่อน แล้วค่อยขอรูป
+  const f=fs.find(f=>f.t===FRONT); if(!f) return idb("readwrite",o=>o.put({none:Date.now()},k));
+  await avSave(k,toBlob((await askPhoto(k,f.id)).data));
+}
+function avPump(){while(AV.n<2&&AV.q.length){const k=AV.q.shift();AV.n++;avLoad(k).catch(()=>{}).finally(()=>{AV.n--;avPump()})}}
+const AVO=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){AVO.unobserve(e.target);const k=e.target.dataset.av;if(!AV.st.has(k)){AV.st.set(k,0);AV.q.push(k)}}avPump()});
+function avScan(){AVO.disconnect();if(!S.auth||!apiUrl())return;document.querySelectorAll("[data-av]").forEach(e=>{if(!AV.st.has(e.dataset.av))AVO.observe(e)})}
+function avPrune(){ // ลบรูปของรายการที่ไม่มีใน list แล้ว
+  if(!S.items.length) return; const has=new Set(S.items.map(m=>String(m.id)));
+  idb("readonly",o=>o.getAllKeys()).then(ks=>{const x=(ks||[]).filter(k=>!has.has(k));if(x.length)idb("readwrite",o=>{x.forEach(k=>o.delete(k))})});
+}
+function avClear(wipe){AVO.disconnect();AV.url.forEach(u=>URL.revokeObjectURL(u));AV.url.clear();AV.st.clear();AV.q=[];if(wipe)idb("readwrite",o=>o.clear())}
+
+async function loadPhotos(m){
+  clearPhotos(); if(DEMO()||!m.att) return;
+  const p=S.ph={id:m.id},a=S.auth,on=()=>S.ph===p&&S.auth===a, show=()=>{const e=$("#ph");if(on()&&S.id==m.id&&e)e.innerHTML=vPhotos(m)};
+  show();
+  try{
+    await ensure();
+    const fs=await photoList(m.id); if(!on()) return;
+    p.files=fs;
+    show();
+    for(const f of p.files){
+      const th=f.t===FRONT&&AV.url.get(String(m.id)); // รูปหน้ารถมีรูปย่อแล้ว โหลดตัวเต็มเมื่อกดขยาย
+      if(th){f.url=th;f.thumb=true;show();continue}
+      try{const b=toBlob((await askPhoto(m.id,f.id)).data);if(!on())return;f.url=URL.createObjectURL(b);if(f.t===FRONT)avSave(m.id,b)}catch(e){f.err=true}
+      if(!on()) return; show();
+    }
+  }catch(e){if(on()){p.err="โหลดรูปไม่ได้: "+(e.name==="AbortError"?"หมดเวลารอ":e.message);show()}}
+}
+async function zoom(f,btn){
+  if(!f||!f.url) return;
+  const p=S.ph,open=()=>{const z=$("#zoom"),i=z.querySelector("img");i.className="";i.src=f.url;i.alt=f.t;if(!z.open)z.showModal()};
+  if(f.thumb){
+    btn.disabled=true;btn.textContent="กำลังโหลดรูปเต็ม…";
+    try{const bl=toBlob((await askPhoto(p.id,f.id)).data);if(S.ph!==p)return;f.url=URL.createObjectURL(bl);f.thumb=false;avSave(p.id,bl)}catch(e){if(S.ph!==p)return;f.url=AV.url.get(String(p.id))||f.url}
+    const m=S.items.find(x=>x.id==p.id),e=$("#ph");if(m&&e&&S.id==p.id)e.innerHTML=vPhotos(m);else return;
+  }
+  open();
+}
+$("#zx").onclick=()=>$("#zoom").close();$("#zoom img").onclick=e=>e.target.classList.toggle("big");$("#zoom").onclick=e=>{if(e.target.tagName==="DIV")$("#zoom").close()};
+function vDetail(m){
+  const list=a=>a.length?`<div class="cols">${a.map(c=>`<div class="chk"><span>${esc(c.t)}</span>${tag(c.g,c.v||(c.req?"ยังไม่ตอบ":"ไม่ได้ตอบ"))}</div>`).join("")}</div>`:"";
+  const ex=m.extra.filter(c=>!m.shown.has(c.t));
+  const order={bad:0,unk:1,fair:1.5,ok:3,na:4}, o=c=>!c.v&&!c.req?2:order[c.g], cs=[...m.checks].sort((a,b)=>o(a)-o(b)), gk=c=>c.t.split(".").slice(0,2).join(".");
+  const grouped=()=>{const ks=[...new Set(m.checks.map(gk))];return ks.some(k=>GROUPS[k])?ks.map(k=>{const a=cs.filter(c=>gk(c)===k),n=a.filter(c=>c.g==="bad").length;return `<h3 class="gh">${esc(k)} ${esc(GROUPS[k]||"")} <span class="mut">${a.length} ข้อ</span>${n?" "+tag("bad",`ไม่ผ่าน ${n} ข้อ`):""}</h3>${list(m.sec[k]||[])}${list(a)}`}).join(""):list(cs)};
+  const dd=(t,v)=>v?`<dt>${t}</dt><dd>${esc(v)}</dd>`:"";
+  return `${wide()?"":`<button class="btn" data-a="back" style="margin-bottom:12px">กลับ</button>`}
+  <div class="panel info idc">${av(m)}<div><div style="display:flex;justify-content:space-between;gap:12px"><span class="plate">${esc(fmtPlate(m.plate))} <i>${esc(m.prov)}</i></span>${tag(m.sg,stName(m))}</div>
+  <dl>${dd("หมายเลขรถ",m.sg==="ok"?m.no||"ยังไม่มีเลข":m.sg==="wait"?"ออกให้เมื่ออนุมัติ":"")}${dd("หางพ่วง",m.tail&&fmtPlate(m.tail)+" "+m.tprov)}${dd("ประเภทรถ",m.type)}${dd("สัญญาจ้าง",m.contract)}${dd("บริษัท",m.co)}${dd("ผู้ขับขี่",m.driver)}${dd("ผู้ตรวจ",m.insp)}${dd("วันที่ตรวจ",fd(m.date))}${dd("Status (ผลตรวจ)",m.st)}${dd("ผลหน้างาน",m.site)}${dd("รายละเอียด",m.more)}
+  ${m.sg==="ok"||m.sg==="bad"?dd("ผู้อนุมัติ",m.appr||"–")+dd("วันที่อนุมัติ",m.adate&&+bkkDay(m.adate)!==+m.adate?fd(m.adate,1)+" น.":fd(m.adate))+dd("หมดอายุ",until(m)&&fd(until(m)))+dd("หมายเหตุ",m.note):""}</dl></div></div>
+  <div id="ph">${vPhotos(m)}</div>
+  <div class="panel"><h2>เอกสารรถ</h2>${list(m.docs)}</div>
+  <div class="panel"><h2>รายการตรวจสภาพ</h2>${m.type?`<p class="mut" style="margin:-8px 0 6px">แสดงเฉพาะคำถามของ ${esc(m.type)}</p>`:""}
+  ${!m.matched?`<div class="banner">${m.type?"หาชุดคำถามของรถประเภทนี้ไม่พบ จึงแสดงเฉพาะข้อที่มีคำตอบ":"ไม่ได้ระบุประเภทรถ จึงแสดงเฉพาะข้อที่มีคำตอบ"}</div>`:""}${m.offNote?`<p class="mut" style="margin:0 0 6px">${esc(m.offNote)}</p>`:""}${grouped()||'<p class="mut">ไม่มีคำตอบ</p>'}</div>
+  ${ex.length?`<div class="panel"><h2>ข้อมูลเพิ่มเติม</h2>${list(ex)}</div>`:""}
+  ${m.sg==="wait"?vDecide(m):""}
+  ${DEMO()||PWA&&!m.web?"":`<p><a href="${esc(m.web||LIST_WEB+"/DispForm.aspx?ID="+encodeURIComponent(m.id))}" target="_blank" rel="noopener" style="color:inherit">เปิดรายการนี้ใน SharePoint</a></p>`}`;
+}
+function vDecide(m){
+  const its=(a,max=99)=>`<ul class="its">${a.slice(0,max).map(c=>`<li><span>${esc(c.t)}</span>${tag(c.g,c.v||"ยังไม่ตอบ")}</li>`).join("")}</ul>${a.length>max?`<div style="margin-top:6px">และอีก ${a.length-max} ข้อ</div>`:""}`;
+  const site=[["ผลหน้างาน",m.site,m.siteG],["Status (ผลตรวจ)",m.st,m.stG]].filter(x=>x[2]==="bad").map(([t,v,g])=>({t,v,g})), bad=[...m.bad,...site];
+  const head=`<h2>พิจารณาอนุมัติ</h2>
+  ${bad.length?`<div class="banner err"><b>ไม่ผ่าน ${bad.length} ข้อ</b>${its(bad)}<div style="margin-top:8px">หากจะอนุมัติต้องระบุเหตุผลในหมายเหตุ</div></div>`:""}
+  ${m.none?`<div class="banner err">รายการนี้ไม่มีผลตรวจสภาพเลย ควรให้ตรวจใหม่ก่อนอนุมัติ</div>`:m.miss.length?`<div class="banner err"><b>ข้อบังคับยังไม่ตอบ ${m.miss.length} ข้อ</b> ควรให้กรอกให้ครบก่อนอนุมัติ${its(m.miss,6)}</div>`:""}
+  ${m.unk.length?`<div class="banner"><b>ระบบแปลผลไม่ได้ ${m.unk.length} ข้อ</b> โปรดอ่านเอง${its(m.unk)}</div>`:""}`;
+  if(!canApprove()) return `<div class="panel">${head}<p class="mut" style="margin:0">บัญชีนี้ดูได้อย่างเดียว ผู้ที่มีสิทธิ์ Approver เท่านั้นที่อนุมัติได้</p></div>`;
+  const x=S.dec?"disabled":"";
+  return `<div class="panel">${head}<label for="cm">หมายเหตุ</label><textarea id="cm" rows="2" maxlength="1000" ${x}>${esc(S.draft)}</textarea>
+  <div id="dmsg" role="alert">${S.msg?`<div class="banner err" style="margin:12px 0 0">${esc(S.msg)}</div>`:""}</div>
+  <div class="acts"><button class="btn r" data-a="dec" data-d="Rejected" ${x}>ไม่อนุมัติ</button><button class="btn p" data-a="dec" data-d="Approved" ${x}>${S.dec?"กำลังบันทึก…":"อนุมัติ"}</button></div>
+  <p class="mut" style="margin:12px 0 0">บันทึกในชื่อ ${esc(S.demo?"ผู้อนุมัติ ตัวอย่าง":S.auth.user.name+(S.auth.user.email&&S.auth.user.email!==S.auth.user.name?" ("+S.auth.user.email+")":""))}</p></div>`;
+}
+async function decide(d){
+  const m=S.items.find(x=>x.id==S.id),cm=$("#cm").value.trim(),a=S.auth; S.draft=cm;
+  const fail=t=>{S.msg=t;$("#dmsg").innerHTML=`<div class="banner err" style="margin:12px 0 0">${esc(t)}</div>`};
+  if(d==="Rejected"&&!cm) return fail("ระบุเหตุผลที่ไม่อนุมัติในหมายเหตุ");
+  if(d==="Approved"&&(m.concern||m.none||m.miss.length)&&!cm) return fail("ผลตรวจไม่ผ่านหรือไม่ครบ ระบุเหตุผลที่อนุมัติในหมายเหตุ");
+  if(!confirm(`${d==="Approved"?"อนุมัติ":"ไม่อนุมัติ"}รถ ${fmtPlate(m.plate)} ${m.prov} ?`)) return;
+  S.msg="";
+  if(S.stale&&S.pend){S.pend();S.pend=null;const x=S.items.find(x=>x.id==m.id);if(!x||x.sg!=="wait"){S.draft="";render();return toast("รายการนี้มีคนพิจารณาไปแล้ว")}if(JSON.stringify([x.bad,x.miss,x.plate])!==JSON.stringify([m.bad,m.miss,m.plate])){S.msg="ผลตรวจเพิ่งถูกแก้ อ่านใหม่ก่อนตัดสินใจ";return render()}return decide2(x,d,cm,a)}
+  if(S.stale) return fail(S.err?"ยังอ่านข้อมูลล่าสุดไม่ได้ กดรีเฟรชก่อนอนุมัติ":"กำลังอ่านข้อมูลล่าสุด รอสักครู่แล้วกดอีกครั้ง");
+  return decide2(m,d,cm,a);
+}
+async function decide2(m,d,cm,a){
+  if(!DEMO()){
+    S.dec=d;render();
+    try{
+      await ensure();
+      await api("decide",{id:String(m.id),decision:d,comment:cm});
+    }catch(e){S.dec=null;if(S.auth!==a)return;S.msg=e.code?e.message:"ไม่ทราบผลการบันทึก กดรีเฟรชเพื่อตรวจสถานะก่อนลองใหม่"+(e.flow?" ถ้ายังไม่บันทึก ให้ผู้ดูแลดู Run history ของ VEHICLEV2_API":"");return render()}
+    S.dec=null; if(S.auth!==a) return;
+  }
+  Object.assign(m,{sg:d==="Approved"?"ok":"bad",res:d,appr:S.demo?"ผู้อนุมัติ ตัวอย่าง":a.user.name,adate:new Date(),note:cm});
+  S.draft="";S.id=null;S.tab="pending";render();scrollTo(0,0);
+  if(d==="Approved"&&!DEMO()) load(); // ดึงหมายเลขรถที่ list เพิ่งออกให้
+}
+
+/* ---------- ฟอร์มตรวจรถในแอป: คำถามและตัวเลือกมาจากคอลัมน์ของ list จึงตรงกับฟอร์ม QR เสมอ ---------- */
+const canInspect=()=>S.demo||!!S.auth?.user.inspect, PWA=!!window.SPH_PWA, APK=!!window.AndroidApp||PWA; // APK = แอปในมือถือ ทั้ง Android และไอคอนบน iPhone (PWA)
+const F_PLATE="ทะเบียนรถ (หัว)",F_TYPE="ประเภทรถ",F_SITE="ผลการตรวจสอบหน้างาน",F_ST="Status",F_MORE="รายละเอียดเพิ่มเติม",F_INSP="Inspector",F_DATE="Verify Date";
+const HEAD=[F_PLATE,"หมวดทะเบียนจังหวัดรถ (หัว)",F_TYPE,"ชนิดสัญญาจ้าง","บริษัทผู้รับเหมา","ชื่อผู้ขับขี่","ทะเบียนพ่วง (หาง)","หมวดทะเบียนจังหวัดรถพ่วง (หาง)",F_INSP,F_DATE];
+const PHOTOS=[FRONT,"รูปภาพ1","รูปภาพ 2"],EXTRA_PH=6;
+const today=()=>new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Bangkok"});
+const fill=t=>{const f=field(t);return f&&!f.ReadOnlyField?f:null};
+const fDb=(mode,fn)=>new Promise(ok=>{try{const o=indexedDB.open("sphVehicleForm",1);o.onupgradeneeded=()=>o.result.createObjectStore("d");o.onerror=()=>ok();o.onsuccess=()=>{try{const t=o.result.transaction("d",mode),q=fn(t.objectStore("d"));t.oncomplete=()=>{o.result.close();ok(q&&q.result)};t.onerror=t.onabort=()=>{o.result.close();ok()}}catch(e){ok()}}}catch(e){ok()}});
+const fKey=()=>S.demo?"demo":S.auth?.user.pin?"pin:"+lg(K.ph):S.auth?.user.email||"-";
+let fT;const fKeep=now=>{clearTimeout(fT);const f=S.f,k=fKey();if(!f||S.demo)return;const go=()=>fDb("readwrite",o=>o.put({...f,busy:"",err:""},k));if(now)return go();fT=setTimeout(go,300)};
+function fNew(){const a={};if(field(F_INSP))a[F_INSP]=S.demo?"ผู้ตรวจ ตัวอย่าง":S.auth.user.name;a[F_DATE]=today();return{at:new Date(Date.now()-12e4).toISOString(),key:Date.now().toString(36)+Math.random().toString(36).slice(2,6),a,ph:{},ex:[],open:0,id:null,done:[],busy:"",err:""}}
+async function fOpen(){ // เปิดฟอร์ม: ใช้ร่างที่ค้างในเครื่องนี้ก่อน
+  S.tab="new";S.id=null;menu(false);
+  if(!S.f){const k=fKey(),d=S.demo?null:await fDb("readonly",o=>o.get(k));if(k!==fKey()||S.tab!=="new")return;S.f=d&&d.a?d:fNew();if(S.auth?.user.pin)S.f.a[F_INSP]=S.auth.user.name}
+  render();scrollTo(0,0);
+}
+const phUrl=new Map(),pu=b=>{if(!phUrl.has(b))phUrl.set(b,URL.createObjectURL(b));return phUrl.get(b)};
+function fEnd(){phUrl.forEach(u=>URL.revokeObjectURL(u));phUrl.clear();const k=fKey();clearTimeout(fT);S.f=null;return S.demo?null:fDb("readwrite",o=>o.delete(k))}
+/* หมวดของฟอร์มตามประเภทรถ */
+function fGroups(){
+  const a=S.f.a,num=((a[F_TYPE]||"").match(/^\d+/)||[""])[0],G=[{t:"ข้อมูลรถ",q:HEAD.filter(fill),head:1}],D=DOCS.filter(fill);
+  if(D.length)G.push({t:"เอกสารรถ",q:D,docs:1});
+  const all=S.fields.filter(f=>/^\d+(\.\d+)+/.test(norm(f.Title))&&!f.ReadOnlyField).map(f=>norm(f.Title)).sort((x,y)=>x.localeCompare(y,"en",{numeric:true})),used=new Set(SECTIONS.flatMap(x=>[x.by,...x.info]));
+  if(num){const by={};all.filter(t=>t.startsWith(num+".")).forEach(t=>{const k=t.split(".").slice(0,2).join(".");(by[k]=by[k]||[]).push(t)});
+    for(const k in by){const x=SECTIONS.find(x=>x.key===k&&fill(x.by));if(x){const on=x.is.test(a[x.by]||"");G.push({t:`${k} ${GROUPS[k]||""}`,q:[x.by,...(on?[...x.info.filter(fill),...by[k]]:[])],checks:1,need:x.by})}else G.push({t:`${k} ${GROUPS[k]||"รายการตรวจ"}`,q:by[k],checks:1})}}
+  const ex=S.fields.filter(f=>!f.ReadOnlyField&&/^(Choice|Text|Number|Note|MultiChoice)$/.test(f.TypeAsString||"")&&/^(field_|_x0e)/i.test(f.InternalName||"")).map(f=>norm(f.Title)).filter(t=>!/^\d+(\.\d+)+/.test(t)&&!KNOWN.has(t)&&!used.has(t)&&!PHOTOS.includes(t));
+  if(ex.length)G.push({t:"ข้อมูลเพิ่มเติม (ถ้ามี)",q:ex,opt:1});
+  G.push({t:"รูปถ่าย",q:[],photo:1});G.push({t:"สรุปผล",q:[F_SITE,F_ST,F_MORE].filter(fill),end:1});
+  S.fq=num&&!all.some(t=>t.startsWith(num+"."));return G;
+}
+const chOf=t=>S.choices[t]||[],isMust=(g,t)=>!g.opt&&(t===F_PLATE||t===F_TYPE||t===F_SITE||t===F_INSP||t===g.need||field(t)?.Required===true);
+const got=t=>{const v=S.f.a[t];return Array.isArray(v)?v.length>0:String(v??"").trim()!==""};
+const used=t=>[...new Set(S.items.map(m=>t==="บริษัทผู้รับเหมา"?m.co:t==="ชื่อผู้ขับขี่"?m.driver:/จังหวัด/.test(t)?m.prov:t===F_INSP?m.insp:"").filter(Boolean))].slice(0,300);
+function fField(g,t){
+  const f=field(t),v=S.f.a[t]??"",c=chOf(t),id=`data-f="${esc(t)}"`,ty=f.TypeAsString,must=isMust(g,t)?' <em>*</em>':"",lab=`<span class="ql">${esc(t)}${must}</span>`;
+  if(t===F_INSP&&S.auth?.user.pin)return`<label class="q">${lab}<input value="${esc(S.auth.user.name)}" readonly style="background:#eef3f7"></label>`;
+  if(c.length&&ty==="MultiChoice")return`<div class="q">${lab}<div class="ops">${c.map(o=>`<button type="button" data-a="fm" data-q="${esc(t)}" data-v="${esc(o)}" aria-pressed="${(v||[]).includes(o)}">${esc(o)}</button>`).join("")}</div></div>`;
+  if(c.length&&(c.length>5||c.some(o=>o.length>26)))return`<label class="q">${lab}<select ${id}><option value="">เลือก</option>${[...new Set([...c,v].filter(Boolean))].map(o=>`<option${o===v?" selected":""}>${esc(o)}</option>`).join("")}</select></label>`;
+  if(c.length)return`<div class="q" role="group" aria-label="${esc(t)}">${lab}<div class="ops">${c.map(o=>`<button type="button" data-a="fo" data-q="${esc(t)}" data-v="${esc(o)}" class="${g.head||g.need===t||g.opt?"":grade(o,t)}" aria-pressed="${o===v}">${esc(o)}</button>`).join("")}</div></div>`;
+  if(ty==="Boolean")return`<div class="q">${lab}<div class="ops">${["ใช่","ไม่ใช่"].map(o=>`<button type="button" data-a="fo" data-q="${esc(t)}" data-v="${o}" aria-pressed="${o===v}">${o}</button>`).join("")}</div></div>`;
+  if(t===F_DATE||ty==="DateTime")return`<label class="q">${lab}<input type="date" ${id} max="${t===F_DATE?today():""}" value="${esc(v)}"></label>`;
+  if(ty==="Note"||t===F_MORE)return`<label class="q">${lab}<textarea rows="3" maxlength="2000" ${id}>${esc(v)}</textarea></label>`;
+  const L=used(t);return`<label class="q">${lab}<input ${id} ${ty==="Number"?'inputmode="decimal"':'maxlength="250"'} ${L.length?`list="l_${S.fields.indexOf(f)}"`:""} autocomplete="off" value="${esc(v)}">${L.length?`<datalist id="l_${S.fields.indexOf(f)}">${L.map(x=>`<option value="${esc(x)}">`).join("")}</datalist>`:""}</label>`;
+}
+const known=()=>{const k=key(S.f.a[F_PLATE]||"");return k.length>4?latest().find(m=>key(m.plate)===k):null};
+function fSum(g){
+  if(g.photo){const n=PHOTOS.filter(t=>S.f.ph[t]).length+S.f.ex.length;return n?[n+" รูป",S.f.ph[FRONT]?"ok":""]:["ยังไม่มีรูป",""]}
+  const n=g.q.filter(got).length,bad=g.checks||g.docs?g.q.filter(t=>t!==g.need&&got(t)&&grade(String(S.f.a[t]),t)==="bad").length:0;
+  return[(bad?`ไม่ผ่าน ${bad} · `:"")+`${n}/${g.q.length}`,bad?"bad":n===g.q.length?"ok":""];
+}
+const phBox=(b,at,name)=>`<div class="pc">${b?`<img src="${pu(b)}" alt="${esc(name)}"><button type="button" class="btn r" data-a="fpx" ${at}>ลบ</button>`:`<label class="btn p">ถ่ายรูป<input type="file" accept="image/*" capture="environment" ${at}></label><label class="btn">เลือกรูป<input type="file" accept="image/*" ${at}></label>`}<b>${esc(name)}</b></div>`;
+const fKn=k=>k?`<div class="banner">รถคันนี้เคยตรวจเมื่อ ${fd(k.date)} <button type="button" data-a="fuse">ใช้ข้อมูลรถเดิม</button></div>`:"";
+function vNew(){
+  if(!canInspect())return'<div class="empty">บัญชีนี้ไม่มีสิทธิ์ส่งผลตรวจ</div>';if(!S.f)return'<div class="empty">กำลังเปิดฟอร์ม</div>';
+  const f=S.f,G=fGroups(),k=known(),lock=f.busy||f.id;
+  if(f.id)return`<div class="panel"><h2>ส่งผลตรวจ ${esc(fmtPlate(f.a[F_PLATE]))} แล้ว</h2><p>${f.busy?esc(f.busy):`รูปยังส่งไม่ครบ ส่งแล้ว ${f.done.length} จาก ${fPics().length} รูป`}</p>${f.err?`<div class="banner err" role="alert">${esc(f.err)}</div>`:""}${f.busy?"":`<div class="acts"><button class="btn r" data-a="fskip">จบโดยไม่ส่งรูปที่เหลือ</button><button class="btn p" data-a="fsend">ส่งรูปต่อ</button></div>`}</div>`;
+  return`<div class="nf">${G.map((g,i)=>{const[s,c]=fSum(g),o=f.open===i;return`<section class="fg ${c&&"g-"+c}"><button type="button" class="fh" data-a="fg" data-i="${i}" aria-expanded="${o}"><b>${i+1}. ${esc(g.t)}</b><span id="fs${i}">${esc(s)}</span></button>${o?`<div class="fb">${g.head?`<div id="fkn">${fKn(k)}</div>`:""}
+  ${(g.checks||g.docs)&&g.q.some(t=>okOf(t))&&(!g.need||g.q.length>1)?`<button type="button" class="btn" data-a="fall" data-i="${i}" style="width:100%">ตรวจแล้ว ข้อที่เหลือผ่านทั้งหมด</button>`:""}${g.need&&g.q.length===1&&got(g.need)?`<p class="mut">ไม่ต้องตรวจหมวดนี้</p>`:""}
+  ${g.q.map(t=>fField(g,t)).join("")}${g.photo?`<div class="pg">${PHOTOS.filter(t=>field(t)).map(t=>phBox(f.ph[t],`data-p="${esc(t)}"`,t)).join("")}${f.ex.map((b,n)=>phBox(b,`data-x="${n}"`,"รูปเพิ่ม "+(n+1))).join("")}${f.ex.length<EXTRA_PH?phBox(null,`data-x="new"`,"รูปเพิ่ม"):""}</div>`:""}
+  ${i<G.length-1?`<button type="button" class="btn p" data-a="fg" data-i="${i+1}" style="width:100%;margin-top:14px">ถัดไป: ${esc(G[i+1].t)}</button>`:""}</div>`:""}</section>`}).join("")}
+  ${S.fq?`<div class="banner">ไม่พบคำถามของ ${esc(f.a[F_TYPE])} ใน list ส่งได้เฉพาะข้อมูลรถ เอกสาร รูป และสรุปผล</div>`:""}
+  <div id="ferr" role="alert">${f.err?`<div class="banner err">${esc(f.err)}</div>`:""}</div><button class="btn p big" data-a="fsend" ${lock?"disabled":""}>${esc(f.busy||"ส่งผลตรวจ")}</button><button class="btn r" data-a="fdrop" style="width:100%;margin-top:10px" ${lock?"disabled":""}>ล้างฟอร์ม</button>
+  <p class="mut">ร่างเก็บในเครื่องนี้เองระหว่างกรอก ต้องมีเน็ตตอนส่ง</p></div>`;
+}
+const okOf=t=>chOf(t).find(o=>grade(o,t)==="ok");
+function fDraw(){if(S.tab!=="new")return;const y=scrollY;$("#app .solo").innerHTML=vNew();scrollTo(0,y)}
+function fTick(){if(!S.f)return;fGroups().forEach((g,i)=>{const e=$("#fs"+i);if(!e)return;const[s,c]=fSum(g);e.textContent=s;e.closest(".fg").className="fg "+(c&&"g-"+c)})}
+function fSet(t,v){
+  const f=S.f;f.a[t]=v;f.err="";
+  if(t===F_SITE&&fill(F_ST)&&!f.stSet){const g=grade(v),o=chOf(F_ST).find(o=>o===v)||chOf(F_ST).find(o=>grade(o)===g);if(o||!chOf(F_ST).length)f.a[F_ST]=o||v}
+  if(t===F_ST)f.stSet=true;fKeep();
+}
+/* รูปที่จะส่ง: ชื่อไฟล์มีชื่อคอลัมน์ใน [ ] แอปจึงรู้ว่าเป็นรูปหน้ารถหรือรูปไหน */
+const fPics=()=>[...PHOTOS.filter(t=>S.f.ph[t]).map(t=>({k:t,col:field(t)?.InternalName||t,b:S.f.ph[t]})),...S.f.ex.map((b,n)=>({k:"x"+n,col:"รูปเพิ่ม "+(n+1),b}))];
+const b64=b=>new Promise((ok,no)=>{const r=new FileReader;r.onload=()=>ok(String(r.result).split(",")[1]);r.onerror=()=>no(new Error("อ่านรูปไม่ได้"));r.readAsDataURL(b)});
+function fValues(G){
+  const V=[],put=(t,v)=>{const f=fill(t);if(f&&v!==""&&v!=null&&!(Array.isArray(v)&&!v.length))V.push({n:f.EntityPropertyName||f.InternalName,v})};
+  for(const t of new Set(G.flatMap(g=>g.q))){let v=S.f.a[t];const ty=field(t).TypeAsString;if(!got(t))continue;
+    if(ty==="DateTime")v=v+"T05:00:00Z";else if(ty==="Number")v=Number(String(v).replace(/,/g,""));else if(ty==="Boolean")v=v==="ใช่";else if(typeof v==="string")v=/^ทะเบียน/.test(t)?fmtPlate(v.trim()):v.trim();put(t,v)}
+  const T=S.fields.find(f=>f.EntityPropertyName==="Title"&&!f.ReadOnlyField);if(T&&!V.some(x=>x.n==="Title"))V.push({n:"Title",v:fmtPlate(S.f.a[F_PLATE])});
+  return V;
+}
+function fCheck(G){
+  for(const[i,g]of G.entries()){const t=g.q.find(t=>isMust(g,t)&&!got(t));if(t)return[i,`หมวด ${g.t}: ยังไม่ได้ตอบ ${t}`]}
+  for(const[i,g]of G.entries())for(const t of g.q)if(field(t).TypeAsString==="Number"&&got(t)&&!isFinite(Number(String(S.f.a[t]).replace(/,/g,""))))return[i,`${t} ต้องเป็นตัวเลข`];
+  const p=G.findIndex(g=>g.photo);if(field(FRONT)&&!S.f.ph[FRONT])return[p,"ถ่ายรูปหน้ารถก่อนส่ง"];
+  const bad=G.some(g=>(g.checks||g.docs)&&g.q.some(t=>t!==g.need&&got(t)&&grade(String(S.f.a[t]),t)==="bad"));
+  if(bad&&fill(F_MORE)&&!got(F_MORE))return[G.length-1,"มีข้อที่ไม่ผ่าน ใส่รายละเอียดเพิ่มเติมว่าพบอะไร"];
+  return null;
+}
+async function fSend(){
+  const f=S.f,a=S.auth;if(!f||f.busy)return;const G=fGroups();
+  if(!f.id){const e=fCheck(G);if(e){f.open=e[0];f.err=e[1];fDraw();$("#ferr").scrollIntoView({block:"center"});return}
+    const left=G.filter(g=>g.checks||g.docs).flatMap(g=>g.q).filter(t=>!got(t)).length;if(left&&!confirm(`ยังไม่ได้ตอบ ${left} ข้อ ส่งเลยไหม`))return}
+  const say=t=>{f.busy=t;f.err="";fDraw()};
+  if(S.demo){toast("ข้อมูลตัวอย่าง ไม่ได้ส่งจริง");return}
+  try{
+    if(!f.id){say("กำลังส่งผลตรวจ");const d=await api("inspect",{Since:f.at,Values:fValues(G)});if(S.f!==f)return;f.id=d.id;fKeep(true)}
+    const P=fPics();for(const p of P){if(f.done.includes(p.k))continue;say(`กำลังส่งรูป ${f.done.length+1} จาก ${P.length}`);await api("photoAdd",{id:String(f.id),col:p.col,key:f.key+(p.k[0]==="x"?p.k:""),data:await b64(p.b)});if(S.f!==f)return;f.done.push(p.k);fKeep(true)}
+    const n=fmtPlate(f.a[F_PLATE]);await fEnd();toast(`ส่งผลตรวจ ${n} แล้ว รออนุมัติ`);S.tab="pending";S.id=null;render();scrollTo(0,0);load();
+  }catch(e){if(S.f!==f||S.auth!==a)return;f.busy="";f.err=e.code==="ALREADY"?"รถคันนี้มีผลอนุมัติแล้ว เพิ่มรูปไม่ได้":(e.flow?e.message:"ส่งไม่สำเร็จ ตรวจอินเทอร์เน็ต")+" ข้อมูลยังอยู่ในเครื่องนี้ กดส่งอีกครั้งได้ ไม่ซ้ำ";fKeep(true);fDraw()}
+}
+async function fPhoto(inp){
+  const f=S.f,b=inp.files?.[0],p=inp.dataset.p;inp.value&&0;if(!b||!f)return;
+  try{const i=await shrink(b,1600);if(S.f!==f)return;if(p)f.ph[p]=i;else f.ex.push(i);f.err="";fKeep(true);fDraw()}catch(e){toast("เปิดรูปนี้ไม่ได้ ใช้ไฟล์ JPG หรือ PNG")}
+}
+function fClick(a,b){
+  const f=S.f,d=b.dataset;if(!f)return;
+  if(a==="fsend")return fSend();
+  if(a==="fskip"){if(confirm("จบโดยไม่ส่งรูปที่เหลือ?"))fEnd().then(()=>{S.tab="pending";render();load()});return}
+  if(f.busy||f.id)return;
+  if(a==="fg"){f.open=f.open===+d.i?-1:+d.i;fDraw();fKeep();const s=document.querySelectorAll(".fg")[+d.i];if(f.open===+d.i&&s)s.scrollIntoView({block:"start"})}
+  else if(a==="fo"){const v=f.a[d.q]===d.v?"":d.v;fSet(d.q,v);if(d.q===F_TYPE||d.q===F_SITE||SECTIONS.some(x=>x.by===d.q))fDraw();else{b.parentNode.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.v===v));fTick()}}
+  else if(a==="fm"){const s=new Set(f.a[d.q]||[]);s.has(d.v)?s.delete(d.v):s.add(d.v);fSet(d.q,[...s]);b.setAttribute("aria-pressed",s.has(d.v));fTick()}
+  else if(a==="fall"){for(const t of fGroups()[+d.i].q)if(!got(t)&&okOf(t))f.a[t]=okOf(t);fKeep();fDraw()}
+  else if(a==="fuse"){const m=known();if(m){for(const[t,v]of[["หมวดทะเบียนจังหวัดรถ (หัว)",m.prov],[F_TYPE,m.type],["ชนิดสัญญาจ้าง",m.contract],["บริษัทผู้รับเหมา",m.coRaw],["ชื่อผู้ขับขี่",m.driver],["ทะเบียนพ่วง (หาง)",m.tail],["หมวดทะเบียนจังหวัดรถพ่วง (หาง)",m.tprov]])if(v&&fill(t))f.a[t]=v;fKeep();fDraw()}}
+  else if(a==="fpx"){if(d.p)delete f.ph[d.p];else f.ex.splice(+d.x,1);fKeep(true);fDraw()}
+  else if(a==="fdrop"&&confirm("ล้างข้อมูลและรูปในฟอร์มนี้?")){fEnd();S.f=fNew();render();scrollTo(0,0)}
+}
+/* ปุ่มย้อนกลับของ Android */
+window.onBack=()=>{if($("#zoom").open){$("#zoom").close();return true}if($("#side").classList.contains("open")){menu(false);return true}if(!S.auth&&!S.demo)return false;if(S.id!=null){S.id=null;render();return true}if(S.tab!=="dash"){S.tab="dash";render();return true}return false};
+
+/* ---------- ตั้งค่า + คู่มือ flow ---------- */
+const cp=t=>`<div class="cp"><button data-a="copy">คัดลอก</button><pre>${esc(t)}</pre></div>`;
+const en=(t,d)=>{const f=!DEMO()&&field(t);return f?(f.EntityPropertyName||f.InternalName):d};
+function vSet(){
+  const L="SPH Vehicle Inspection";
+  /* สูตรของ flow แจ้งเตือน */
+  const tf=(t,d)=>`triggerBody()?['${en(t,d)}']`, tc=(t,d)=>tf(t,d)+"?['Value']";
+  const P=tf("ทะเบียนรถ (หัว)","OData__x0e17__x0e30__x0e40__x0e1a__x0e"), PV=tf("หมวดทะเบียนจังหวัดรถ (หัว)","OData__x0e2b__x0e21__x0e27__x0e14__x0e");
+  const teams=`@{${tf("Inspector","field_12")}} ตรวจรถ @{${P}} @{${PV}} แล้ว รออนุมัติ
+
+ประเภทรถ: @{${tc("ประเภทรถ","field_3")}}
+ส่งโดยบัญชี: @{triggerBody()?['Author']?['DisplayName']}
+
+เปิดแอป SPH Vehicle Inspection เมนู "รออนุมัติ"`;
+  return `<div class="panel"><h2>ค่าที่ใช้กับทุกคน</h2>
+  <label for="c6" style="margin-top:0">ประกาศบนสุดของทุกหน้า (เว้นว่าง = ไม่แสดง)</label><textarea id="c6" rows="2" maxlength="300">${esc(cfg.news)}</textarea>
+  <label for="c7">แสดงถึงวันที่ (เว้นว่าง = จนกว่าจะลบ)</label><input id="c7" type="date" value="${esc(cfg.newsEnd)}">
+  <label for="c4">อายุผลตรวจ (เดือน) นับจากวันอนุมัติ</label><input id="c4" type="number" min="1" max="60" value="${esc(cfg.validMonths)}">
+  <label for="c5">เตือนก่อนหมดอายุ (วัน)</label><input id="c5" type="number" min="1" max="180" value="${esc(cfg.warnDays)}">
+  <label for="c9">เปิดแอปซ้ำภายในกี่นาทีให้ใช้ข้อมูลเดิม (0 = อ่านใหม่ทุกครั้ง, 1440 = วันละครั้ง)</label><input id="c9" type="number" min="0" max="1440" value="${esc(cfg.again)}">
+  <label for="c8">รวมชื่อบริษัทที่พิมพ์ต่างกัน</label><textarea id="c8" rows="4" maxlength="4000">${esc(cfg.companies)}</textarea><p class="mut" style="margin:4px 0 0">บรรทัดละบริษัท ชื่อที่ให้แสดง: ชื่ออื่นที่เคยพิมพ์ เช่น <code>Yimsiam: ยิ้มสยาม, ยิ้ม สยาม</code></p>
+  <label for="c3">ลิงก์ฟอร์ม QR เดิม (ไม่บังคับ ใช้กับบัญชีที่ส่งผลตรวจในแอปไม่ได้)</label><input id="c3" value="${esc(cfg.formUrl)}">
+  <div id="cerr" role="alert"></div>
+  ${DEMO()||APK?"":`<button class="btn p" style="width:100%;margin-top:14px" data-a="build">ดาวน์โหลดไฟล์ตั้งค่าสำหรับทุกคน</button>`}
+  <button class="btn" style="width:100%;margin-top:10px" data-a="save">${APK?"บันทึกในเครื่องนี้":"ลองในเครื่องนี้ก่อน"}</button>
+  <p class="mut">${APK?"ค่านี้ใช้เฉพาะเครื่องนี้":"วางไฟล์ <code>sph-vehicle-settings.js</code> ในโฟลเดอร์เดียวกับแอป ทุกคนจะได้ค่าใหม่เมื่อเปิดแอปครั้งถัดไป ไฟล์นี้อยู่ต่อเมื่อเปลี่ยนรุ่นแอป ถ้าดาวน์โหลดแล้วชื่อมี (1) ต่อท้าย ให้แก้ชื่อกลับก่อนวาง ส่วน APK ของผู้ตรวจ ให้เลือกไฟล์นี้ใน SPH-Vehicle-APK-maker.html แล้วทำ APK ใหม่"}</p></div>
+
+  <div class="panel"><h2>ระบบ</h2><dl><dt>เวอร์ชัน</dt><dd>${APP_VERSION} (${APP_DATE})</dd><dt>สิทธิ์และลิงก์ flow</dt><dd>จัดการที่ ${APK?"SPH App Center":'<a href="SPH-App-Center.html" style="color:inherit">SPH App Center</a>'} &gt; Apps &amp; roles &gt; Vehicle Inspection</dd></dl></div>
+  <h3>ขั้นตอนของ SharePoint และ Teams</h3>
+  <details><summary>1. เตรียม SharePoint List</summary><ol>
+  <li>ใน <b>${L}</b> เพิ่มคอลัมน์ <b>ApprovalResult</b> ชนิด Choice ตัวเลือก <code>Pending</code> <code>Approved</code> <code>Rejected</code> ไม่ต้องตั้ง Default ส่วนคอลัมน์ Status เดิมใช้เก็บผลตรวจหน้างานต่อไป ไม่ต้องแก้</li>
+  <li>เพิ่มคอลัมน์ <b>ApprovalComment</b> ชนิด Multiple lines of text แบบ Plain text</li>
+  <li>เพิ่มคอลัมน์ <b>VehicleNo</b> ชนิด Calculated ผลลัพธ์เป็น Single line of text ออกเลขเฉพาะรายการที่อนุมัติแล้ว (คอลัมน์ หมายเลขรถ เดิมเก็บไว้ ไม่ต้องแก้) สูตร:${cp('=IF([ApprovalResult]="Approved",IF([ชนิดสัญญาจ้าง]="Campaign","C","")&LEFT([ประเภทรถ],2)&RIGHT(TEXT(YEAR([Verify Date]),"0000"),2)&IF(ISERROR(FIND("-",[ทะเบียนรถ (หัว)])),[ทะเบียนรถ (หัว)],REPLACE([ทะเบียนรถ (หัว)],FIND("-",[ทะเบียนรถ (หัว)]),1,"")),"")')}</li>
+  <li>คอลัมน์ <b>Approved Date</b> ตั้ง Include time = Yes เพื่อให้แอปแสดงเวลาที่อนุมัติ รายการเก่าที่ไม่มีเวลาจะแสดงแค่วันที่</li>
+  <li>คอลัมน์ <b>Expire</b> เดิม แอปไม่ใช้แล้ว เพราะคำนวณจาก Approved Date เอง เก็บไว้หรือซ่อนก็ได้</li>
+  <li>ซ่อน ApprovalResult, Approval, Approved Date และ ApprovalComment จากฟอร์ม เพื่อไม่ให้ผู้ตรวจกรอกเอง</li>
+  <li>ไม่ต้องใช้คอลัมน์ ApprovalLink แล้ว ถ้าสร้างไว้ลบได้</li>
+  <li>ให้สิทธิ์ Edit ใน list เฉพาะเจ้าของ flow กับผู้ดูแล ผู้อนุมัติไม่ต้องมีสิทธิ์ Edit เพราะ flow เป็นคนบันทึก</li></ol></details>
+
+  <details><summary>2. Flow: SPH_Vehicle_Notify (แจ้งผู้อนุมัติใน Teams ทุกคันที่ส่งเข้ามา)</summary><ol>
+  <li>สร้างแบบ <b>Automated cloud flow</b> ตัวเริ่มคือ <b>When an item is created</b> ของ SharePoint เลือก site ที่เก็บ list และ list ${L}</li>
+  <li><b>Post message in a chat or channel</b> ของ Microsoft Teams เลือก Post as = <b>Flow bot</b>, Post in = <b>Chat with Flow bot</b>, Recipient = อีเมลผู้อนุมัติ, Message วางข้อความนี้ได้เลย:${cp(teams)}</li>
+  <li>ถ้ามีผู้อนุมัติหลายคน เพิ่มขั้นที่ 2 ซ้ำตามจำนวนคน</li>
+  <li>ถ้ามี flow นี้ใช้อยู่แล้ว ไม่ต้องแก้หรือทำใหม่</li></ol>
+  <p class="mut">${DEMO()||!S.fields.length?"ชื่อคอลัมน์ในสูตรเป็นค่าที่เคยอ่านได้จาก list นี้ เปิดหน้านี้หลัง login เพื่อใช้ชื่อล่าสุด":"ชื่อคอลัมน์ในสูตรมาจาก list จริงแล้ว"}</p></details>
+
+  ${DEMO()?"":`<details><summary>คอลัมน์ที่อ่านได้ (${S.fields.length})</summary><table><tr><th>ชื่อ</th><th>Internal name</th></tr>${S.fields.map(f=>`<tr><td>${esc(f.Title)}</td><td>${esc(f.InternalName)}</td></tr>`).join("")}</table></details>`}`;
+}
+/* ค่าในหน้าตั้งค่า -> ไฟล์สำหรับทุกคน หรือเฉพาะเครื่องนี้ */
+function setRead(){
+  const v={formUrl:$("#c3").value.trim(),validMonths:Number($("#c4").value),warnDays:Number($("#c5").value),news:$("#c6").value.trim().replace(/\s*\n\s*/g," "),newsEnd:$("#c7").value,again:$("#c9").value===""?60:Number($("#c9").value),companies:$("#c8").value.split("\n").map(x=>x.trim()).filter(Boolean).join("\n")};
+  const seen={};let e=!Number.isInteger(v.validMonths)||v.validMonths<1||v.validMonths>60?"อายุผลตรวจต้องเป็นจำนวนเต็ม 1 ถึง 60 เดือน":!Number.isInteger(v.warnDays)||v.warnDays<1||v.warnDays>180?"จำนวนวันเตือนต้องเป็นจำนวนเต็ม 1 ถึง 180":!Number.isInteger(v.again)||v.again<0||v.again>1440?"เวลาใช้ข้อมูลเดิมต้องเป็นจำนวนเต็ม 0 ถึง 1440 นาที":v.formUrl&&!/^https:\/\//.test(v.formUrl)?"ลิงก์ต้องขึ้นต้นด้วย https://":/[?&]sig=/.test(v.formUrl)?"ช่องนี้ใส่ลิงก์ฟอร์ม ไม่ใช่ลิงก์ flow":"";
+  for(const l of v.companies.split("\n"))for(const x of l.split(/[:,]/)){const k=key(x),n=l.split(":")[0].trim();if(!k||e)continue;if(seen[k]&&seen[k]!==n)e=`ชื่อ "${x.trim()}" อยู่สองบริษัท`;seen[k]=n}
+  $("#cerr").innerHTML=e?`<div class="banner err" style="margin:12px 0 0">${esc(e)}</div>`:"";return e?null:v;
+}
+const setFile=v=>"/* ค่าของแอปตรวจรถ สร้างจากหน้าตั้งค่า วางในโฟลเดอร์เดียวกับ SPH-Vehicle.html */\nwindow.SPH_VEHICLE="+JSON.stringify(v,null,2)+";\n";
+function setGo(a){
+  const v=setRead();if(!v)return;
+  if(a==="build"){const u=URL.createObjectURL(new Blob([setFile(v)],{type:"text/javascript;charset=utf-8"})),x=document.createElement("a");x.href=u;x.download="sph-vehicle-settings.js";document.body.append(x);x.click();x.remove();setTimeout(()=>URL.revokeObjectURL(u),6e4);return}
+  store.set(LS,{...v,_base:BASE});loadCfg();render();toast("ใช้ค่านี้ในเครื่องนี้แล้ว");if(!DEMO())load();
+}
+/* ---------- ผู้ตรวจหน้างาน: SSHE Admin ออก PIN รายคน ---------- */
+const newPin=()=>{for(;;){const n=crypto.getRandomValues(new Uint32Array(1))[0];if(n>=4294e6)continue;const p=String(n%1e6).padStart(6,"0");if(!/^(\d)\1+$/.test(p)&&!"01234567890".includes(p)&&!"09876543210".includes(p)&&new Set(p).size>2)return p}};
+const PN={rows:null,setup:true,err:"",busy:"",show:null};
+async function pinLoad(){
+  if(S.demo){PN.rows=PN.rows||[{Title:"0810000001",FullName:"ผู้ตรวจ ตัวอย่าง 1",Company:"บริษัท ตัวอย่าง",Status:"Active",IssuedAt:new Date().toISOString(),LastLogin:""}];return pinDraw()}
+  const a=S.auth;PN.busy="กำลังโหลด…";PN.err="";pinDraw();
+  try{const d=await api("pinList");if(S.auth!==a)return;PN.setup=!yes(d.needSetup);PN.rows=arr(d.rows)}catch(e){if(S.auth!==a)return;PN.err=e.message}
+  PN.busy="";pinDraw();
+}
+function pinDraw(){if(S.tab==="pins"&&$("#app .solo"))$("#app .solo").innerHTML=vPins()}
+function vPins(){
+  const x=PN.busy?"disabled":"",sh=PN.show;
+  const err=PN.err?`<div class="banner err" role="alert">${esc(PN.err)}</div>`:"";
+  if(!PN.setup)return`<div class="panel"><h2>เตรียมระบบ PIN</h2><p>ยังไม่มี List <code>VEHICLE_Pins</code> ใน SPH_Database กดปุ่มนี้ครั้งเดียวเพื่อสร้าง</p>${err}<button class="btn p" data-a="pset" ${x}>${esc(PN.busy||"สร้าง List")}</button></div>`;
+  return`${sh?`<div class="panel" style="border:2px solid #0079c2"><h2>PIN ของ ${esc(sh.name)}</h2><div class="mut">เบอร์ ${esc(sh.phone)}</div><div class="pinv">${esc(sh.pin)}</div><p class="mut">จดหรือส่งให้เจ้าตัวตอนนี้ ปิดแล้วดูอีกไม่ได้ ถ้าลืมให้ออกใหม่</p><div class="acts"><button class="btn" data-a="pcopy">คัดลอก</button><button class="btn p" data-a="pdone">ส่งให้แล้ว ปิด</button></div></div>`:""}
+  ${err}<div class="panel"><h2>เพิ่มผู้ตรวจ</h2><label for="p1">ชื่อ นามสกุล</label><input id="p1" maxlength="120" autocomplete="off"><label for="p2">เบอร์โทร</label><input id="p2" type="tel" inputmode="numeric" maxlength="12" autocomplete="off"><label for="p3">บริษัทหรือแผนก</label><input id="p3" maxlength="60" autocomplete="off"><button class="btn p" style="width:100%;margin-top:14px" data-a="padd" ${x}>${esc(PN.busy||"ออก PIN")}</button></div>
+  <div class="panel"><h2>ผู้ตรวจ ${(PN.rows||[]).length} คน</h2>${PN.rows?PN.rows.map(p=>{const on=p.Status==="Active",at=p.LastLogin?dt(p.LastLogin):null;return`<div class="pr"><div><b>${esc(p.FullName)}</b> ${on?tag("ok","ใช้งานได้"):tag("na","ปิดสิทธิ์")}<div class="mut">${esc(p.Title)}${p.Company?" · "+esc(p.Company):""}<br>ออก PIN ${fd(dt(p.IssuedAt),1)}${p.IssuedBy?" โดย "+esc(p.IssuedBy):""} · ${at?"เข้าล่าสุด "+fd(at,1):"ยังไม่เคยเข้า"}</div></div><div><button class="btn" data-a="pnew" data-p="${esc(p.Title)}" ${x}>${on?"ออก PIN ใหม่":"เปิดสิทธิ์ + PIN ใหม่"}</button>${on?`<button class="btn r" data-a="poff" data-p="${esc(p.Title)}" ${x}>ปิดสิทธิ์</button>`:""}</div></div>`}).join("")||'<p class="mut">ยังไม่มีผู้ตรวจ</p>':`<p class="mut">${esc(PN.busy||"ยังโหลดไม่ได้")}</p>`}</div>
+  <div class="panel"><h2>ตั้งค่ามือถือของผู้ตรวจ</h2><h3 style="margin:10px 0 4px">Android</h3><ol style="padding-left:20px;margin:0"><li>กดคัดลอกรหัสด้านล่าง แล้ววางใน <b>SPH-Vehicle-APK-maker.html</b> ถ้ามี <code>sph-vehicle-settings.js</code> ให้เลือกไฟล์นั้นด้วย จะได้ APK ที่พร้อมใช้</li><li>ส่ง APK ให้ผู้ตรวจติดตั้งในมือถือ Android</li><li>ผู้ตรวจเข้าด้วยเบอร์โทรกับ PIN ไม่ต้องวางรหัส</li></ol><button class="btn" style="width:100%" data-a="pcode">คัดลอกรหัสตั้งค่าเครื่อง</button><p class="mut">รหัสนี้มีลิงก์ของ flow อยู่ข้างใน ถ้าเปลี่ยนลิงก์ flow ต้องทำ APK ใหม่ ส่ง PIN แยกคนละข้อความกับ APK</p><h3 style="margin:16px 0 4px">iPhone</h3><ol style="padding-left:20px;margin:0"><li>ผู้ดูแลเปิดหน้า <b>setup.html</b> ของเว็บแอปมือถือ เลือก <b>ตรวจรถ</b> แล้วสร้างลิงก์ติดตั้ง</li><li>ผู้ตรวจสแกน QR แล้วเปิดใน Safari กดแชร์ เลือก <b>เพิ่มไปยังหน้าจอโฮม</b></li><li>เปิดจากไอคอนใหม่ เข้าด้วยเบอร์โทรกับ PIN</li></ol></div>`;
+}
+const pCopy=(t,b)=>navigator.clipboard.writeText(t).then(()=>{const o=b.textContent;b.textContent="คัดลอกแล้ว";setTimeout(()=>b.textContent=o,1500)},()=>prompt("คัดลอกข้อความนี้",t));
+async function pinSave(phone,name,co,status,keep){ // status Active = ออก PIN ใหม่
+  const on=status==="Active",pin=on?newPin():"",a=S.auth;PN.busy="กำลังบันทึก…";PN.err="";PN.show=null;pinDraw();
+  try{
+    if(S.demo){const o={Title:phone,FullName:name,Company:co,Status:status,IssuedAt:new Date().toISOString(),LastLogin:""},i=PN.rows.findIndex(x=>x.Title===phone);i<0?PN.rows.unshift(o):PN.rows[i]={...PN.rows[i],...o}}
+    else{await api("pinSave",{Phone:phone,FullName:name,Company:co,Status:status,Hash:on?await pinHash(phone,pin):""});if(S.auth!==a)return}
+    if(on)PN.show={name,phone,pin};PN.busy="";await pinLoad();if(on)scrollTo(0,0);
+  }catch(e){if(S.auth!==a)return;PN.busy="";PN.err=e.message;pinDraw();if(keep){$("#p1").value=name;$("#p2").value=phone;$("#p3").value=co}}
+}
+function pClick(a,b){
+  if(a==="pcode")return S.demo?toast("ข้อมูลตัวอย่าง ไม่มีรหัสจริง"):pCopy(setupCode(),b);
+  if(a==="pcopy")return pCopy(`แอป SPH ตรวจรถ\nเบอร์ ${PN.show.phone}\nPIN ${PN.show.pin}`,b);
+  if(a==="pdone"){PN.show=null;return pinDraw()}
+  if(PN.busy)return;
+  if(a==="pset"){PN.busy="กำลังสร้าง List…";PN.err="";pinDraw();return api("pinSetup").then(()=>{PN.busy="";pinLoad()},e=>{PN.busy="";PN.err=e.message;pinDraw()})}
+  if(a==="padd"){const n=$("#p1").value.trim(),t=$("#p2").value.replace(/\D/g,""),c=$("#p3").value.trim(),bad=!n||!/^0\d{9}$/.test(t)?REASON.PIN_DATA:(PN.rows||[]).some(x=>x.Title===t)?"เบอร์นี้มีอยู่แล้ว ใช้ปุ่มออก PIN ใหม่ในรายชื่อด้านล่าง":"";if(bad){PN.err=bad;pinDraw();$("#p1").value=n;$("#p2").value=t;$("#p3").value=c;return}return pinSave(t,n,c,"Active",true)}
+  const p=PN.rows.find(x=>x.Title===b.dataset.p);if(!p)return;
+  if(a==="pnew"&&confirm(`ออก PIN ใหม่ให้ ${p.FullName}? PIN เดิมใช้ไม่ได้ และเครื่องที่เข้าอยู่จะหลุด`))pinSave(p.Title,p.FullName,p.Company||"","Active");
+  if(a==="poff"&&confirm(`ปิดสิทธิ์ ${p.FullName}? เครื่องที่เข้าอยู่จะหลุดทันที`))pinSave(p.Title,p.FullName,p.Company||"","Inactive");
+}
+const TABS={
+  dash:["ภาพรวม",vDash,"จำนวนรถที่อนุมัติ รออนุมัติ และไม่อนุมัติ เลือกดูรายปีได้",'<path d="M4 20V11M10 20V4M16 20v-7M3 20h18"/>'],
+  new:["ตรวจรถ",vNew,"กรอกผลตรวจพร้อมรูป แล้วส่งให้ผู้อนุมัติ",'<path d="M12 5v14M5 12h14"/>'],
+  pending:["รออนุมัติ",vPending,"ดูผลตรวจและอนุมัติรถก่อนใช้งาน",'<path d="M5 3h14v18H5zM9 8h6M9 12h3m0 5 2 2 4-5"/>'],
+  look:["เช็ครถ",vLook,"ค้นทะเบียนเพื่อดูว่ารถใช้งานได้หรือไม่",'<circle cx="11" cy="11" r="7"/><path d="m21 21-5-5"/>'],
+  hist:["ประวัติ",vHist,"ผลตรวจทั้งหมด วันหมดอายุ และข้อที่ไม่ผ่านบ่อย",'<path d="M3 12a9 9 0 1 0 3-7L3 8m0-5v5h5m4-1v5l4 2"/>'],
+  pins:["ผู้ตรวจหน้างาน",vPins,"ออก PIN รายคนให้ผู้ตรวจที่ไม่มีอีเมลบริษัท",'<circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M17 11h5m-2.500-2.500v5"/>'],
+  set:["ตั้งค่า",vSet,"ประกาศ อายุผลตรวจ ชื่อบริษัท และขั้นตอนของ SharePoint",'<path d="M4 7h9m4 0h3M4 17h3m4 0h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>']};
+function kpis(){
+  if(!S.items.length) return "";
+  const w=S.items.filter(m=>m.sg==="wait"),c=latest().map(current).filter(Boolean),n=k=>c.filter(m=>life(m)===k).length;
+  const k=(v,t,x)=>`<div class="kpi ${v?x:""}"><b>${v}</b>${t}</div>`;
+  return `<div class="kpis">${k(w.length,"รออนุมัติ","")}${k(w.filter(m=>m.concern).length,"รออนุมัติ มีข้อไม่ผ่าน","x")}${k(n("near"),"ใกล้หมดอายุ","y")}${k(n("over"),"หมดอายุแล้ว","x")}</div>`;
+}
+/* คนที่ส่งผลตรวจได้ใช้ฟอร์มในแอป ถ้าไม่มีสิทธิ์แต่ผู้ดูแลใส่ลิงก์ฟอร์ม QR ไว้ จะเปิดฟอร์มนั้น */
+function newForm(){
+  const ic='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+  if(canInspect()) return S.tab==="new"?"":`<button class="newf" data-a="tab" data-t="new">${ic}ตรวจรถใหม่</button>`;
+  return /^https:\/\//.test(cfg.formUrl)?`<a class="newf" target="_blank" rel="noopener" href="${esc(cfg.formUrl)}">${ic}ตรวจรถใหม่</a>`:"";
+}
+function menu(o){$("#side").classList.toggle("open",o);$("#scrim").hidden=!o;$("#bM").setAttribute("aria-expanded",o);if(!o&&$("#side").contains(document.activeElement))$("#bM").focus()}
+/* หน้าจอ: อัตโนมัติ = ตามความกว้างจริง, m = มือถือ, d = คอม ใช้ค่าเดียวกับ Display Mode ของ App Center (auto, pc, mob) */
+const VK="SPH2_DISPLAY", rdView=()=>({pc:"d",mob:"m"})[lg(VK)]||"", WQ=matchMedia("(min-width:1000px)"), wide=()=>VIEW?VIEW==="d":WQ.matches;
+const MQ=[...document.styleSheets].flatMap(s=>{try{return [...s.cssRules]}catch(e){return []}}).filter(x=>x.media&&/width/.test(x.media.mediaText)).map(x=>[x,x.media.mediaText]);
+{const q=new URLSearchParams(location.search).get("dm");if(/^(auto|pc|mob)$/.test(q||"")){ls(VK,q);try{history.replaceState(null,"",location.pathname+location.hash)}catch(e){}}}
+let VIEW=rdView();
+function setView(){
+  $("#toC").href="SPH-App-Center.html?dm="+({d:"pc",m:"mob"}[VIEW]||"auto");
+  const w=VIEW==="m"?Math.min(480,innerWidth,screen.width||480):Math.max(1100,innerWidth);
+  document.documentElement.dataset.view=VIEW;
+  document.querySelector("meta[name=viewport]").content=VIEW==="d"&&screen.width<1100?"width=1100":"width=device-width,initial-scale=1"+(PWA?",viewport-fit=cover":"");
+  for(const [x,o] of MQ){const t=VIEW?([...o.matchAll(/(min|max)-width:\s*([\d.]+)px/g)].every(m=>m[1]==="min"?w>=+m[2]:w<=+m[2])?"all":"not all"):o;if(x.media.mediaText!==t)x.media.mediaText=t}
+  document.querySelectorAll("[data-a=view]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===VIEW));
+}
+addEventListener("resize",()=>{if(VIEW)setView()});setView();$("#toC").hidden=APK;
+addEventListener("storage",e=>{if(e.key===VK){VIEW=rdView();setView();if((S.auth||S.demo)&&!/^(set|new|pins)$/.test(S.tab))render()}});
+WQ.addEventListener("change",()=>{if((S.auth||S.demo)&&!/^(set|new|pins)$/.test(S.tab))render()});
+function body(m){
+  const K=S.tab==="pending"||S.tab==="hist"?kpis():"";
+  if(S.tab==="dash"&&!m) return vDash();
+  if(/^(set|new|pins)$/.test(S.tab)) return `<div class="solo">${TABS[S.tab][1]()}</div>`;
+  if(!wide()) return m?vDetail(m):K+TABS[S.tab][1]();
+  return `${K}<div class="split"><div class="L">${TABS[S.tab][1]()}</div><div class="R">${m?vDetail(m):`<div class="hint">เลือกรถจากรายการด้านซ้ายเพื่อดูผลตรวจ</div>`}</div></div>`;
+}
+function render(){
+  if(S.pend&&S.auth&&!typing()){const f=S.pend;S.pend=null;f()} // ข้อมูลใหม่ที่รออยู่ระหว่างพิมพ์
+  const inn=S.demo||!!S.auth; tip(null);
+  const L0=$(".L");if(L0)S.ls=L0.scrollTop;
+  $("#login").hidden=inn;for(const x of ["#wrap","#side","#bar"])$(x).hidden=!inn;
+  if(!inn){$("#bot").hidden=true;menu(false);$("#sync").textContent="";$("#app").innerHTML="";return}
+  if(/^(set|pins)$/.test(S.tab)&&!isAdmin()||S.tab==="new"&&!canInspect())S.tab="dash";
+  const m=S.id!=null&&S.items.find(x=>x.id==S.id);
+  const T=TABS[S.tab],u=S.demo?{name:"ผู้ใช้ตัวอย่าง",role:"Demo"}:S.auth.user;
+  $("#un").textContent=u.name;$("#ur").textContent=u.role;$("#ht").textContent=$("#bt").textContent=T[0];$("#hs").textContent=T[2];$("#hero").classList.toggle("d",!!m||S.tab==="new");
+  drawAge();CUR=null;
+  $("#ver").textContent=`Version ${APP_VERSION}`;$("#ver").title=APP_DATE;
+  $("#app").innerHTML=newsBar()+(DEMO()&&S.tab!=="set"?`<div class="banner">กำลังแสดงข้อมูลตัวอย่าง <button data-a="tab" data-t="set">ดูหน้าตั้งค่า</button></div>`:"")+
+    (S.err?`<div class="banner err" role="alert">${esc(S.err)}${S.items.length?" (รายการด้านล่างเป็นข้อมูลครั้งก่อน)":""}</div>`:"")+
+    (S.busy&&!S.items.length&&!/^(set|pins)$/.test(S.tab)?`<div class="empty">กำลังโหลดข้อมูล…</div>`:S.err&&!S.items.length&&!/^(set|pins)$/.test(S.tab)?`<button class="btn" data-a="reload">ลองใหม่</button>${isAdmin()?` <button class="btn p" data-a="tab" data-t="set">ไปที่ตั้งค่า</button>`:""}`:body(m));
+  const L=$(".L");if(L&&S.lt===S.tab)L.scrollTop=S.ls||0;S.lt=S.tab;avScan();
+  $("#sN").innerHTML=$("#hN").innerHTML=newForm();
+  const n=S.items.filter(x=>x.sg==="wait").length;
+  $("#bot").hidden=false;$("#bot").innerHTML=["dash","pending","new","look","hist"].filter(k=>k!=="new"||canInspect()).map(k=>`<button data-a="tab" data-t="${k}" class="${k==="new"?"nw":""}" ${S.tab===k?'aria-current="page"':""}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TABS[k][3]}</svg>${TABS[k][0]}${k==="pending"&&n?`<em>${n}</em>`:""}</button>`).join("");
+  $("#nav").innerHTML=Object.entries(TABS).filter(([k])=>k==="set"||k==="pins"?isAdmin():k!=="new"||canInspect()).map(([k,[t,,,ic]])=>`<button data-a="tab" data-t="${k}" ${S.tab===k?'aria-current="page"':""}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic}</svg>${t}${k==="pending"&&n?`<em>${n}</em>`:""}</button>`).join("");
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-a]"); if(!b) return;
+  const a=b.dataset.a;
+  if(S.dec) return;
+  if(a==="menu") menu(!$("#side").classList.contains("open"));
+  else if(a==="view"){VIEW=b.dataset.v;ls(VK,{d:"pc",m:"mob"}[VIEW]||"auto");menu(false);setView();if(!/^(set|new|pins)$/.test(S.tab))render();scrollTo(0,0)}
+  else if(a[0]==="f"&&S.tab==="new")fClick(a,b);
+  else if(a==="tab"&&b.dataset.t==="new"){S.msg="";S.draft="";fOpen()}
+  else if(/^p[a-z]+$/.test(a)&&S.tab==="pins")pClick(a,b);
+  else if(a==="tab"&&b.dataset.t==="pins"){menu(false);S.id=null;S.tab="pins";PN.show=null;PN.err="";if(S.demo!==PN.demo){PN.rows=null;PN.setup=true;PN.demo=S.demo}render();scrollTo(0,0);pinLoad()}
+  else if(a==="tab"){menu(false);S.msg="";S.draft="";S.tab=b.dataset.t;S.id=null;render();scrollTo(0,0)}
+  else if(a==="open"){S.msg="";S.draft="";S.id=b.dataset.id;const pm=S.items.find(x=>x.id==S.id);clearPhotos();render();scrollTo(0,0);loadPhotos(pm)}
+  else if(a==="back"){S.id=null;render()}
+  else if(a==="type"){S.type=b.dataset.k;const L=$(".L");if(L)L.scrollTop=0;render();[...document.querySelectorAll(".types button")].find(x=>x.dataset.k===S.type)?.focus({preventScroll:true})}
+  else if(a==="dgo"){S.hy=S.dy;S.q="";S.st=b.dataset.k==="all"?"":b.dataset.k;S.tab="hist";S.id=null;render();scrollTo(0,0)}
+  else if(a==="exp"){S.type="";S.hy="";S.st="exp";S.q="";render()}
+  else if(a==="reload"){meDrop();if(!S.busy){AV.st.forEach((v,k)=>{if(!v)AV.st.delete(k)});AV.q=[];load()}}
+  else if(a==="dec")decide(b.dataset.d);
+  else if(a==="zoom")zoom(S.ph?.files?.[b.dataset.i],b);
+  else if(a==="wipe"){if(confirm("ลบรูปหน้ารถที่เก็บในเครื่องนี้? รูปใน SharePoint ไม่ถูกลบ")){avClear(true);if(S.auth)S.id=null;S.tab="look";S.look="";menu(false);render()}}
+  else if(a==="logout"){
+    if(S.demo){S.demo=false;S.items=[];S.fields=[];S.id=null;render();return start()}
+    if(confirm("ออกจากระบบ? แอป SPH อื่นในเบราว์เซอร์นี้จะออกด้วย")){(viaPin()?api("logout"):auth("logout")).catch(()=>{});ls(K.sid,null);lock();lst("ออกจากระบบแล้ว")}
+  }
+  else if(a==="copy"){
+    const t=b.nextElementSibling.textContent,ok=()=>{b.textContent="คัดลอกแล้ว";setTimeout(()=>b.textContent="คัดลอก",1500)};
+    const old=()=>{const x=document.createElement("textarea");x.value=t;document.body.append(x);x.select();document.execCommand("copy")&&ok();x.remove()};
+    navigator.clipboard?navigator.clipboard.writeText(t).then(ok,old):old();
+  }
+  else if(a==="save"||a==="build")setGo(a);
+});
+document.addEventListener("change",e=>{const t=e.target;if(t.type==="file"&&S.tab==="new")fPhoto(t);else if(t.dataset.f===F_PLATE&&S.f)setTimeout(()=>{const e=$("#fkn");if(e&&S.f)e.innerHTML=fKn(known())},250);else if(t.dataset.f&&S.f&&t.tagName==="SELECT")fDraw()});
+document.addEventListener("input",e=>{
+  if(e.target.dataset.f&&S.f){fSet(e.target.dataset.f,e.target.value);fTick();return}
+  if(e.target.id==="cm") S.draft=e.target.value;
+  if(e.target.id==="q"){S.q=e.target.value;$("#rows").innerHTML=histRows();avScan()}
+  if(e.target.id==="dy"){S.dy=e.target.value;render();$("#dy").focus()}
+  if(e.target.id==="hy"){S.hy=e.target.value;render();$("#hy").focus()}
+  if(e.target.id==="st"){S.st=e.target.value;$("#rows").innerHTML=histRows();avScan()}
+  if(e.target.id==="look"){S.look=e.target.value;$("#lres").innerHTML=lookRes();avScan()}
+});
+
+/* ---------- ข้อมูลตัวอย่าง (สมมติทั้งหมด) ---------- */
+function demo(){
+  const C=["40.1.1. สภาพความมั่นคงของตัวถังรถลากจูงและรถกึ่งพ่วง อายุรถไม่เกิน 10 ปี หรือ 1Mkm.","40.1.2. สภาพความเรียบร้อยมั่นคงของสลักต่อพ่วง จานลาก น๊อตยึด และการหล่อลื่น","40.1.3. สภาพยาง แก้มยาง แรงดันลมยาง ความลึกดอกยาง ยางอะไหล่ กระทะล้อ น๊อตล้อ","40.1.4. สภาพของแบตเตอรี่ การยึดตรึง ฉนวนหุ้มขั้วแบตฯ ระดับน้ำกลั่น","40.1.5. ระดับน้ำหล่อเย็น น้ำมันเครื่อง น้ำมันคลัทช์ ปราศจากการรั่วซึมของของเหลวต่างๆ","40.1.6. การทำงานของระบบเครื่องยนต์/รอบเดินเบา/มิเตอร์และไฟแสดงผลบนจอหน้าปัด","40.1.7. การทำงานของระบบเกียร์ ระบบส่งกำลัง และช่วงล่าง ระบบยกเพลาล้อกรณีรถเบา (ถ้ามี)","40.1.8. การทำงานของระบบเบรก ผ้าเบรก ข้อต่อสายเบรก, ระบบ ABS, เบรกมือ, เบรกหางพ่วง","41.1.1. (ตัวอย่าง) สภาพสลิงและตะขอ","41.1.2. (ตัวอย่าง) ระบบตัดน้ำหนักเกิน"];
+  const T=["ทะเบียนรถ (หัว)","หมวดทะเบียนจังหวัดรถ (หัว)","ทะเบียนพ่วง (หาง)","หมวดทะเบียนจังหวัดรถพ่วง (หาง)","ชนิดสัญญาจ้าง","ประเภทรถ","บริษัทผู้รับเหมา","ชื่อผู้ขับขี่","Inspector","Verify Date","ผลการตรวจสอบหน้างาน","ApprovalResult","Approval","Approved Date","ApprovalComment","Status","รายละเอียดเพิ่มเติม",...DOCS,...C];
+  const day=n=>new Date(Date.now()-n*864e5).toISOString();
+  const R=[["801234","อุดรธานี","812345","อุดรธานี","Campaign","40 Trailer","บริษัท ตัวอย่าง ขนส่ง","ผู้ขับ A","ผู้ตรวจ 1",0,"ผ่าน","","",null,"","ผ่าน",""],
+    ["705678","ขอนแก่น","","","Campaign","40 Trailer","บริษัท ตัวอย่าง โลจิสติกส์","ผู้ขับ B","ผู้ตรวจ 2",0,"ไม่ผ่าน","Pending","",null,"","ไม่ผ่าน","ยางหลังซ้ายดอกตื้น พบน้ำมันซึมใต้เครื่อง"],
+    ["824410","อุดรธานี","","","สัญญาประจำ","41 รถเครน (ตัวอย่าง)","บริษัท ตัวอย่าง เครน","ผู้ขับ C","ผู้ตรวจ 1",1,"ผ่าน","Pending","",null,"","ผ่าน",""],
+    ["719021","หนองบัวลำภู","","","สัญญาประจำ","40 Trailer","บริษัท ตัวอย่าง ขนส่ง","ผู้ขับ D","ผู้ตรวจ 2",346,"ผ่าน","Approved","ผู้อนุมัติ ตัวอย่าง",345,"","ผ่าน",""],
+    ["833307","อุดรธานี","","","Campaign","40 Trailer","บริษัท ตัวอย่าง โลจิสติกส์","ผู้ขับ E","ผู้ตรวจ 1",6,"ไม่ผ่าน","Rejected","ผู้อนุมัติ ตัวอย่าง",6,"เบรกหางพ่วงต้องซ่อมแล้วตรวจใหม่","ไม่ผ่าน",""],
+    ["801234","อุดรธานี","812345","อุดรธานี","Campaign","40 Trailer","บริษัท ตัวอย่าง ขนส่ง","ผู้ขับ A","ผู้ตรวจ 1",200,"ผ่าน","Approved","ผู้อนุมัติ ตัวอย่าง",199,"","ผ่าน",""],
+    ["851122","เลย","","","สัญญาประจำ","40 Trailer","บริษัท ตัวอย่าง เครน","ผู้ขับ F","ผู้ตรวจ 2",381,"ผ่าน","Approved","ผู้อนุมัติ ตัวอย่าง",380,"","ผ่าน",""]];
+  const bad={1:[2,4],4:[7]};
+  const items=R.map((r,i)=>{const o={ID:105-i,Created:day(r[9])};T.forEach((t,j)=>{let v=r[j];if(j===9||(j===13&&v!=null))v=day(v);
+    if(j>=17)v=DOCS.includes(t)?"ผ่าน":(bad[i]||[]).includes(j-17-DOCS.length)?"ไม่ผ่าน":"ผ่าน / ดี";if(/^\d/.test(t)&&t.slice(0,2)!==r[5].slice(0,2)||j===T.indexOf(C[1])&&!r[2])v=null;o["f"+j]=v});return o});
+  return{choices:{...Object.fromEntries([...DOCS,...C,"ผลการตรวจสอบหน้างาน","Status"].map(t=>[t,["ผ่าน","ไม่ผ่าน"]])),"ประเภทรถ":["40 Trailer","41 รถเครน (ตัวอย่าง)"],"ชนิดสัญญาจ้าง":["Campaign","สัญญาประจำ"]},fields:[...PHOTOS.map(t=>({Title:t,InternalName:t,TypeAsString:"Thumbnail"})),...T.map((t,j)=>({Title:t,InternalName:"f"+j,Required:t!==C[1]&&!/พ่วง|เพิ่มเติม|Approv/.test(t),TypeAsString:t==="Verify Date"?"DateTime":"Text"}))],items};
+}
+$("#lver").textContent="Version "+APP_VERSION+" ("+APP_DATE+")";
+/* APK ที่ผู้ดูแลใส่รหัสตั้งค่ามาแล้ว: ใช้ค่าใน APK เสมอ */
+{const o=APK&&window.SPH_SETUP?readCode(window.SPH_SETUP):null;if(o){ls(K.api,o.a);if(flowOk(o.l))ls(K.url,o.l)}}
+pinMode=APK&&!lg(K.sid)||viaPin();render();start();
+</script>
+</body>
+</html>

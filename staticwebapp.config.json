@@ -30,6 +30,18 @@
    "headers": {
     "Cache-Control": "no-store"
    }
+  },
+  {
+   "route": "/vehicle/sw.js",
+   "headers": {
+    "Cache-Control": "no-cache"
+   }
+  },
+  {
+   "route": "/vehicle/ping.txt",
+   "headers": {
+    "Cache-Control": "no-store"
+   }
   }
  ],
  "mimeTypes": {

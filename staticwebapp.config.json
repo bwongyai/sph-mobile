@@ -42,6 +42,30 @@
    "headers": {
     "Cache-Control": "no-store"
    }
+  },
+  {
+   "route": "/ffe/sw.js",
+   "headers": {
+    "Cache-Control": "no-cache"
+   }
+  },
+  {
+   "route": "/ffe/ping.txt",
+   "headers": {
+    "Cache-Control": "no-store"
+   }
+  },
+  {
+   "route": "/ffem/sw.js",
+   "headers": {
+    "Cache-Control": "no-cache"
+   }
+  },
+  {
+   "route": "/ffem/ping.txt",
+   "headers": {
+    "Cache-Control": "no-store"
+   }
   }
  ],
  "mimeTypes": {
